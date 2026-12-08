@@ -11,12 +11,12 @@ export default function Home() {
   return (
     <div className="flex min-h-dvh flex-col items-center pt-5">
       {/* nav_3: Works becomes selected while #work is in view. Sticky on Phone (top 20). */}
-      <div className="sticky top-5 z-10 tablet:static tablet:z-[1]">
+      <Reveal trigger="mount" className="sticky top-5 z-10 tablet:static tablet:z-[1]">
         <Nav spy={{ id: "work", href: "/#work" }} />
-      </div>
+      </Reveal>
 
       {/* Hero (`header`) */}
-      <Reveal trigger="mount" className="flex w-full flex-col items-center gap-5 p-5 desktop:px-[60px] desktop:pb-0">
+      <Reveal trigger="mount" delay={0.1} className="flex w-full flex-col items-center gap-5 p-5 desktop:px-[60px] desktop:pb-0">
         <div className="flex w-full flex-col items-center gap-[5px] overflow-hidden rounded-card bg-[linear-gradient(161deg,rgba(225,237,245,0.5)_19%,rgb(245,252,255)_46.97%,rgba(247,252,255,1)_64%)] p-10 tablet:px-[60px] tablet:pb-[100px] tablet:pt-[60px] desktop:px-20 monitor:bg-[linear-gradient(171deg,rgba(225,237,245,0.5)_0%,rgb(245,252,255)_46.97%,#F7FCFF_73%)]">
           {/* Avatar row */}
           <div className="flex w-full items-end justify-start tablet:justify-center">
@@ -50,6 +50,7 @@ export default function Home() {
       >
         <Reveal
           trigger="mount"
+          delay={0.2}
           className="relative flex w-full flex-col justify-center gap-0 py-5 pb-[39px] pl-5 tablet:w-[38%] tablet:self-center desktop:sticky desktop:top-2.5 desktop:h-[98vh] desktop:w-[23%] desktop:justify-between desktop:gap-5 desktop:self-start desktop:pl-0 monitor:w-[20%]"
         >
           <div className="flex w-full flex-col items-start gap-2.5">

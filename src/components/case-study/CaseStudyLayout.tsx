@@ -16,11 +16,11 @@ export function CaseStudyLayout({ study, children }: { study: CaseStudy; childre
   return (
     // overflow-x-clip (not hidden) keeps full-bleed media from causing sideways scroll without breaking sticky
     <div className="flex min-h-dvh flex-col items-center overflow-x-clip pt-5">
-      <div className="sticky top-5 z-10 desktop:static">
+      <Reveal trigger="mount" className="sticky top-5 z-10 desktop:static">
         <Nav items={study.nav} />
-      </div>
+      </Reveal>
 
-      <Reveal trigger="mount" className="flex w-full flex-col items-center gap-10 pt-[100px]">
+      <Reveal trigger="mount" delay={0.1} className="flex w-full flex-col items-center gap-10 pt-[100px]">
         <div className="flex w-full justify-center px-5 tablet:px-[60px]">
           <h1 id="case-study-title" className="text-h2 w-full desktop:w-[80%]">
             {study.title}
@@ -31,7 +31,7 @@ export function CaseStudyLayout({ study, children }: { study: CaseStudy; childre
       </Reveal>
 
       {/* Same edges as the title row (page gutter, then 80% on desktop) so title, hero and body align */}
-      <div className="mt-10 flex w-full justify-center px-5 tablet:px-[60px]">
+      <Reveal trigger="mount" delay={0.2} className="mt-10 flex w-full justify-center px-5 tablet:px-[60px]">
         {/* Side nav (with show/hide toggle) | main card — content centers when the nav is hidden */}
         <CaseStudyBody toc={study.toc}>
           {/* `main` (id="project"): no fill, no shadow, padding 60/40/30/40 (tablet 25/40/30/40, phone 60/30/30/30) */}
@@ -42,7 +42,7 @@ export function CaseStudyLayout({ study, children }: { study: CaseStudy; childre
             {children}
           </article>
         </CaseStudyBody>
-      </div>
+      </Reveal>
 
       {/* Full-width footer attached to the bottom of the page */}
       <div aria-hidden className="h-[60px] w-full shrink-0" />

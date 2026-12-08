@@ -30,11 +30,11 @@ export function SidebarPageLayout({
 }) {
   return (
     <div className="flex min-h-dvh flex-col items-center pt-5">
-      <div className="sticky top-5 z-10 tablet:static">
+      <Reveal trigger="mount" className="sticky top-5 z-10 tablet:static">
         <Nav />
-      </div>
+      </Reveal>
 
-      <Reveal trigger="mount" className="flex w-full flex-col items-center gap-5 p-5 desktop:px-[60px] desktop:pb-0">
+      <Reveal trigger="mount" delay={0.1} className="flex w-full flex-col items-center gap-5 p-5 desktop:px-[60px] desktop:pb-0">
         <div
           className="flex w-full flex-col items-center gap-[5px] overflow-clip rounded-card p-10 tablet:px-[60px] desktop:px-20 desktop:pb-20 desktop:pt-[60px]"
           style={{ background: heroBackground }}
@@ -46,6 +46,7 @@ export function SidebarPageLayout({
       <div className="flex w-full items-start justify-center gap-2.5 px-5 desktop:px-[60px]">
         <Reveal
           trigger="mount"
+          delay={0.2}
           className="sticky top-2.5 z-[2] hidden h-[98vh] w-[23%] shrink-0 monitor:w-[20%] flex-col items-start justify-between gap-5 pb-[39px] pt-20 tablet:flex"
         >
           <div className="flex w-full flex-col justify-center gap-2.5">
@@ -56,6 +57,7 @@ export function SidebarPageLayout({
 
         <Reveal
           trigger="mount"
+          delay={0.25}
           className={`z-[2] flex min-w-0 flex-[2] flex-col items-start justify-center overflow-clip rounded-card bg-light-blue ${contentClassName}`}
         >
           {children}

@@ -177,6 +177,12 @@ html[data-custom-cursor] textarea {
   cursor: text;
 }
 
+/* Loading intro (src/components/IntroOverlay.tsx): only shown while <html data-intro="playing">,
+   which the inline boot script decides before first paint. No JS → never shown. */
+#intro { display: none; }
+html[data-intro="playing"] #intro { display: flex; }
+html[data-intro="playing"] { overflow: hidden; }
+
 /* Same 14px phone minimum for one-off body text (list rows, name line) not using .text-body */
 @utility mobile-body {
   @media (width < 810px) {

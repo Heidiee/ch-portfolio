@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { CustomCursor } from "@/components/CustomCursor";
+import { IntroOverlay } from "@/components/IntroOverlay";
 import { fontVariables } from "@/lib/fonts";
 import { asset } from "@/lib/assets";
+import { INTRO_BOOT_SCRIPT } from "@/lib/intro-boot";
 import { site } from "@/lib/site";
 import "./globals.css";
 
@@ -33,8 +35,18 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={fontVariables}>
+    // data-intro is set by the boot script before first paint → suppress the attribute mismatch
+    <html lang="en" className={fontVariables} suppressHydrationWarning>
       <body className="min-h-dvh bg-light-blue">
+        {/*
+          Intro boot script: decides before first paint whether the loading intro plays (once per session).
+          Emitted as raw server HTML so the browser runs it while parsing, before anything paints.
+          (next/script "beforeInteractive" only queues inline scripts until Next's runtime loads,
+          and a React <script> element triggers a client warning.) React hydrates the wrapper's
+          innerHTML untouched, so it never re-renders the script.
+        */}
+        <div hidden dangerouslySetInnerHTML={{ __html: `<script>${INTRO_BOOT_SCRIPT}</script>` }} />
+        <IntroOverlay />
         {children}
         <CustomCursor />
       </body>
