@@ -16,11 +16,4 @@ export const site = {
     "https://drive.google.com/file/d/1nIDzuQMinnpeBk5FPaoXx8p_sTzZtGlN/view?usp=sharing",
 } as const;
 
-export type NavItem = { label: string; href: string };
-
-export const primaryNav: NavItem[] = [
-  { label: "Home", href: "/" },
-  { label: "Works", href: "/#work" },
-  { label: "About", href: "/about" },
-  { label: "Sandbox", href: "/sandbox" },
-];
+// Primary nav items live in src/components/Nav.tsx (with their icons).

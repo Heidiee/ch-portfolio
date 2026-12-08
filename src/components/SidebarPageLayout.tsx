@@ -30,7 +30,7 @@ export function SidebarPageLayout({
 }) {
   return (
     <div className="flex min-h-dvh flex-col items-center pt-5">
-      <Reveal trigger="mount" className="sticky top-5 z-10 tablet:static">
+      <Reveal trigger="mount" className="sticky top-2.5 z-30 hidden w-full px-5 tablet:flex desktop:px-[60px]">
         <Nav />
       </Reveal>
 
@@ -47,6 +47,7 @@ export function SidebarPageLayout({
         <Reveal
           trigger="mount"
           delay={0.2}
+          data-nav-dock
           className="sticky top-2.5 z-[2] hidden h-[98vh] w-[23%] shrink-0 monitor:w-[20%] flex-col items-start justify-between gap-5 pb-[39px] pt-20 tablet:flex"
         >
           <div className="flex w-full flex-col justify-center gap-2.5">

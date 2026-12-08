@@ -166,17 +166,6 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Custom cursor: hide the native one only for fine pointers when JS cursor is mounted */
-html[data-custom-cursor] body,
-html[data-custom-cursor] a,
-html[data-custom-cursor] button {
-  cursor: none;
-}
-html[data-custom-cursor] input,
-html[data-custom-cursor] textarea {
-  cursor: text;
-}
-
 /* Loading intro (src/components/IntroOverlay.tsx): only shown while <html data-intro="playing">,
    which the inline boot script decides before first paint. No JS → never shown. */
 #intro { display: none; }
@@ -199,3 +188,45 @@ html[data-intro="playing"] { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Cozy loop (src/components/home/CozyHero.tsx): one shared 6s cycle so the pour, the cup and the
+   hair-bun stay in sync. 0–50% pour + fill · 50–80% hold full · 80–100% drain / un-draw. */
+.cozy-bun {
+  stroke-dasharray: 1;
+  animation: cozy-bun 6s var(--ease-framer, ease-in-out) infinite;
+}
+.cozy-stream {
+  stroke-dasharray: 1.5 0.55;
+  animation: cozy-stream-flow 0.5s linear infinite, cozy-stream-on 6s ease-in-out infinite;
+}
+.cozy-coffee {
+  transform-box: fill-box;
+  transform-origin: 50% 60%;
+  animation: cozy-coffee 6s cubic-bezier(0.45, 0, 0.3, 1) infinite;
+}
+@keyframes cozy-bun {
+  0% { stroke-dashoffset: 1; }
+  28%, 82% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -1; }
+}
+@keyframes cozy-stream-flow {
+  from { stroke-dashoffset: 2.05; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes cozy-stream-on {
+  0%, 52%, 100% { opacity: 0; }
+  4%, 46% { opacity: 1; }
+}
+@keyframes cozy-coffee {
+  0%, 6% { opacity: 0; transform: scale(0.15); }
+  12% { opacity: 1; }
+  50%, 84% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.15); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cozy-bun, .cozy-stream, .cozy-coffee { animation: none; }
+  .cozy-stream { stroke-dasharray: none; }
+}
+
+/* Docked nav (src/components/Nav.tsx) carries its own copy of the page's [data-dock-hide] bar */
+html[data-nav-docked] [data-dock-hide] { visibility: hidden; }

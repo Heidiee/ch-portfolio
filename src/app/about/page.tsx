@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { TechStack } from "@/components/about/TechStack";
 import Image from "next/image";
 import { SidebarPageLayout } from "@/components/SidebarPageLayout";
 import { HoverScale } from "@/components/about/HoverScale";
@@ -246,12 +247,14 @@ export default function AboutPage() {
       toc={[
         { label: "About me", id: "experience" },
         { label: "Design values", id: "value" },
+        { label: "Tech stack", id: "tools" },
         { label: "Interest", id: "interest" },
       ]}
       contentClassName="gap-20 px-[30px] pb-[30px] pt-0 shadow-indigo-tight tablet:pt-20"
     >
       <ExperienceSection />
       <ValuesSection />
+      <TechStack />
       <InterestSection />
     </SidebarPageLayout>
   );

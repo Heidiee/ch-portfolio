@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from "next";
-import { CustomCursor } from "@/components/CustomCursor";
 import { IntroOverlay } from "@/components/IntroOverlay";
 import { fontVariables } from "@/lib/fonts";
 import { asset } from "@/lib/assets";
@@ -36,7 +35,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     // data-intro is set by the boot script before first paint → suppress the attribute mismatch
-    <html lang="en" className={fontVariables} suppressHydrationWarning>
+    <html lang="en" className={fontVariables} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body className="min-h-dvh bg-light-blue">
         {/*
           Intro boot script: decides before first paint whether the loading intro plays (once per session).
@@ -48,7 +47,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <div hidden dangerouslySetInnerHTML={{ __html: `<script>${INTRO_BOOT_SCRIPT}</script>` }} />
         <IntroOverlay />
         {children}
-        <CustomCursor />
       </body>
     </html>
   );

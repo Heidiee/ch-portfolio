@@ -1,8 +1,6 @@
 // Case-study registry. Structure (titles, hero, TOC) comes from docs/pages/<slug>.md.
 // Section bodies are still TODO — port them from each page doc (copy is verbatim there).
 
-import type { NavItem } from "@/lib/site";
-
 export type TocItem = { label: string; id: string };
 
 export type CaseStudy = {
@@ -12,21 +10,20 @@ export type CaseStudy = {
   hero: string;
   /** Sticky side table of contents, in page order */
   toc: TocItem[];
-  /** Nav pill items for this case study (Framer nav_3 case-study variants) */
-  nav: NavItem[];
+  /** Full ↔ Summary versions, shown as a toggle under the title (Transit, Lyft). The site nav itself
+   *  is the same everywhere, with "Works" selected on case studies. */
+  versions?: { label: string; href: string }[];
   /** Page doc with the full section-by-section spec */
   doc: string;
   draft?: boolean;
 };
 
-const lyftNav: NavItem[] = [
-  { label: "Home", href: "/" },
-  { label: "Lyft", href: "/lyft" },
+const lyftVersions = [
+  { label: "Full case study", href: "/lyft" },
   { label: "Summary", href: "/lyft_s" },
 ];
-const transitNav: NavItem[] = [
-  { label: "Home", href: "/" },
-  { label: "Transit", href: "/transit" },
+const transitVersions = [
+  { label: "Full case study", href: "/transit" },
   { label: "Summary", href: "/transit_s" },
 ];
 
@@ -46,7 +43,7 @@ export const caseStudies: CaseStudy[] = [
       ["User outcome", "outcome"],
       ["Reflection", "reflection"],
     ]),
-    nav: transitNav,
+    versions: transitVersions,
     doc: "docs/pages/transit.md",
   },
   {
@@ -58,7 +55,7 @@ export const caseStudies: CaseStudy[] = [
       ["Decisions", "decisions"],
       ["User outcome", "outcome"],
     ]),
-    nav: transitNav,
+    versions: transitVersions,
     doc: "docs/pages/transit_s.md",
   },
   {
@@ -74,11 +71,6 @@ export const caseStudies: CaseStudy[] = [
       ["User outcome", "user-outcome"],
       ["Reflection", "reflection"], // Framer link had no anchor — fixed here
     ]),
-    // Framer's "Pinch" nav item pointed at the draft /prism — fixed to /pinch
-    nav: [
-      { label: "Home", href: "/" },
-      { label: "Pinch", href: "/pinch" },
-    ],
     doc: "docs/pages/pinch.md",
   },
   {
@@ -94,7 +86,7 @@ export const caseStudies: CaseStudy[] = [
       ["User outcome", "outcome"],
       ["Reflection", "reflection"],
     ]),
-    nav: lyftNav,
+    versions: lyftVersions,
     doc: "docs/pages/lyft.md",
   },
   {
@@ -106,7 +98,7 @@ export const caseStudies: CaseStudy[] = [
       ["Decisions", "decisions"],
       ["User outcome", "outcome"],
     ]),
-    nav: lyftNav,
+    versions: lyftVersions,
     doc: "docs/pages/lyft_s.md",
   },
   // Drafts in Framer (not published): /foid, /prism. Add them here when ready, with draft: true.

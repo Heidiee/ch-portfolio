@@ -24,7 +24,7 @@ export function Footer({ mode = "light" }: { mode?: "light" | "dark" }) {
 
   return (
     <footer
-      className={`mt-auto flex w-full flex-col gap-10 overflow-hidden rounded-t-card px-5 pb-12 pt-9 tablet:px-[60px] ${
+      className={`mt-auto flex w-full flex-col gap-10 overflow-hidden rounded-t-card px-5 pb-[120px] pt-9 tablet:px-[60px] tablet:pb-12 ${
         dark ? "bg-dark-blue-gray" : "bg-[linear-gradient(180deg,#F7FCFF_0%,#E1ECF4_100%)]"
       }`}
     >

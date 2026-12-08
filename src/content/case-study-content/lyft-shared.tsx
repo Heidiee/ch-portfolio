@@ -257,7 +257,6 @@ export function LyftNextCard() {
     <Reveal className="w-full">
       <Link
         href="/transit"
-        data-cursor="case-study"
         className="flex w-full flex-col items-start justify-center gap-5 rounded-card bg-dark-blue-gray px-5 pb-[30px] pt-5"
       >
         <p className="text-body !text-grey">Next</p>

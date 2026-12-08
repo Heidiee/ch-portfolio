@@ -6,7 +6,7 @@ import { asset } from "@/lib/assets";
  * Framer `card_2` (vIa9cZMdZ), docs/components.md §3.1.
  * Root: column, gap 10, padding 10/10/20, radius 20, bg rgba(225,237,245,.5).
  * Image radius 14 at natural aspect; tag pills (top of image) fade in on hover (0.4s tween),
- * Dark blue fill with Blue-gray text. Hovering shows the "View Case Study" cursor.
+ * Dark blue fill with Blue-gray text.
  */
 export function ProjectCard({
   href,
@@ -50,7 +50,7 @@ export function ProjectCard({
   if (placeholder) return <div aria-hidden className="hidden w-full flex-1 opacity-0 desktop:block">{body}</div>;
 
   return (
-    <Link href={href ?? "#"} data-cursor="case-study" className="block w-full flex-1">
+    <Link href={href ?? "#"} className="block w-full flex-1">
       {body}
     </Link>
   );

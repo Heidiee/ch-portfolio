@@ -6,6 +6,7 @@ import { asset } from "@/lib/assets";
 import type { CaseStudy } from "@/content/case-studies";
 import { CaseStudyBody } from "./CaseStudyBody";
 import { ScrollScaleHero } from "./ScrollScaleHero";
+import { VersionToggle } from "./VersionToggle";
 
 /**
  * Shared case-study template (docs/components-and-layout.md §A.3):
@@ -16,15 +17,19 @@ export function CaseStudyLayout({ study, children }: { study: CaseStudy; childre
   return (
     // overflow-x-clip (not hidden) keeps full-bleed media from causing sideways scroll without breaking sticky
     <div className="flex min-h-dvh flex-col items-center overflow-x-clip pt-5">
-      <Reveal trigger="mount" className="sticky top-5 z-10 desktop:static">
-        <Nav items={study.nav} />
+      {/* Scrolls away with the page (not sticky on case studies); same column as the title */}
+      <Reveal trigger="mount" className="z-30 hidden w-full justify-center px-5 tablet:flex tablet:px-[60px]">
+        <div className="w-full desktop:w-[80%]">
+          <Nav current="Works" />
+        </div>
       </Reveal>
 
       <Reveal trigger="mount" delay={0.1} className="flex w-full flex-col items-center gap-10 pt-[100px]">
         <div className="flex w-full justify-center px-5 tablet:px-[60px]">
-          <h1 id="case-study-title" className="text-h2 w-full desktop:w-[80%]">
-            {study.title}
-          </h1>
+          <div id="case-study-title" className="flex w-full flex-col items-start gap-5 desktop:w-[80%]">
+            <h1 className="text-h2 w-full">{study.title}</h1>
+            {study.versions ? <VersionToggle versions={study.versions} /> : null}
+          </div>
         </div>
         {/* Full-bleed hero that narrows to the title's width as you scroll */}
         <ScrollScaleHero image={asset(study.hero)} alt="" alignToId="case-study-title" />
