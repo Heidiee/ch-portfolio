@@ -38,7 +38,7 @@ export function Tabs({ tabs }: { tabs: { label: string; content: ReactNode }[] }
               <motion.span
                 layoutId={`${id}-pill`}
                 transition={spring}
-                className="absolute inset-0 rounded-[20px] bg-light-blue shadow-[0_1px_2px_rgba(0,0,0,0.06)]"
+                className="absolute inset-0 rounded-[20px] bg-light-blue"
               />
             ) : null}
             <span className="relative">{t.label}</span>

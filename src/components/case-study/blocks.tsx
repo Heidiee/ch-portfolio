@@ -156,21 +156,19 @@ export function Video({
   );
 }
 
-/** Light-blue media card (Framer `image` wrapper). `shadow` = SH-card. */
+/** Light-blue media card (Framer `image` wrapper). No shadow (case-study content is flat). */
 export function MediaCard({
   children,
   caption,
-  shadow = true,
   className = "",
 }: {
   children: ReactNode;
   caption?: ReactNode;
-  shadow?: boolean;
   className?: string;
 }) {
   return (
     <Reveal
-      className={`flex w-full flex-col items-center justify-center gap-[5px] rounded-card bg-light-blue p-2.5 ${shadow ? "shadow-ice-glow" : ""} ${className}`}
+      className={`flex w-full flex-col items-center justify-center gap-[5px] rounded-card bg-light-blue p-2.5 ${className}`}
     >
       {children}
       {caption ? (
@@ -191,7 +189,7 @@ export function ImageCards({
   return (
     <div className="flex w-full flex-col items-stretch justify-center gap-2.5 desktop:flex-row">
       {items.map((it) => (
-        <Reveal key={it.src} className="flex flex-1 flex-col items-start gap-[5px] rounded-card bg-light-blue p-2.5 shadow-ice-glow">
+        <Reveal key={it.src} className="flex flex-1 flex-col items-start gap-[5px] rounded-card bg-light-blue p-2.5">
           <Img src={it.src} height={imageHeight} radius={15} />
           <P>{it.caption}</P>
         </Reveal>
@@ -249,27 +247,142 @@ export function RuleColumns({ columns }: { columns: { title: string; lines: Reac
   );
 }
 
-/** Bordered data table (interview table). `widths` are flex-grow ratios per column, e.g. [1,1,2]. */
-export function DataTable({ head, rows, widths }: { head: string[]; rows: ReactNode[][]; widths?: number[] }) {
-  const w = (i: number) => ({ flex: `${widths?.[i] ?? 1} 1 0%` });
+/**
+ * Large numeral for ordered items ("1.", "2.", …), matching the Pinch case study's numbered
+ * cards: Heading 2 style (Bricolage Grotesque 400, black, ls -0.06em; 2.24/2.8/3.5rem), set
+ * above the item's text. Pass `label` when the number stands in for visible text
+ * (e.g. "Question 1") so screen readers announce it.
+ */
+export function Numeral({ n, label }: { n: number; label?: string }) {
   return (
-    <Reveal className="flex w-full flex-col gap-[19px] overflow-clip rounded-card border-[3px] border-light-blue p-2.5 tablet:p-5">
-      <div className="flex items-start gap-5">
-        {head.map((h, i) => (
-          <h4 key={h} className="text-h5 !text-black" style={w(i)}>
-            {h}
-          </h4>
-        ))}
+    <span
+      aria-hidden={label ? undefined : true}
+      aria-label={label}
+      role={label ? "img" : undefined}
+      className="text-h2 block leading-none"
+    >
+      {n}.
+    </span>
+  );
+}
+
+/**
+ * Research plan: a framing insight plus the questions and methods that follow from it.
+ * Desktop (≥1200): insight card full width, then questions | methods side by side (3fr / 2fr).
+ * Tablet & phone: the three cards stack. Questions use large Bricolage numerals ("1."), methods a bulleted list.
+ * Card style: light Blue-gray tint, 0.5px Grid BG border, radius 20; plain h5 headers.
+ */
+export function ResearchPlan({
+  insight,
+  questions,
+  methods,
+  titles = { insight: "User insight", questions: "Research questions", methods: "UX Methods" },
+}: {
+  insight: ReactNode;
+  questions: ReactNode[];
+  methods: ReactNode[];
+  titles?: { insight: string; questions: string; methods: string };
+}) {
+  const card = "flex flex-col gap-4 rounded-card border-[0.5px] border-grid-bg bg-blue-gray/40 p-5";
+  const head = (t: string) => <h4 className="text-h5 !text-black">{t}</h4>;
+  return (
+    <Reveal className="grid w-full grid-cols-1 gap-2.5 desktop:grid-cols-[3fr_2fr]">
+      <div className={`${card} desktop:col-span-2`}>
+        {head(titles.insight)}
+        <p className="text-body !text-black desktop:max-w-[60ch]">{insight}</p>
       </div>
-      {rows.map((r, ri) => (
-        <div key={ri} className="flex items-start gap-5">
-          {r.map((cell, i) => (
-            <p key={i} className="text-body" style={w(i)}>
-              {cell}
-            </p>
+
+      <div className={card}>
+        {head(titles.questions)}
+        <ol className="flex flex-col gap-5">
+          {questions.map((q, i) => (
+            <li key={i} className="flex flex-col items-start gap-2">
+              <Numeral n={i + 1} />
+              <p className="text-body">{q}</p>
+            </li>
           ))}
-        </div>
-      ))}
+        </ol>
+      </div>
+
+      <div className={card}>
+        {head(titles.methods)}
+        <ul className="flex flex-col gap-3">
+          {methods.map((m, i) => (
+            <li key={i} className="flex items-start gap-3">
+              <span aria-hidden className="mt-[0.55em] size-1.5 shrink-0 rounded-full bg-dark-blue" />
+              <p className="text-body">{m}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </Reveal>
+  );
+}
+
+/**
+ * Data table (interview table). `widths` are relative column widths, e.g. [1, 1.5, 2].
+ * Desktop (≥1200): a real <table> in a tinted card — Blue-gray header row, hairline row dividers,
+ * first column in black as the row anchor.
+ * Tablet & phone: the columns are too narrow to read, so each row becomes its own card:
+ * the first column is the card title, remaining columns follow with their header as a small label.
+ */
+export function DataTable({ head, rows, widths }: { head: string[]; rows: ReactNode[][]; widths?: number[] }) {
+  const total = head.reduce((s, _, i) => s + (widths?.[i] ?? 1), 0);
+  const pct = (i: number) => `${(((widths?.[i] ?? 1) / total) * 100).toFixed(2)}%`;
+  const card = "rounded-card border-[0.5px] border-grid-bg bg-blue-gray/40";
+
+  return (
+    <Reveal className="w-full">
+      {/* Desktop: table */}
+      <div className={`hidden overflow-hidden desktop:block ${card}`}>
+        <table className="w-full table-fixed border-collapse text-left">
+          <colgroup>
+            {head.map((h, i) => (
+              <col key={h} style={{ width: pct(i) }} />
+            ))}
+          </colgroup>
+          <thead className="bg-blue-gray">
+            <tr>
+              {head.map((h) => (
+                <th key={h} scope="col" className="text-h5 px-5 py-3 align-bottom font-normal !text-black">
+                  {h}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r, ri) => (
+              <tr key={ri} className="border-t-[0.5px] border-grid-bg">
+                {r.map((cell, i) => (
+                  <td key={i} className={`text-body px-5 py-4 align-top ${i === 0 ? "!text-black" : ""}`}>
+                    {cell}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      {/* Tablet & phone: one card per row */}
+      <ol className="flex flex-col gap-2.5 desktop:hidden">
+        {rows.map((r, ri) => (
+          <li key={ri} className={`flex flex-col gap-4 p-5 ${card}`}>
+            <div className="flex flex-col items-start gap-2">
+              <Numeral n={ri + 1} label={`${head[0]} ${ri + 1}`} />
+              <p className="text-body font-medium !text-black">{r[0]}</p>
+            </div>
+            <dl className="flex flex-col gap-3 border-t-[0.5px] border-grid-bg pt-4">
+              {r.slice(1).map((cell, i) => (
+                <div key={i} className="flex flex-col gap-1">
+                  <dt className="text-[0.75rem] uppercase leading-[1.4em] tracking-[0.06em] text-dark-grey">{head[i + 1]}</dt>
+                  <dd className="text-body">{cell}</dd>
+                </div>
+              ))}
+            </dl>
+          </li>
+        ))}
+      </ol>
     </Reveal>
   );
 }
@@ -283,7 +396,7 @@ export function CalloutPair({ items }: { items: { label: string; text: ReactNode
       {items.map((it, i) => (
         <Reveal
           key={it.label}
-          className={`flex flex-1 gap-5 rounded-card border-[0.5px] border-grid-bg px-5 pb-[30px] pt-5 shadow-card-soft ${
+          className={`flex flex-1 gap-5 rounded-card border-[0.5px] border-grid-bg px-5 pb-[30px] pt-5 ${
             i === 0 ? "bg-light-blue" : "bg-blue-gray"
           }`}
         >

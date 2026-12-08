@@ -129,10 +129,10 @@ function ExperienceEntry({ logo, company, roles }: Entry) {
             key={r.position}
             className="flex flex-col items-start justify-between desktop:flex-row desktop:items-center desktop:gap-2.5"
           >
-            <span className={`${MINI} flex-1 ${r.small ? "text-[0.7rem] desktop:text-[0.9rem]" : "text-[0.9rem]"}`}>
+            <span className={`${MINI} flex-1 ${r.small ? "mobile-body text-[0.7rem] desktop:text-[0.9rem]" : "text-[0.9rem]"}`}>
               {r.position}
             </span>
-            <span className={`${MINI} text-[0.7rem] desktop:text-[0.9rem]`}>{r.date}</span>
+            <span className={`${MINI} mobile-body text-[0.7rem] desktop:text-[0.9rem]`}>{r.date}</span>
           </div>
         ))}
       </div>

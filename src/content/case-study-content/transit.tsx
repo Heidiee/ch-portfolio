@@ -9,7 +9,7 @@ import {
   MediaCard,
   MetaTable,
   P,
-  RuleColumns,
+  ResearchPlan,
   TabGallery,
   TextBlock,
   Video,
@@ -67,27 +67,14 @@ export default function TransitContent() {
         <P>Understanding personal bias and re-evaluate key research points moving forward with the project.</P>
       </TextBlock>
 
-      <RuleColumns
-        columns={[
-          {
-            title: "User insight",
-            lines: [
-              "Users who are older/unfamiliar with public transport struggle to understand icons and symbols that the younger generation do.",
-            ],
-          },
-          {
-            title: "Research questions",
-            lines: [
-              "Which part of the interface is difficult to understand?",
-              "What information is the most important for the user to know?",
-              "Which information is unnecessary in a simplified version of the app?",
-            ],
-          },
-          {
-            title: "UX Methods",
-            lines: ["Conducting usability testing", "Researching different solutions for industry benchmarking"],
-          },
+      <ResearchPlan
+        insight="Users who are older/unfamiliar with public transport struggle to understand icons and symbols that the younger generation do."
+        questions={[
+          "Which part of the interface is difficult to understand?",
+          "What information is the most important for the user to know?",
+          "Which information is unnecessary in a simplified version of the app?",
         ]}
+        methods={["Conducting usability testing", "Researching different solutions for industry benchmarking"]}
       />
 
       <div id="hmw" className="w-full scroll-mt-5">
@@ -115,7 +102,7 @@ export default function TransitContent() {
 
       <DataTable
         head={["Question", "Information", "Results"]}
-        widths={[1, 1.5, 2]}
+        widths={[1.4, 1.3, 2]}
         rows={[
           [
             "What do users immediately assume as the method of finding a route?",
@@ -173,7 +160,7 @@ export default function TransitContent() {
         </P>
       </CaseStudySection>
 
-      <MediaCard shadow={false}>
+      <MediaCard>
         <Img src="yTPS90CDPMBvW45joQ9PbzeomLQ.png" border phoneHeight="36vh" objectPosition="69.8% 52.2%" />
       </MediaCard>
       <TextBlock heading="A simplified user interface to eliminate unnecessary cognitive load for older users">
@@ -183,7 +170,7 @@ export default function TransitContent() {
         </P>
       </TextBlock>
 
-      <MediaCard shadow={false}>
+      <MediaCard>
         <Img src="TPOa2MuwpPhV3icRY29PJrSz2p4.png" border phoneHeight="36vh" objectPosition="66.2% 52%" />
       </MediaCard>
       <TextBlock heading="Reducing accidental user error when exiting a page">
@@ -196,7 +183,7 @@ export default function TransitContent() {
         </P>
       </TextBlock>
 
-      <MediaCard shadow={false}>
+      <MediaCard>
         <Img src="ilwc5rQcd8PL77OzkzU3FjxXs.png" border height={300} />
       </MediaCard>
       <TextBlock heading="Restructuring complex pages by adjusting typography and implementing clear content hierarchy">
@@ -207,7 +194,7 @@ export default function TransitContent() {
         </P>
       </TextBlock>
 
-      <MediaCard shadow={false}>
+      <MediaCard>
         <Img src="cCm8FADjKm0Tn5jax8rUgDCZE.png" border height={300} phoneHeight="36vh" />
       </MediaCard>
       <TextBlock heading="Adding voice command feature to help users experiencing cognitive challenges">

@@ -10,7 +10,7 @@ function ProblemCards({ items }: { items: { src: string; caption: string }[] }) 
       {items.map((it) => (
         <Reveal
           key={it.src}
-          className="flex flex-1 flex-col items-start gap-[5px] rounded-card bg-light-blue p-2.5 shadow-ice-glow"
+          className="flex flex-1 flex-col items-start gap-[5px] rounded-card bg-light-blue p-2.5"
         >
           <Img src={it.src} height={200} radius={15} />
           <P>{it.caption}</P>
@@ -82,7 +82,7 @@ export default function TransitSummaryContent() {
         </P>
       </CaseStudySection>
 
-      <MediaCard shadow={false}>
+      <MediaCard>
         <Img src="6Olc9oknlPhLqJ5W2KTpG4zS0.png" border phoneHeight="36vh" objectPosition="69.8% 52.2%" />
         <Img src="doM3mmaZG1OZGWqcnMDuZzdtQ.png" border phoneHeight="36vh" objectPosition="69.8% 52.2%" />
         <Img src="IwUN7SqEvRIy2HEhVLzVJO1rjrw.png" border phoneHeight="36vh" objectPosition="69.8% 52.2%" />

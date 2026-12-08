@@ -135,6 +135,19 @@
     .text-body-small { font-size: 0.8rem; }
   }
 
+  /*
+   * Mobile readability rules (Phone breakpoint, < 810px):
+   *  - Body copy is never smaller than 14px (Framer phone Body was 0.64rem ≈ 10px).
+   *  - Section headings (Heading 5, 6, 6b) are 16px so they stay clearly above body text
+   *    (Framer phone sizes were ≈12px / 14.4px). Heading 2 and 4 keep their Framer sizes.
+   * UI labels (nav buttons, tabs, tag pills, .text-body-small eyebrows) are intentionally unchanged.
+   * One-off body text outside these classes uses the `mobile-body` utility below.
+   */
+  @media (width < 810px) {
+    .text-body, .text-body-bold { font-size: 0.875rem; }
+    .text-h5, .text-h6, .text-h6b { font-size: 1rem; }
+  }
+
   /* Default link style (Framer sYLX8smPQ): Blue-gray → Light blue on hover */
   .link-default { color: var(--color-blue-gray); transition: color 0.2s var(--ease-framer); }
   .link-default:hover { color: var(--color-light-blue); }
@@ -162,6 +175,13 @@ html[data-custom-cursor] button {
 html[data-custom-cursor] input,
 html[data-custom-cursor] textarea {
   cursor: text;
+}
+
+/* Same 14px phone minimum for one-off body text (list rows, name line) not using .text-body */
+@utility mobile-body {
+  @media (width < 810px) {
+    font-size: 0.875rem !important;
+  }
 }
 
 /* Img blocks with a phone-specific height (Framer: e.g. 36vh on Phone) */

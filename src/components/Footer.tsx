@@ -5,6 +5,10 @@ import { site } from "@/lib/site";
  * Framer `Footer` (JabVPpd2s), docs/components.md §6.1.
  * Variants: "light" (gradient bg, dark-grey links) / "dark" (Dark blue-gray bg, Blue-gray links).
  * Phone variants stack the links row vertically (gap 20, align end) — handled responsively.
+ *
+ * Site-wide placement: a full-width band attached to the bottom of the page. Only the top corners
+ * are rounded. `mt-auto` pins it to the bottom of the window on short pages (page roots are
+ * `min-h-dvh flex-col`). Inner content uses the page gutters (20px phone, 60px tablet+).
  */
 export function Footer({ mode = "light" }: { mode?: "light" | "dark" }) {
   const dark = mode === "dark";
@@ -20,7 +24,7 @@ export function Footer({ mode = "light" }: { mode?: "light" | "dark" }) {
 
   return (
     <footer
-      className={`flex w-full flex-col gap-10 overflow-hidden rounded-card px-5 py-9 ${
+      className={`mt-auto flex w-full flex-col gap-10 overflow-hidden rounded-t-card px-5 pb-12 pt-9 tablet:px-[60px] ${
         dark ? "bg-dark-blue-gray" : "bg-[linear-gradient(180deg,#F7FCFF_0%,#E1ECF4_100%)]"
       }`}
     >

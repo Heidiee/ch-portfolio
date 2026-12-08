@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 // Home — docs/pages/home.md
 export default function Home() {
   return (
-    <div className="flex flex-col items-center py-5">
+    <div className="flex min-h-dvh flex-col items-center pt-5">
       {/* nav_3: Works becomes selected while #work is in view. Sticky on Phone (top 20). */}
       <div className="sticky top-5 z-10 tablet:static tablet:z-[1]">
         <Nav spy={{ id: "work", href: "/#work" }} />
@@ -31,9 +31,9 @@ export default function Home() {
           {/* Name row + headline */}
           <div className="flex w-full flex-col items-start justify-center gap-2.5">
             <div className="flex w-full items-center justify-start gap-0.5 tablet:justify-center tablet:gap-2.5">
-              <p className="text-[0.8rem] leading-[1.4em] text-darker-grey tablet:text-[1.2rem]">Celine Hermanto</p>
+              <p className="mobile-body text-[0.8rem] leading-[1.4em] text-darker-grey tablet:text-[1.2rem]">Celine Hermanto</p>
               <Image src="/icons/arrow.svg" alt="" width={23} height={25} className="h-[19px] w-auto tablet:h-[25px] monitor:h-7" />
-              <p className="text-[0.8rem] leading-[1.4em] text-darker-grey tablet:text-[1.2rem]">Product Design</p>
+              <p className="mobile-body text-[0.8rem] leading-[1.4em] text-darker-grey tablet:text-[1.2rem]">Product Design</p>
             </div>
             <h1 className="text-h2 w-full text-left tablet:text-center">
               Bringing an artist&apos;s eye into tech <br className="hidden desktop:inline" />
@@ -98,10 +98,12 @@ export default function Home() {
             />
             <ProjectCard placeholder image="GUQCDJkD0OkYS4q90GlCYS6omw.jpg" title="" tags={[]} />
           </div>
-          <div className="h-[100px] w-full" />
-          <Footer mode="light" />
         </div>
       </section>
+
+      {/* Full-width footer attached to the bottom of the page */}
+      <div aria-hidden className="h-[100px] w-full shrink-0" />
+      <Footer mode="light" />
     </div>
   );
 }

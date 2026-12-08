@@ -159,7 +159,7 @@ export default function LyftContent() {
         </P>
       </CaseStudySection>
 
-      <MediaCard shadow={false}>
+      <MediaCard>
         <Img src="oHg3rZ2lmBjIIuAYfs0Fa2TZIo.png" alt="Solution A" />
         <Img src="rancVuZP198NbsasnqoC9YV5c0.png" alt="Solution B" />
       </MediaCard>
@@ -172,7 +172,7 @@ export default function LyftContent() {
         </P>
       </TextBlock>
 
-      <MediaCard shadow={false}>
+      <MediaCard>
         <Img src="kCxVQKhbLM584xfQH62eyj0KQo.png" alt="Test 1" />
         <Img src="iM4e1tGCpJetEiL0LQiNBfajomo.png" alt="Test 2" />
         <Img src="2WFkjeoyNqiMwAvSSC2uDzuv8.png" alt="Test 3" />

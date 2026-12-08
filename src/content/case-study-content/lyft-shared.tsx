@@ -92,7 +92,7 @@ export function LyftProblem({ id }: { id?: string }) {
 /** 4.2.5 original screenflow card. */
 export function LyftOriginalScreenflow() {
   return (
-    <MediaCard shadow={false} className="!gap-2.5">
+    <MediaCard className="!gap-2.5">
       <P className="w-full px-1">Original screenflow</P>
       <Img src="EcFzmTe55uYK09DJcsAYeKKF14.png" alt="Original screenflow, part 1" />
       <Img src="OQPkdEs2U2eMa4JkvrE3NHVKZa0.png" alt="Original screenflow, part 2" />
@@ -102,7 +102,7 @@ export function LyftOriginalScreenflow() {
 
 /** 4.2.8 FINDINGS (Light blue) / HOW MIGHT WE (Dark blue) cards. */
 export function LyftHmw({ monitorFindings = false }: { monitorFindings?: boolean }) {
-  const card = "flex flex-1 items-start gap-5 rounded-card px-5 pb-[30px] pt-5 shadow-card-soft";
+  const card = "flex flex-1 items-start gap-5 rounded-card px-5 pb-[30px] pt-5";
   return (
     <div className="flex w-full flex-col items-stretch justify-center gap-2.5 desktop:flex-row">
       <Reveal className={`${card} border border-blue-gray bg-light-blue`}>

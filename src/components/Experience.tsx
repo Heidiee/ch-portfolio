@@ -25,8 +25,8 @@ export function Experience({
     <div className="flex w-full items-start gap-2.5 overflow-hidden rounded-[30px] py-[3px] pl-[5px] pr-[15px]">
       <Image src={img.src} alt="" width={39} height={39} className="size-[39px] shrink-0 rounded-[10px] object-cover" />
       <div className={`flex flex-col justify-center self-stretch ${color}`}>
-        <p className="text-[0.8rem] font-medium tracking-[-0.02em] tablet:text-base">{company}</p>
-        <p className="whitespace-nowrap text-[0.7rem] leading-[1.4em] tablet:text-[0.8rem]">{position}</p>
+        <p className="mobile-body text-[0.8rem] font-medium tracking-[-0.02em] tablet:text-base">{company}</p>
+        <p className="mobile-body whitespace-nowrap text-[0.7rem] leading-[1.4em] tablet:text-[0.8rem]">{position}</p>
       </div>
     </div>
   );

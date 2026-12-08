@@ -1,4 +1,5 @@
 // /pinch — ported from docs/pages/pinch.md (copy verbatim, including source typos).
+import { FullBleed } from "@/components/case-study/FullBleed";
 import type { ReactNode } from "react";
 import { Reveal } from "@/components/motion/Reveal";
 import { Tabs } from "@/components/case-study/Tabs";
@@ -79,12 +80,16 @@ function SolutionBox({ src, label, heading, children, pb = true }: {
 }
 
 /** Dark stats card row (2b-11). */
-function Stat({ label, value, children, gap = "desktop:gap-5" }: { label: string; value: string; children: ReactNode; gap?: string }) {
+/**
+ * Stat row in the dark research card. The value never wraps ("1 h" stays on one line) and, on
+ * desktop, sits in a fixed-width column so every description starts at the same x.
+ */
+function Stat({ label, value, children }: { label: string; value: string; children: ReactNode }) {
   return (
     <>
       <h4 className="text-h5 !text-[rgb(201,228,246)]">{label}</h4>
-      <div className={`flex w-full flex-col items-start gap-5 desktop:flex-row desktop:items-center ${gap}`}>
-        <span className="font-display text-[5rem] font-normal leading-[1.2em] tracking-[-0.06em] text-blue-gray desktop:text-center desktop:leading-none">
+      <div className="flex w-full flex-col items-start gap-5 desktop:flex-row desktop:items-center">
+        <span className="shrink-0 whitespace-nowrap font-display text-[5rem] font-normal leading-[1.2em] tracking-[-0.06em] text-blue-gray desktop:w-[13.5rem] desktop:leading-none">
           {value}
         </span>
         <p className="text-h6 w-full !text-blue-gray">{children}</p>
@@ -216,7 +221,7 @@ export default function PinchContent() {
         <Stat label="Common wait times" value="40.9%">
           Most users (40.9%) wait around 1 week before making a non-essential purchase over $50 CAD.
         </Stat>
-        <Stat label="User satisfaction" value="1 h" gap="desktop:gap-[30px]">
+        <Stat label="User satisfaction" value="1 hour">
           Those who waited for longer periods of time reported they were satisfied with their purchase unlike those who
           waited only 1 hour.
         </Stat>
@@ -360,7 +365,10 @@ export default function PinchContent() {
         </P>
       </Section>
 
-      <Img src="LlaHl6ol5M0KL3GSjrUMk5aB30c.jpg" radius={20} />
+      {/* AI workflow diagram: 85% of the window width on desktop (centered, rounded); full width, square corners on tablet/phone */}
+      <FullBleed desktopWidth={0.85} className="desktop:overflow-hidden desktop:rounded-card">
+        <Img src="LlaHl6ol5M0KL3GSjrUMk5aB30c.jpg" radius={0} alt="AI-assisted design workflow" />
+      </FullBleed>
 
       <Section rule={false} heading="Slowing down encourages reflection" className="pt-2.5">
         <P>

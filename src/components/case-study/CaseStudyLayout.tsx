@@ -4,41 +4,49 @@ import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/motion/Reveal";
 import { asset } from "@/lib/assets";
 import type { CaseStudy } from "@/content/case-studies";
+import { CaseStudyBody } from "./CaseStudyBody";
 import { ScrollScaleHero } from "./ScrollScaleHero";
-import { SideToc } from "./SideToc";
 
 /**
  * Shared case-study template (docs/components-and-layout.md §A.3):
- * nav → title row (pt 100, H2 at 80%) → hero → 80%-wide row [sticky TOC 1fr | main card 5fr, gap 60] → footer.
+ * nav → title row (pt 100, H2 at 80%) → full-bleed hero that narrows to the title width on scroll → 80%-wide row [sticky TOC 1fr | main card 5fr, gap 60] → footer.
  * Phone: TOC hidden, rows stack.
  */
 export function CaseStudyLayout({ study, children }: { study: CaseStudy; children: ReactNode }) {
   return (
-    <div className="flex flex-col items-center py-5">
+    // overflow-x-clip (not hidden) keeps full-bleed media from causing sideways scroll without breaking sticky
+    <div className="flex min-h-dvh flex-col items-center overflow-x-clip pt-5">
       <div className="sticky top-5 z-10 desktop:static">
         <Nav items={study.nav} />
       </div>
 
-      <Reveal trigger="mount" className="flex w-full flex-col items-center gap-10 px-5 pt-[100px] tablet:px-[60px]">
-        <h1 className="text-h2 w-full desktop:w-[80%]">{study.title}</h1>
-        <div className="w-full desktop:w-[80%]">
-          <ScrollScaleHero image={asset(study.hero)} alt="" />
+      <Reveal trigger="mount" className="flex w-full flex-col items-center gap-10 pt-[100px]">
+        <div className="flex w-full justify-center px-5 tablet:px-[60px]">
+          <h1 id="case-study-title" className="text-h2 w-full desktop:w-[80%]">
+            {study.title}
+          </h1>
         </div>
+        {/* Full-bleed hero that narrows to the title's width as you scroll */}
+        <ScrollScaleHero image={asset(study.hero)} alt="" alignToId="case-study-title" />
       </Reveal>
 
-      <div className="mt-10 flex w-full gap-5 px-5 tablet:px-[60px] desktop:w-[80%] desktop:px-0">
-        <aside className="sticky top-[5px] hidden h-[99vh] flex-1 pt-5 tablet:block">
-          <SideToc items={study.toc} />
-        </aside>
-        {/* `main` (id="project"): no fill, shadow SH-main (indigo-tight), padding 60/40/30/40 (tablet 25/40/30/40, phone 60/30/30/30) */}
-        <article
-          id="project"
-          className="flex min-w-0 flex-[2] flex-col items-start gap-[60px] overflow-clip rounded-card px-[30px] pb-[30px] pt-[60px] shadow-indigo-tight tablet:px-10 tablet:pt-[25px] desktop:flex-[5] desktop:pt-[60px]"
-        >
-          {children}
-          <Footer mode="light" />
-        </article>
+      {/* Same edges as the title row (page gutter, then 80% on desktop) so title, hero and body align */}
+      <div className="mt-10 flex w-full justify-center px-5 tablet:px-[60px]">
+        {/* Side nav (with show/hide toggle) | main card — content centers when the nav is hidden */}
+        <CaseStudyBody toc={study.toc}>
+          {/* `main` (id="project"): no fill, no shadow, padding 60/40/30/40 (tablet 25/40/30/40, phone 60/30/30/30) */}
+          <article
+            id="project"
+            className="flex min-w-0 flex-col items-start gap-[60px] rounded-card px-[30px] pb-[30px] pt-[60px] tablet:px-10 tablet:pt-[25px] desktop:pt-[60px]"
+          >
+            {children}
+          </article>
+        </CaseStudyBody>
       </div>
+
+      {/* Full-width footer attached to the bottom of the page */}
+      <div aria-hidden className="h-[60px] w-full shrink-0" />
+      <Footer mode="light" />
     </div>
   );
 }

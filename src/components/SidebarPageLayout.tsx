@@ -29,7 +29,7 @@ export function SidebarPageLayout({
   contentClassName?: string;
 }) {
   return (
-    <div className="flex flex-col items-center pb-2.5 pt-5">
+    <div className="flex min-h-dvh flex-col items-center pt-5">
       <div className="sticky top-5 z-10 tablet:static">
         <Nav />
       </div>
@@ -59,9 +59,12 @@ export function SidebarPageLayout({
           className={`z-[2] flex min-w-0 flex-[2] flex-col items-start justify-center overflow-clip rounded-card bg-light-blue ${contentClassName}`}
         >
           {children}
-          <Footer mode="light" />
         </Reveal>
       </div>
+
+      {/* Full-width footer attached to the bottom of the page */}
+      <div aria-hidden className="h-20 w-full shrink-0" />
+      <Footer mode="light" />
     </div>
   );
 }
