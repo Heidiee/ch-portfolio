@@ -6,12 +6,14 @@ import { asset } from "@/lib/assets";
  * Framer `card_2` (vIa9cZMdZ), docs/components.md §3.1.
  * Root: column, gap 10, padding 10/10/20, radius 20, bg rgba(225,237,245,.5).
  * Image radius 14 at natural aspect; tag pills (top of image) fade in on hover (0.4s tween),
- * Dark blue fill with Blue-gray text.
+ * Dark blue fill with Blue-gray text. Title + description below the image.
+ * Card text lives in src/content/home-projects.ts.
  */
 export function ProjectCard({
   href,
   image,
   title,
+  description,
   tags,
   placeholder = false,
 }: {
@@ -19,6 +21,8 @@ export function ProjectCard({
   /** Framer asset id */
   image: string;
   title: string;
+  /** Short line under the title */
+  description?: string;
   tags: string[];
   /** Invisible spacer card (Framer used an opacity-0 card to keep a half-width row) */
   placeholder?: boolean;
@@ -43,7 +47,10 @@ export function ProjectCard({
           ))}
         </div>
       </div>
-      <h3 className="text-h6b px-[5px] !text-black">{title}</h3>
+      <div className="flex flex-col gap-1.5 px-[5px]">
+        <h3 className="text-h6b !text-black">{title}</h3>
+        {description ? <p className="text-body !text-darker-grey">{description}</p> : null}
+      </div>
     </div>
   );
 

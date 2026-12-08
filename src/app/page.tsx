@@ -7,6 +7,7 @@ import { Nav } from "@/components/Nav";
 import { HoverLabel } from "@/components/nav/HoverLabel";
 import { NAV_BAR, NAV_ICON, NAV_ITEM, navItemState } from "@/components/nav/styles";
 import { ProjectCard } from "@/components/ProjectCard";
+import { homeProjects } from "@/content/home-projects";
 import { Reveal } from "@/components/motion/Reveal";
 import { site } from "@/lib/site";
 
@@ -82,29 +83,19 @@ export default function Home() {
 
         {/* #work column */}
         <div id="work" className="flex w-full flex-col items-center justify-center desktop:flex-[2]">
-          <div className="flex w-full scroll-mt-[30px] flex-col items-start justify-center gap-2.5 pb-2.5 desktop:flex-row desktop:pt-5">
-            <ProjectCard
-              href="/pinch"
-              image="L2PEPlqSn52of7CGGQ38vvQWVJw.jpg"
-              title="Pinch, an effortless way to keep over-consumption at bay"
-              tags={["Product design", "Experience design"]}
-            />
-            <ProjectCard
-              href="/transit"
-              image="Wq5ofg70v6is75DL8cIiumPIZDU.jpg"
-              title="Adding simple mode for Transit users to improve accessibility"
-              tags={["Product design", "Experience design"]}
-            />
-          </div>
-          <div className="flex w-full flex-col items-start gap-2.5 pb-2.5 desktop:flex-row desktop:pt-5">
-            <ProjectCard
-              href="/lyft"
-              image="GUQCDJkD0OkYS4q90GlCYS6omw.jpg"
-              title="Giving Lyft Users Control Through Transparent Data"
-              tags={["Product design", "Brand guidelines"]}
-            />
-            <ProjectCard placeholder image="GUQCDJkD0OkYS4q90GlCYS6omw.jpg" title="" tags={[]} />
-          </div>
+          {/* Card text (titles, descriptions, tags): edit src/content/home-projects.ts */}
+          {pairs(homeProjects).map((row, i) => (
+            <div
+              key={i}
+              className={`flex w-full flex-col items-start justify-center gap-2.5 pb-2.5 desktop:flex-row desktop:pt-5 ${i === 0 ? "scroll-mt-[30px]" : ""}`}
+            >
+              {row.map((p) => (
+                <ProjectCard key={p.href} {...p} />
+              ))}
+              {/* Odd count: invisible spacer keeps the last card half-width on desktop */}
+              {row.length === 1 ? <ProjectCard placeholder image={row[0].image} title="" tags={[]} /> : null}
+            </div>
+          ))}
         </div>
       </section>
 
@@ -116,6 +107,13 @@ export default function Home() {
 }
 
 /** LinkedIn / Email / Resume: same bar, item size, icon size and states as the nav. */
+/** Split into rows of two (the desktop grid) */
+function pairs<T>(items: T[]): T[][] {
+  const rows: T[][] = [];
+  for (let i = 0; i < items.length; i += 2) rows.push(items.slice(i, i + 2));
+  return rows;
+}
+
 function SocialBar() {
   return (
     <div className={`flex w-fit ${NAV_BAR}`}>
