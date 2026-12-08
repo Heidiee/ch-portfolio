@@ -1,0 +1,2091 @@
+{
+  "$meta": {
+    "source": "Framer project read-only audit 2026-12-08",
+    "urlRules": "Verified 2026-12-08: images/SVGs at https://framerusercontent.com/images/<id> (200), videos at https://framerusercontent.com/assets/<id> (200; /images/<id>.mp4 redirects). Append ?scale-down-to=2048 for resized image variants.",
+    "count": 166
+  },
+  "assets": [
+    {
+      "id": "e6CSEQXMbe5rbbB2fHVeE1ethMc.jpeg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/e6CSEQXMbe5rbbB2fHVeE1ethMc.jpeg",
+      "originalFilename": "sheridan.jpeg",
+      "width": 447,
+      "height": 447,
+      "usedIn": [
+        "/"
+      ],
+      "localPath": "public/assets/images/sheridan-e6cseq.jpeg"
+    },
+    {
+      "id": "SOLp7kZOdnYss5ZD0tdwhPUQ.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/SOLp7kZOdnYss5ZD0tdwhPUQ.png",
+      "originalFilename": "Hackville_Logo_IxD.png",
+      "width": 496,
+      "height": 496,
+      "usedIn": [
+        "/"
+      ],
+      "localPath": "public/assets/images/hackville-logo-ixd-solp7k.png"
+    },
+    {
+      "id": "IxDZRVJZXtV4Y8FS4IKbk4xpg.svg",
+      "type": "svg",
+      "url": "https://framerusercontent.com/images/IxDZRVJZXtV4Y8FS4IKbk4xpg.svg",
+      "originalFilename": "Foid Logo.svg",
+      "width": 581,
+      "height": 570,
+      "usedIn": [
+        "/"
+      ],
+      "localPath": "public/assets/images/foid-logo-ixdzrv.svg"
+    },
+    {
+      "id": "h6J0rFK6RpbCecHn2EjpcY24.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/h6J0rFK6RpbCecHn2EjpcY24.png",
+      "originalFilename": "Fic.png",
+      "width": 456,
+      "height": 462,
+      "usedIn": [
+        "/"
+      ],
+      "localPath": "public/assets/images/fic-h6j0rf.png"
+    },
+    {
+      "id": "L2PEPlqSn52of7CGGQ38vvQWVJw.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/L2PEPlqSn52of7CGGQ38vvQWVJw.jpg",
+      "originalFilename": "pinch_front.jpg",
+      "width": 1302,
+      "height": 976,
+      "usedIn": [
+        "/"
+      ],
+      "localPath": "public/assets/images/pinch-front-l2pepl.jpg"
+    },
+    {
+      "id": "iEAved97DJ15KuDrEuYctZJIwFc.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/iEAved97DJ15KuDrEuYctZJIwFc.png",
+      "originalFilename": "pro_2.png",
+      "width": 4430,
+      "height": 2316,
+      "usedIn": [
+        "/",
+        "/transit",
+        "/transit_s",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/pro-2-ieaved.png"
+    },
+    {
+      "id": "Wq5ofg70v6is75DL8cIiumPIZDU.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/Wq5ofg70v6is75DL8cIiumPIZDU.jpg",
+      "originalFilename": "transit_front.jpg",
+      "width": 1302,
+      "height": 976,
+      "usedIn": [
+        "/"
+      ],
+      "localPath": "public/assets/images/transit-front-wq5ofg.jpg"
+    },
+    {
+      "id": "GUQCDJkD0OkYS4q90GlCYS6omw.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/GUQCDJkD0OkYS4q90GlCYS6omw.jpg",
+      "originalFilename": "Lyft header.jpg",
+      "width": 1302,
+      "height": 976,
+      "usedIn": [
+        "/"
+      ],
+      "localPath": "public/assets/images/lyft-header-guqcdj.jpg"
+    },
+    {
+      "id": "l2olIN47faJkEFMZxj6HnJ0Srg0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/l2olIN47faJkEFMZxj6HnJ0Srg0.png",
+      "originalFilename": "transit header.png",
+      "width": 4000,
+      "height": 2760,
+      "usedIn": [
+        "/transit"
+      ],
+      "localPath": "public/assets/images/transit-header-l2olin.png"
+    },
+    {
+      "id": "wd3Pe5zCk9HmXvuQv55lfhnKuc.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/wd3Pe5zCk9HmXvuQv55lfhnKuc.mp4",
+      "originalFilename": "transit demo (video-converter.com).mp4",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "/transit",
+        "/transit_s"
+      ],
+      "localPath": "public/assets/videos/transit-demo-video-converter-com-wd3pe5.mp4"
+    },
+    {
+      "id": "WF0PTYSUlVcZGig2Emh0EdmF4.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/WF0PTYSUlVcZGig2Emh0EdmF4.png",
+      "originalFilename": "pro1.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/transit",
+        "/transit_s",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/pro1-wf0pty.png"
+    },
+    {
+      "id": "jvyfcNLxSZovPllKIf3Kh48fkEI.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/jvyfcNLxSZovPllKIf3Kh48fkEI.png",
+      "originalFilename": "pro2.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/transit",
+        "/transit_s",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/pro2-jvyfcn.png"
+    },
+    {
+      "id": "RLb1TJ21UVMji3jeQh1AMHPJswE.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/RLb1TJ21UVMji3jeQh1AMHPJswE.png",
+      "originalFilename": "pro3.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/transit",
+        "/transit_s",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/pro3-rlb1tj.png"
+    },
+    {
+      "id": "IK9l1qJKKfnj1xiRNjlsfXdJ0.svg",
+      "type": "svg",
+      "url": "https://framerusercontent.com/images/IK9l1qJKKfnj1xiRNjlsfXdJ0.svg",
+      "originalFilename": "User Journey Map_1.svg",
+      "width": 1920,
+      "height": 1080,
+      "usedIn": [
+        "/transit",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/user-journey-map-1-ik9l1q.svg"
+    },
+    {
+      "id": "yTPS90CDPMBvW45joQ9PbzeomLQ.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/yTPS90CDPMBvW45joQ9PbzeomLQ.png",
+      "originalFilename": "sol1.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/transit",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/sol1-ytps90.png"
+    },
+    {
+      "id": "TPOa2MuwpPhV3icRY29PJrSz2p4.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/TPOa2MuwpPhV3icRY29PJrSz2p4.png",
+      "originalFilename": "sol2.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/transit",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/sol2-tpoa2m.png"
+    },
+    {
+      "id": "ilwc5rQcd8PL77OzkzU3FjxXs.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/ilwc5rQcd8PL77OzkzU3FjxXs.png",
+      "originalFilename": "sol3.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/transit",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/sol3-ilwc5r.png"
+    },
+    {
+      "id": "cCm8FADjKm0Tn5jax8rUgDCZE.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/cCm8FADjKm0Tn5jax8rUgDCZE.png",
+      "originalFilename": "sol4.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/transit",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/sol4-ccm8fa.png"
+    },
+    {
+      "id": "5tHxTqFDMA9QRAaGgMqwls1Nwy0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/5tHxTqFDMA9QRAaGgMqwls1Nwy0.png",
+      "originalFilename": "outcome.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/transit",
+        "/transit_s",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/outcome-5thxtq.png"
+    },
+    {
+      "id": "VymoYpEzqhY9tcFwVSzvIcG5nQ.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/VymoYpEzqhY9tcFwVSzvIcG5nQ.png",
+      "originalFilename": "wireframe.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/transit",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/wireframe-vymoyp.png"
+    },
+    {
+      "id": "uDJ0C81Q0R8Erxkjxg5dDNEZ8.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/uDJ0C81Q0R8Erxkjxg5dDNEZ8.png",
+      "originalFilename": "wireframe_fial.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/transit",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/wireframe-fial-udj0c8.png"
+    },
+    {
+      "id": "UIWhcM2oYxGV1g4RpvouuqeT7cE.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/UIWhcM2oYxGV1g4RpvouuqeT7cE.png",
+      "originalFilename": "Developmental requirements.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/transit",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/developmental-requirements-uiwhcm.png"
+    },
+    {
+      "id": "yTEn8a2bm0yvYZhugtNFKoVc4B0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/yTEn8a2bm0yvYZhugtNFKoVc4B0.png",
+      "originalFilename": "Developmental requirements_2.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/transit",
+        "/prism"
+      ],
+      "localPath": "public/assets/images/developmental-requirements-2-yten8a.png"
+    },
+    {
+      "id": "Dk5RaEZBizzqKJ2zeyAJKE9fuA0.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/Dk5RaEZBizzqKJ2zeyAJKE9fuA0.jpg",
+      "originalFilename": "transit header.jpg",
+      "width": 4000,
+      "height": 2760,
+      "usedIn": [
+        "/transit_s"
+      ],
+      "localPath": "public/assets/images/transit-header-dk5rae.jpg"
+    },
+    {
+      "id": "6Olc9oknlPhLqJ5W2KTpG4zS0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/6Olc9oknlPhLqJ5W2KTpG4zS0.png",
+      "originalFilename": "transit_sol1.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/transit_s"
+      ],
+      "localPath": "public/assets/images/transit-sol1-6olc9o.png"
+    },
+    {
+      "id": "doM3mmaZG1OZGWqcnMDuZzdtQ.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/doM3mmaZG1OZGWqcnMDuZzdtQ.png",
+      "originalFilename": "transit_sol2.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/transit_s"
+      ],
+      "localPath": "public/assets/images/transit-sol2-dom3mm.png"
+    },
+    {
+      "id": "IwUN7SqEvRIy2HEhVLzVJO1rjrw.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/IwUN7SqEvRIy2HEhVLzVJO1rjrw.png",
+      "originalFilename": "transit_sol3.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/transit_s"
+      ],
+      "localPath": "public/assets/images/transit-sol3-iwun7s.png"
+    },
+    {
+      "id": "28YYwJrmwtypq1DgqngscP7XI.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/28YYwJrmwtypq1DgqngscP7XI.png",
+      "originalFilename": "pinch header.png",
+      "width": 4000,
+      "height": 3000,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/pinch-header-28yywj.png"
+    },
+    {
+      "id": "S1mefL4wIgIXUtIcev1tU0tGAw.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/S1mefL4wIgIXUtIcev1tU0tGAw.png",
+      "originalFilename": "pinch header.png",
+      "width": 4000,
+      "height": 3000,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/pinch-header-s1mefl.png"
+    },
+    {
+      "id": "1aeOmZZYxv8WLWcEZuNvpec1IyU.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/1aeOmZZYxv8WLWcEZuNvpec1IyU.mp4",
+      "originalFilename": "Explore_demo.mp4",
+      "width": 1440,
+      "height": 1024,
+      "usedIn": [
+        "/pinch",
+        "/prism"
+      ],
+      "localPath": "public/assets/videos/explore-demo-1aeomz.mp4"
+    },
+    {
+      "id": "L6zz9JR2kd6cVyW2afgNIIj3GE.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/L6zz9JR2kd6cVyW2afgNIIj3GE.mp4",
+      "originalFilename": "vid_1.mp4",
+      "width": 600,
+      "height": 600,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/videos/vid-1-l6zz9j.mp4"
+    },
+    {
+      "id": "Rpv8vHIgfn0TrAzC6w2i37NkXYg.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/Rpv8vHIgfn0TrAzC6w2i37NkXYg.mp4",
+      "originalFilename": "vid_2.mp4",
+      "width": 600,
+      "height": 600,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/videos/vid-2-rpv8vh.mp4"
+    },
+    {
+      "id": "0Ld5DhCEuPyHzZrCZgMF0PL0s.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/0Ld5DhCEuPyHzZrCZgMF0PL0s.mp4",
+      "originalFilename": "vid_3.mp4",
+      "width": 600,
+      "height": 600,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/videos/vid-3-0ld5dh.mp4"
+    },
+    {
+      "id": "s6iyEl5sNybWnI82XqAwIcqhLz0.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/s6iyEl5sNybWnI82XqAwIcqhLz0.jpg",
+      "originalFilename": "key_solution_1.jpg",
+      "width": 1834,
+      "height": 976,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/key-solution-1-s6iyel.jpg"
+    },
+    {
+      "id": "sQIddncT2FBcyZX6UoJuDjbmxNY.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/sQIddncT2FBcyZX6UoJuDjbmxNY.jpg",
+      "originalFilename": "key_solution_2_1.jpg",
+      "width": 1172,
+      "height": 976,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/key-solution-2-1-sqiddn.jpg"
+    },
+    {
+      "id": "Es1TraMPyHY8rTApKbxvtNF2Xk.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/Es1TraMPyHY8rTApKbxvtNF2Xk.jpg",
+      "originalFilename": "key_solution_3_1.jpg",
+      "width": 1172,
+      "height": 976,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/key-solution-3-1-es1tra.jpg"
+    },
+    {
+      "id": "wPErTSKHW0YcqT1CjiqD63UGWk8.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/wPErTSKHW0YcqT1CjiqD63UGWk8.jpg",
+      "originalFilename": "user research_1.jpg",
+      "width": 1172,
+      "height": 976,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/user-research-1-wperts.jpg"
+    },
+    {
+      "id": "rI4zjLtSvz2vhqZxfX2mrseAjvw.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/rI4zjLtSvz2vhqZxfX2mrseAjvw.jpg",
+      "originalFilename": "user research_2.jpg",
+      "width": 695,
+      "height": 976,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/user-research-2-ri4zjl.jpg"
+    },
+    {
+      "id": "ZkrN55PDcbP5jfLHo5dLSxvIonA.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/ZkrN55PDcbP5jfLHo5dLSxvIonA.png",
+      "originalFilename": "Wireframe copy.png",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/wireframe-copy-zkrn55.png"
+    },
+    {
+      "id": "vH8AhgVg7VQuGVPnHpR9ORWj8.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/vH8AhgVg7VQuGVPnHpR9ORWj8.png",
+      "originalFilename": "Wireframe.png",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/wireframe-vh8ahg.png"
+    },
+    {
+      "id": "Vj5zb73w9UDH00sLf26wQezGoD8.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/Vj5zb73w9UDH00sLf26wQezGoD8.jpg",
+      "originalFilename": "participant_1.jpg",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/participant-1-vj5zb7.jpg"
+    },
+    {
+      "id": "T5mpE6oQOTdHnPHSmP6CoqZk0M.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/T5mpE6oQOTdHnPHSmP6CoqZk0M.jpg",
+      "originalFilename": "participant_2.jpg",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/participant-2-t5mpe6.jpg"
+    },
+    {
+      "id": "T7kr3LQMgqmAZsNGRpIw0b036kw.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/T7kr3LQMgqmAZsNGRpIw0b036kw.jpg",
+      "originalFilename": "participant_3.jpg",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/participant-3-t7kr3l.jpg"
+    },
+    {
+      "id": "aempNevrMxE13dVbtO18WtW6UAQ.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/aempNevrMxE13dVbtO18WtW6UAQ.jpg",
+      "originalFilename": "participant_4.jpg",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/participant-4-aempne.jpg"
+    },
+    {
+      "id": "r3lU1gX5tBetWLrFsXRefdl5Ck.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/r3lU1gX5tBetWLrFsXRefdl5Ck.jpg",
+      "originalFilename": "onboarding.jpg",
+      "width": 1834,
+      "height": 976,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/onboarding-r3lu1g.jpg"
+    },
+    {
+      "id": "7L6Iu0kkg6Kuh23CTBi4kSndsGU.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/7L6Iu0kkg6Kuh23CTBi4kSndsGU.jpg",
+      "originalFilename": "calendar.jpg",
+      "width": 1834,
+      "height": 976,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/calendar-7l6iu0.jpg"
+    },
+    {
+      "id": "twzEYqOqTUdUYSABruhWdk5txqI.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/twzEYqOqTUdUYSABruhWdk5txqI.jpg",
+      "originalFilename": "bottom sheet.jpg",
+      "width": 1834,
+      "height": 976,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/bottom-sheet-twzeyq.jpg"
+    },
+    {
+      "id": "2hCRbwdeOEg4AMrmknf40qQsa7s.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/2hCRbwdeOEg4AMrmknf40qQsa7s.jpg",
+      "originalFilename": "item card.jpg",
+      "width": 1834,
+      "height": 976,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/item-card-2hcrbw.jpg"
+    },
+    {
+      "id": "OxOdAFJ3QPF2iqHajzjrq27y2w.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/OxOdAFJ3QPF2iqHajzjrq27y2w.mp4",
+      "originalFilename": "Pinch_demo copy.mp4",
+      "width": 3024,
+      "height": 1650,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/videos/pinch-demo-copy-oxodaf.mp4"
+    },
+    {
+      "id": "LlaHl6ol5M0KL3GSjrUMk5aB30c.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/LlaHl6ol5M0KL3GSjrUMk5aB30c.jpg",
+      "originalFilename": "AI workflow.jpg",
+      "width": 1962,
+      "height": 607,
+      "usedIn": [
+        "/pinch"
+      ],
+      "localPath": "public/assets/images/ai-workflow-llahl6.jpg"
+    },
+    {
+      "id": "9vjUwaWyuSvHQjOAAOzFpVTE.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/9vjUwaWyuSvHQjOAAOzFpVTE.png",
+      "originalFilename": "Lyft header.png",
+      "width": 4000,
+      "height": 3000,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/lyft-header-9vjuwa.png"
+    },
+    {
+      "id": "DLzjmIXAS0XdBqC7IZDa4S4B2I.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/DLzjmIXAS0XdBqC7IZDa4S4B2I.mp4",
+      "originalFilename": "lyft demo.mp4",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/videos/lyft-demo-dlzjmi.mp4"
+    },
+    {
+      "id": "EcFzmTe55uYK09DJcsAYeKKF14.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/EcFzmTe55uYK09DJcsAYeKKF14.png",
+      "originalFilename": "high_1.png",
+      "width": 2457,
+      "height": 904,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/high-1-ecfzmt.png"
+    },
+    {
+      "id": "OQPkdEs2U2eMa4JkvrE3NHVKZa0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/OQPkdEs2U2eMa4JkvrE3NHVKZa0.png",
+      "originalFilename": "high_2.png",
+      "width": 2469,
+      "height": 904,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/high-2-oqpkde.png"
+    },
+    {
+      "id": "z3QhoJXOIEfYmWph43IjkZJ1kFM.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/z3QhoJXOIEfYmWph43IjkZJ1kFM.png",
+      "originalFilename": "final screenflow_Lyft.png",
+      "width": 1958,
+      "height": 858,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/final-screenflow-lyft-z3qhoj.png"
+    },
+    {
+      "id": "lnXd1KcWS0bG6VpiteUTzZTgvcQ.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/lnXd1KcWS0bG6VpiteUTzZTgvcQ.png",
+      "originalFilename": "sol_Lyft_1.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/sol-lyft-1-lnxd1k.png"
+    },
+    {
+      "id": "q0VTfxNKv7TY9YVtjgtwKAmZ9g.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/q0VTfxNKv7TY9YVtjgtwKAmZ9g.png",
+      "originalFilename": "sol_Lyft_2.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/sol-lyft-2-q0vtfx.png"
+    },
+    {
+      "id": "NZAcOnWFgulXWU6i4LBkEc1w56o.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/NZAcOnWFgulXWU6i4LBkEc1w56o.png",
+      "originalFilename": "sol_Lyft_3.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/sol-lyft-3-nzacon.png"
+    },
+    {
+      "id": "0dqn4fMrdISDguDNqJCdWzS8s.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/0dqn4fMrdISDguDNqJCdWzS8s.png",
+      "originalFilename": "sol_Lyft_4.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/sol-lyft-4-0dqn4f.png"
+    },
+    {
+      "id": "wtkYEeK7GiHzzFM0UKac9kUU.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/wtkYEeK7GiHzzFM0UKac9kUU.png",
+      "originalFilename": "As_is.png",
+      "width": 2880,
+      "height": 1470,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/as-is-wtkyee.png"
+    },
+    {
+      "id": "58AQ8Tr0CcdHl0vFS3nZVYTq2c.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/58AQ8Tr0CcdHl0vFS3nZVYTq2c.png",
+      "originalFilename": "To_be.png",
+      "width": 2880,
+      "height": 1392,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/to-be-58aq8t.png"
+    },
+    {
+      "id": "1eqy2Sp3okTUxQCq078WCp6SRY.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/1eqy2Sp3okTUxQCq078WCp6SRY.png",
+      "originalFilename": "concept model process.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/concept-model-process-1eqy2s.png"
+    },
+    {
+      "id": "QQU6HDVXK0s5jkMkze6f0TVXA.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/QQU6HDVXK0s5jkMkze6f0TVXA.png",
+      "originalFilename": "benchmarking_1.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/benchmarking-1-qqu6hd.png"
+    },
+    {
+      "id": "3FLAahgqsOrKZEdjMvcWHI.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/3FLAahgqsOrKZEdjMvcWHI.png",
+      "originalFilename": "benchmarking_2.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/benchmarking-2-3flaah.png"
+    },
+    {
+      "id": "oHg3rZ2lmBjIIuAYfs0Fa2TZIo.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/oHg3rZ2lmBjIIuAYfs0Fa2TZIo.png",
+      "originalFilename": "solution_a.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/solution-a-ohg3rz.png"
+    },
+    {
+      "id": "rancVuZP198NbsasnqoC9YV5c0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/rancVuZP198NbsasnqoC9YV5c0.png",
+      "originalFilename": "solution_b.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/solution-b-rancvu.png"
+    },
+    {
+      "id": "kCxVQKhbLM584xfQH62eyj0KQo.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/kCxVQKhbLM584xfQH62eyj0KQo.png",
+      "originalFilename": "test_1.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/test-1-kcxvqk.png"
+    },
+    {
+      "id": "iM4e1tGCpJetEiL0LQiNBfajomo.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/iM4e1tGCpJetEiL0LQiNBfajomo.png",
+      "originalFilename": "Tests_2.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/tests-2-im4e1t.png"
+    },
+    {
+      "id": "2WFkjeoyNqiMwAvSSC2uDzuv8.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/2WFkjeoyNqiMwAvSSC2uDzuv8.png",
+      "originalFilename": "Test_3.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft"
+      ],
+      "localPath": "public/assets/images/test-3-2wfkje.png"
+    },
+    {
+      "id": "CoiDoYOfKokfB9mjbWcTR6m7Sx0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/CoiDoYOfKokfB9mjbWcTR6m7Sx0.png",
+      "originalFilename": "Project front page.png",
+      "width": 8000,
+      "height": 6000,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/project-front-page-coidoy.png"
+    },
+    {
+      "id": "qmZTaFLEvMGPdPpEnRq5feXlTE.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/qmZTaFLEvMGPdPpEnRq5feXlTE.png",
+      "originalFilename": "components.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/components-qmztaf.png"
+    },
+    {
+      "id": "C77ZMFqbI5u8LoHE7w0104dO3iU.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/C77ZMFqbI5u8LoHE7w0104dO3iU.png",
+      "originalFilename": "info.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/info-c77zmf.png"
+    },
+    {
+      "id": "ybXv1DvR4WLZ7T5zf6DSEpKuTao.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/ybXv1DvR4WLZ7T5zf6DSEpKuTao.png",
+      "originalFilename": "colour.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/colour-ybxv1d.png"
+    },
+    {
+      "id": "3GhMOwJyEVtCzMrzovz7A972o.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/3GhMOwJyEVtCzMrzovz7A972o.png",
+      "originalFilename": "profile.png",
+      "width": 2880,
+      "height": 1620,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/profile-3ghmow.png"
+    },
+    {
+      "id": "Euc7otuORvw2Fm8xvlwpLrP0JA8.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/Euc7otuORvw2Fm8xvlwpLrP0JA8.jpg",
+      "originalFilename": "Lyft header.jpg",
+      "width": 4000,
+      "height": 3000,
+      "usedIn": [
+        "/lyft",
+        "/lyft_s"
+      ],
+      "localPath": "public/assets/images/lyft-header-euc7ot.jpg"
+    },
+    {
+      "id": "mrhrY4lwBB09e2bpKw9ZKJcVjM.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/mrhrY4lwBB09e2bpKw9ZKJcVjM.png",
+      "originalFilename": "FOID header.png",
+      "width": 4000,
+      "height": 2760,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/foid-header-mrhry4.png"
+    },
+    {
+      "id": "KJoFlcHcERoGgtLmcP2Z79u8HnI.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/KJoFlcHcERoGgtLmcP2Z79u8HnI.mp4",
+      "originalFilename": "out.mp4",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/videos/out-kjoflc.mp4"
+    },
+    {
+      "id": "hGVoyUjk9f315uUYxwpcghJg4.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/hGVoyUjk9f315uUYxwpcghJg4.png",
+      "originalFilename": "prob1.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/prob1-hgvoyu.png"
+    },
+    {
+      "id": "jQamJ2ERcI7xFkKFP9MCfvn8oDU.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/jQamJ2ERcI7xFkKFP9MCfvn8oDU.png",
+      "originalFilename": "prob2.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/prob2-jqamj2.png"
+    },
+    {
+      "id": "9AuV7199wFPaoK2UTiYfojnbgE.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/9AuV7199wFPaoK2UTiYfojnbgE.png",
+      "originalFilename": "prob3.png",
+      "width": 1200,
+      "height": 1200,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/prob3-9auv71.png"
+    },
+    {
+      "id": "17Pf1Q4tib2kcHu9HrgvVCmPNxg.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/17Pf1Q4tib2kcHu9HrgvVCmPNxg.png",
+      "originalFilename": "Color Pallette_V2.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/color-pallette-v2-17pf1q.png"
+    },
+    {
+      "id": "4Hzhe2kcmYksGBFb66s51XC7Oiw.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/4Hzhe2kcmYksGBFb66s51XC7Oiw.png",
+      "originalFilename": "benchmarking_2.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/benchmarking-2-4hzhe2.png"
+    },
+    {
+      "id": "4VspoX5SiFxUYmlc7O4yIpF9RW4.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/4VspoX5SiFxUYmlc7O4yIpF9RW4.png",
+      "originalFilename": "benchmarking.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/benchmarking-4vspox.png"
+    },
+    {
+      "id": "pRKlAp0MZ53xNoXsCexv8NU2Q.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/pRKlAp0MZ53xNoXsCexv8NU2Q.png",
+      "originalFilename": "Background_A 2.png",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/background-a-2-prklap.png"
+    },
+    {
+      "id": "m3xrmZ8ji4rhJei9pDX4z6Y9xc.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/m3xrmZ8ji4rhJei9pDX4z6Y9xc.png",
+      "originalFilename": "Background_A 3.png",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/background-a-3-m3xrmz.png"
+    },
+    {
+      "id": "J9Ah8Qz4ZXzjfGrAdHcSZrQaRA.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/J9Ah8Qz4ZXzjfGrAdHcSZrQaRA.png",
+      "originalFilename": "Background_A 1.png",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/background-a-1-j9ah8q.png"
+    },
+    {
+      "id": "x4avLDgjFMnhXavmfynwKTJI.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/x4avLDgjFMnhXavmfynwKTJI.png",
+      "originalFilename": "Background_A.png",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/background-a-x4avld.png"
+    },
+    {
+      "id": "pmwoPQVjJc0rjhtlmT332Oxl5M.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/pmwoPQVjJc0rjhtlmT332Oxl5M.jpg",
+      "originalFilename": "Background2.jpg",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/background2-pmwopq.jpg"
+    },
+    {
+      "id": "NKbywClsRsWeNiGKB3bYvg5K44.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/NKbywClsRsWeNiGKB3bYvg5K44.jpg",
+      "originalFilename": "Background_1.jpg",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/background-1-nkbywc.jpg"
+    },
+    {
+      "id": "8GV5FhxmBvOKi3SqXXKdLPWUVwQ.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/8GV5FhxmBvOKi3SqXXKdLPWUVwQ.png",
+      "originalFilename": "Background_4.png",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/background-4-8gv5fh.png"
+    },
+    {
+      "id": "4A32F7PqjS85W1wUQQpVPumdE.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/4A32F7PqjS85W1wUQQpVPumdE.jpg",
+      "originalFilename": "Background_2.jpg",
+      "width": 2388,
+      "height": 1668,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/background-2-4a32f7.jpg"
+    },
+    {
+      "id": "iYMzeiTSDOf32OH9JmElIL2t214.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/iYMzeiTSDOf32OH9JmElIL2t214.mp4",
+      "originalFilename": "founder.mp4",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/videos/founder-iymzei.mp4"
+    },
+    {
+      "id": "WMEv9dUzXz7vo0Nd5SM4AZmgLdg.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/WMEv9dUzXz7vo0Nd5SM4AZmgLdg.mp4",
+      "originalFilename": "mission.mp4",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/videos/mission-wmev9d.mp4"
+    },
+    {
+      "id": "NZLZziVsrsP78Q3ZMNtwG3eSUE.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/NZLZziVsrsP78Q3ZMNtwG3eSUE.png",
+      "originalFilename": "lyft front page.png",
+      "width": 6000,
+      "height": 4500,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/lyft-front-page-nzlzzi.png"
+    },
+    {
+      "id": "wVE9vBnixklyGGqvSlv37Z2RI.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/wVE9vBnixklyGGqvSlv37Z2RI.png",
+      "originalFilename": "sidemap_after2.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/sidemap-after2-wve9vb.png"
+    },
+    {
+      "id": "YzxhMn9IT0Iy3egFcJcD8WIV48.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/YzxhMn9IT0Iy3egFcJcD8WIV48.png",
+      "originalFilename": "sidemap_after.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/sidemap-after-yzxhmn.png"
+    },
+    {
+      "id": "1qD7ZCwwahf2nYghCs886wN0hCo.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/1qD7ZCwwahf2nYghCs886wN0hCo.png",
+      "originalFilename": "site map_before.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/site-map-before-1qd7zc.png"
+    },
+    {
+      "id": "g5fjhVT0JLWAhh79sR10ETv7o.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/g5fjhVT0JLWAhh79sR10ETv7o.png",
+      "originalFilename": "UI Style Guide_4.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/ui-style-guide-4-g5fjhv.png"
+    },
+    {
+      "id": "SW6JARkuN0zXQGVkXEZE8Lro9U.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/SW6JARkuN0zXQGVkXEZE8Lro9U.png",
+      "originalFilename": "UI Style Guide_2.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/ui-style-guide-2-sw6jar.png"
+    },
+    {
+      "id": "Hra6bRopxYBU8iFTA7cy17IXO4.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/Hra6bRopxYBU8iFTA7cy17IXO4.png",
+      "originalFilename": "UI Style Guide_1.png",
+      "width": 3840,
+      "height": 2160,
+      "usedIn": [
+        "/foid"
+      ],
+      "localPath": "public/assets/images/ui-style-guide-1-hra6br.png"
+    },
+    {
+      "id": "5c2ELcm5m0n4OrQmt84QbjAE.jpeg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/5c2ELcm5m0n4OrQmt84QbjAE.jpeg",
+      "originalFilename": "toronto.jpeg",
+      "width": 2232,
+      "height": 2232,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/toronto-5c2elc.jpeg"
+    },
+    {
+      "id": "YX5sIphqV2Z9YX0cyqlmZ4saI.jpeg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/YX5sIphqV2Z9YX0cyqlmZ4saI.jpeg",
+      "originalFilename": "DSC04466.jpeg",
+      "width": 4000,
+      "height": 4000,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/dsc04466-yx5sip.jpeg"
+    },
+    {
+      "id": "0Bb4vkoJHv05SYdWq22LOntPg.jpeg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/0Bb4vkoJHv05SYdWq22LOntPg.jpeg",
+      "originalFilename": "hirono.jpeg",
+      "width": 3444,
+      "height": 3444,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/hirono-0bb4vk.jpeg"
+    },
+    {
+      "id": "2DvMRMPH7O5RhdGfeybcKbNb99g.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/2DvMRMPH7O5RhdGfeybcKbNb99g.png",
+      "originalFilename": "adobe logo.png",
+      "width": 256,
+      "height": 256,
+      "usedIn": [
+        "/about",
+        "component:Experience"
+      ],
+      "localPath": "public/assets/images/adobe-logo-2dvmrm.png"
+    },
+    {
+      "id": "OSwfE6Jh3KtfSELfdSSYjV8Pvlw.jpeg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/OSwfE6Jh3KtfSELfdSSYjV8Pvlw.jpeg",
+      "originalFilename": "sheridan.jpeg",
+      "width": 400,
+      "height": 400,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/sheridan-oswfe6.jpeg"
+    },
+    {
+      "id": "AJqtgiZVEuWIGxYwHPhjNk4RVo.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/AJqtgiZVEuWIGxYwHPhjNk4RVo.png",
+      "originalFilename": "hackville.png",
+      "width": 864,
+      "height": 700,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/hackville-ajqtgi.png"
+    },
+    {
+      "id": "Rq9SccCTENQyeAS6kelq557yKTk.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/Rq9SccCTENQyeAS6kelq557yKTk.png",
+      "originalFilename": "FOID.png",
+      "width": 302,
+      "height": 276,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/foid-rq9scc.png"
+    },
+    {
+      "id": "53M1ldNljIyGbaOfBMUYGQ4MYzc.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/53M1ldNljIyGbaOfBMUYGQ4MYzc.png",
+      "originalFilename": "women.png",
+      "width": 596,
+      "height": 600,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/women-53m1ld.png"
+    },
+    {
+      "id": "17vQPw9IqT31cDJfbsfDOGdM20.jpeg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/17vQPw9IqT31cDJfbsfDOGdM20.jpeg",
+      "originalFilename": "fic logo.jpeg",
+      "width": 200,
+      "height": 200,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/fic-logo-17vqpw.jpeg"
+    },
+    {
+      "id": "mJGojouLMk3n0IeWlomluooGTDA.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/mJGojouLMk3n0IeWlomluooGTDA.jpg",
+      "originalFilename": "moth 2.jpg",
+      "width": 3725,
+      "height": 3726,
+      "usedIn": [
+        "/about",
+        "cms:Works",
+        "cms:Works/rosy"
+      ],
+      "localPath": "public/assets/images/moth-2-mjgojo.jpg"
+    },
+    {
+      "id": "2hleMfzh2e16JkSaneFbKaA08.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/2hleMfzh2e16JkSaneFbKaA08.jpg",
+      "originalFilename": "IMG_2093.jpg",
+      "width": 3459,
+      "height": 3459,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/img-2093-2hlemf.jpg"
+    },
+    {
+      "id": "DpWUvJ0tHesdRyYs49Xmo93itk.jpeg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/DpWUvJ0tHesdRyYs49Xmo93itk.jpeg",
+      "originalFilename": "IMG_6644.jpeg",
+      "width": 3024,
+      "height": 3024,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/img-6644-dpwuvj.jpeg"
+    },
+    {
+      "id": "LLpJOzHWUBqkNmOlho7qZLLRp0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/LLpJOzHWUBqkNmOlho7qZLLRp0.png",
+      "originalFilename": "CelineHeidieHermanto_NewTalent_ASnowyAfternoon.png",
+      "width": 1933,
+      "height": 1933,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/celineheidiehermanto-newtalent-asnowyafternoon-llpjoz.png"
+    },
+    {
+      "id": "peuWgchDn1isXJF3SS3JQTBC4uA.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/peuWgchDn1isXJF3SS3JQTBC4uA.png",
+      "originalFilename": "PS.png",
+      "width": 500,
+      "height": 488,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/ps-peuwgc.png"
+    },
+    {
+      "id": "IbuIQmhG3mpjWGloWPjuiU3vzhs.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/IbuIQmhG3mpjWGloWPjuiU3vzhs.png",
+      "originalFilename": "AI.png",
+      "width": 250,
+      "height": 250,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/ai-ibuiqm.png"
+    },
+    {
+      "id": "p6OgL9F6m7o1TkZNeDaZSdG7LQ.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/p6OgL9F6m7o1TkZNeDaZSdG7LQ.png",
+      "originalFilename": "AE.png",
+      "width": 250,
+      "height": 244,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/ae-p6ogl9.png"
+    },
+    {
+      "id": "28MqpJbyHqFCKT2Qy0ebG9247E.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/28MqpJbyHqFCKT2Qy0ebG9247E.png",
+      "originalFilename": "FIGMA.png",
+      "width": 1920,
+      "height": 1054,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/figma-28mqpj.png"
+    },
+    {
+      "id": "NGYXB556pG8ZKylElqdRm2oPMg0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/NGYXB556pG8ZKylElqdRm2oPMg0.png",
+      "originalFilename": "cinema4d.png",
+      "width": 1600,
+      "height": 1000,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/cinema4d-ngyxb5.png"
+    },
+    {
+      "id": "Vp7IYY4ufsTijp8Jsg19dhRgx8.webp",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/Vp7IYY4ufsTijp8Jsg19dhRgx8.webp",
+      "originalFilename": "spline.webp",
+      "width": 128,
+      "height": 128,
+      "usedIn": [
+        "/about"
+      ],
+      "localPath": "public/assets/images/spline-vp7iyy.webp"
+    },
+    {
+      "id": "x65meV8fqSTLn8r5mYf6JQrWPHM.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/x65meV8fqSTLn8r5mYf6JQrWPHM.mp4",
+      "originalFilename": "susan kare.mp4",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/videos/susan-kare-x65mev.mp4"
+    },
+    {
+      "id": "z79E9DDZEsRu4QF3VK4m7bhBM.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/z79E9DDZEsRu4QF3VK4m7bhBM.png",
+      "originalFilename": "high fidelity_Landing page.png",
+      "width": 860,
+      "height": 1864,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/high-fidelity-landing-page-z79e9d.png"
+    },
+    {
+      "id": "kDcl642CZV0TOuTwi7MVX37VA.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/kDcl642CZV0TOuTwi7MVX37VA.png",
+      "originalFilename": "High-fi Laptop version 2.png",
+      "width": 4320,
+      "height": 7764,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/high-fi-laptop-version-2-kdcl64.png"
+    },
+    {
+      "id": "CRSPpVfzlB8RFs11pUrjFkJo.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/CRSPpVfzlB8RFs11pUrjFkJo.mp4",
+      "originalFilename": "google doodle_2.mp4",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/videos/google-doodle-2-crsppv.mp4"
+    },
+    {
+      "id": "mHGNVYUUhkSSAWoOK9L6sISKOB8.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/mHGNVYUUhkSSAWoOK9L6sISKOB8.png",
+      "originalFilename": "White bg.png",
+      "width": 4248,
+      "height": 4752,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/white-bg-mhgnvy.png"
+    },
+    {
+      "id": "y8rKXliJEWWT2fbPGqQbyHvZg0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/y8rKXliJEWWT2fbPGqQbyHvZg0.png",
+      "originalFilename": "poster - Pitch like a pro.png",
+      "width": 2180,
+      "height": 2880,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/poster-pitch-like-a-pro-y8rkxl.png"
+    },
+    {
+      "id": "ijIetJZLJoQlARr9QHMVZPYZLX8.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/ijIetJZLJoQlARr9QHMVZPYZLX8.png",
+      "originalFilename": "Screenshot 2026-01-02 at 5.16.08 AM.png",
+      "width": 1800,
+      "height": 1316,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/screenshot-2026-01-02-at-5-16-08-am-ijietj.png"
+    },
+    {
+      "id": "CB1238CrQVj1IhDy4p60zuARCQ.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/CB1238CrQVj1IhDy4p60zuARCQ.png",
+      "originalFilename": "Instagram post - Welcome back social - final.png",
+      "width": 1091,
+      "height": 1397,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/instagram-post-welcome-back-social-final-cb1238.png"
+    },
+    {
+      "id": "FIPjjzXkENiGPE8aJlNMxeZ73Y.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/FIPjjzXkENiGPE8aJlNMxeZ73Y.png",
+      "originalFilename": "Instagram post - linked in - final.png",
+      "width": 6600,
+      "height": 8458,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/instagram-post-linked-in-final-fipjjz.png"
+    },
+    {
+      "id": "sQCGT5YKYawoerGVTM1oY4cks.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/sQCGT5YKYawoerGVTM1oY4cks.png",
+      "originalFilename": "Schedule.png",
+      "width": 2380,
+      "height": 3080,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/schedule-sqcgt5.png"
+    },
+    {
+      "id": "gohEaoeHs4FcBykR7uhqvWAS9Q.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/gohEaoeHs4FcBykR7uhqvWAS9Q.png",
+      "originalFilename": "poster - camp - final.png",
+      "width": 1090,
+      "height": 1440,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/poster-camp-final-goheao.png"
+    },
+    {
+      "id": "dcFK4BVFg5VvJKvTvClVVkOmP0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/dcFK4BVFg5VvJKvTvClVVkOmP0.png",
+      "originalFilename": "Dark bg.png",
+      "width": 4248,
+      "height": 4752,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/images/dark-bg-dcfk4b.png"
+    },
+    {
+      "id": "NB6q3wGtwzQ0QLSDhucV1jhOaL8.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/NB6q3wGtwzQ0QLSDhucV1jhOaL8.mp4",
+      "originalFilename": "google doodle.mp4",
+      "width": 3024,
+      "height": 1488,
+      "usedIn": [
+        "/sandbox"
+      ],
+      "localPath": "public/assets/videos/google-doodle-nb6q3w.mp4"
+    },
+    {
+      "id": "b6BshGUuxeU4Ur0J3GqTFNijbBY.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/b6BshGUuxeU4Ur0J3GqTFNijbBY.png",
+      "originalFilename": "Headshot_prism.png",
+      "width": 4000,
+      "height": 3000,
+      "usedIn": [
+        "/prism"
+      ],
+      "localPath": "public/assets/images/headshot-prism-b6bshg.png"
+    },
+    {
+      "id": "l4eOm5ZoJNb9O0mtswY3Z5DbfA.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/l4eOm5ZoJNb9O0mtswY3Z5DbfA.png",
+      "originalFilename": "Celine_cropped.png",
+      "width": 1946,
+      "height": 2103,
+      "usedIn": [
+        "component:Profile"
+      ],
+      "localPath": "public/assets/images/celine-cropped-l4eom5.png"
+    },
+    {
+      "id": "qwD9Yf7AE8WxEEOdTB6k08S7Uc.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/qwD9Yf7AE8WxEEOdTB6k08S7Uc.jpg",
+      "originalFilename": "Abstract Artistic Portrait.jpg",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "component:Overlay / About",
+        "component:Overlay / Work"
+      ],
+      "localPath": "public/assets/images/abstract-artistic-portrait-qwd9yf.jpg"
+    },
+    {
+      "id": "sGnvbNnwGGuspgQW1c0ZCVrKkg.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/sGnvbNnwGGuspgQW1c0ZCVrKkg.jpg",
+      "originalFilename": "Conformity in Pastel_ A Study of Uniformity and Identity.jpg",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "component:Thumbnail",
+        "component:Thumbnail 2"
+      ],
+      "localPath": "public/assets/images/conformity-in-pastel-a-study-of-uniformity-and-identity-sgnvbn.jpg"
+    },
+    {
+      "id": "pGiXYozQ3mE4cilNOItfe2L2fUA.svg",
+      "type": "svg",
+      "url": "https://framerusercontent.com/images/pGiXYozQ3mE4cilNOItfe2L2fUA.svg",
+      "originalFilename": "Spinner Mask.svg",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "component:Load More"
+      ],
+      "localPath": "public/assets/images/spinner-mask-pgixyo.svg"
+    },
+    {
+      "id": "Ht1jV1C2ujZVBcZxyEOZZKqCR4I.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/Ht1jV1C2ujZVBcZxyEOZZKqCR4I.png",
+      "originalFilename": "lyft front page.png",
+      "width": 4728,
+      "height": 3424,
+      "usedIn": [
+        "component:card"
+      ],
+      "localPath": "public/assets/images/lyft-front-page-ht1jv1.png"
+    },
+    {
+      "id": "jI3uttpktzp4m268Du1vGYb4.mp4",
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/jI3uttpktzp4m268Du1vGYb4.mp4",
+      "originalFilename": "transit demo.mp4",
+      "width": 1440,
+      "height": 1024,
+      "usedIn": [
+        "component:card"
+      ],
+      "localPath": "public/assets/videos/transit-demo-ji3utt.mp4"
+    },
+    {
+      "id": "NagQXXtZMdy3apOLu6EqIXu4GYk.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/NagQXXtZMdy3apOLu6EqIXu4GYk.jpg",
+      "originalFilename": "Lyft header.jpg",
+      "width": 1302,
+      "height": 976,
+      "usedIn": [
+        "component:card_2"
+      ],
+      "localPath": "public/assets/images/lyft-header-nagqxx.jpg"
+    },
+    {
+      "id": "XW6ou7yhLSOYHUZ0djzZRZbQ9II.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/XW6ou7yhLSOYHUZ0djzZRZbQ9II.png",
+      "originalFilename": "social preview.png",
+      "width": 2400,
+      "height": 1260,
+      "usedIn": [
+        "site-metadata:og-image"
+      ],
+      "localPath": "public/assets/images/social-preview-xw6ou7.png"
+    },
+    {
+      "id": "nFqjJq15zYcnYoDOsi4FqLZReIY.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/nFqjJq15zYcnYoDOsi4FqLZReIY.png",
+      "originalFilename": "light mode chrome.png",
+      "width": 96,
+      "height": 96,
+      "usedIn": [
+        "site-metadata:favicon-light"
+      ],
+      "localPath": "public/assets/images/light-mode-chrome-nfqjjq.png"
+    },
+    {
+      "id": "RMWbn4qkAYjoBbQmzJJLMZcLsvE.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/RMWbn4qkAYjoBbQmzJJLMZcLsvE.png",
+      "originalFilename": "dark mode chrome.png",
+      "width": 96,
+      "height": 96,
+      "usedIn": [
+        "site-metadata:favicon-dark"
+      ],
+      "localPath": "public/assets/images/dark-mode-chrome-rmwbn4.png"
+    },
+    {
+      "id": "YOhRS4v8nTaxvKt4yIyeo86U.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/YOhRS4v8nTaxvKt4yIyeo86U.png",
+      "originalFilename": "light mode chrome-1.png",
+      "width": 270,
+      "height": 270,
+      "usedIn": [
+        "site-metadata:apple-touch-icon"
+      ],
+      "localPath": "public/assets/images/light-mode-chrome-1-yohrs4.png"
+    },
+    {
+      "id": "zarkCk4M2evlgsnvNSqRcFOyFjI.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/zarkCk4M2evlgsnvNSqRcFOyFjI.jpg",
+      "originalFilename": "Childhood_Innocence_angle_1.jpg",
+      "width": 4000,
+      "height": 6000,
+      "usedIn": [
+        "cms:Works/dreams"
+      ],
+      "localPath": "public/assets/images/childhood-innocence-angle-1-zarkck.jpg"
+    },
+    {
+      "id": "THIxJD7xQfQAoh4vHMYWX6dMlo.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/THIxJD7xQfQAoh4vHMYWX6dMlo.jpg",
+      "originalFilename": "IMG_7136 3 Large-7.jpg",
+      "width": 2048,
+      "height": 1366,
+      "usedIn": [
+        "cms:Works/home"
+      ],
+      "localPath": "public/assets/images/img-7136-3-large-7-thixjd.jpg"
+    },
+    {
+      "id": "QsMxDPcKaEOY5g7sKB6pQjzyY54.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/QsMxDPcKaEOY5g7sKB6pQjzyY54.jpg",
+      "originalFilename": "obs 11.jpg",
+      "width": 2048,
+      "height": 1365,
+      "usedIn": [
+        "cms:Works/intercontinental"
+      ],
+      "localPath": "public/assets/images/obs-11-qsmxdp.jpg"
+    },
+    {
+      "id": "rIi3k27uTNeVhUvGmkM8bPXYC0.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/rIi3k27uTNeVhUvGmkM8bPXYC0.jpg",
+      "originalFilename": "Humanity.jpg",
+      "width": 4000,
+      "height": 6000,
+      "usedIn": [
+        "cms:Works/humanity"
+      ],
+      "localPath": "public/assets/images/humanity-rii3k2.jpg"
+    },
+    {
+      "id": "cGnZkBD2egcBqHRs4p422bhMU5U.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/cGnZkBD2egcBqHRs4p422bhMU5U.jpg",
+      "originalFilename": "Burn_angle_1.jpg",
+      "width": 4000,
+      "height": 6000,
+      "usedIn": [
+        "cms:Works/burn"
+      ],
+      "localPath": "public/assets/images/burn-angle-1-cgnzkb.jpg"
+    },
+    {
+      "id": "bQZFvCMv3vrsJcR5gaMeLED3wXE.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/bQZFvCMv3vrsJcR5gaMeLED3wXE.png",
+      "originalFilename": "Elephant 2.png",
+      "width": 5512,
+      "height": 4134,
+      "usedIn": [
+        "cms:Works/childhood-innocence"
+      ],
+      "localPath": "public/assets/images/elephant-2-bqzfvc.png"
+    },
+    {
+      "id": "HraIDH0z57mAgsOCYisY3JsfE0.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/HraIDH0z57mAgsOCYisY3JsfE0.png",
+      "originalFilename": "CelineHeidieHermanto_NewTalent_ASnowyAfternoon.png",
+      "width": 2575,
+      "height": 1933,
+      "usedIn": [
+        "cms:Works/frolicking"
+      ],
+      "localPath": "public/assets/images/celineheidiehermanto-newtalent-asnowyafternoon-hraidh.png"
+    },
+    {
+      "id": "GjWUT0Ghp8TQpzFqqLXIRo81Y.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/GjWUT0Ghp8TQpzFqqLXIRo81Y.png",
+      "originalFilename": "tokyo.png",
+      "width": 6000,
+      "height": 4000,
+      "usedIn": [
+        "cms:Works/tokyo"
+      ],
+      "localPath": "public/assets/images/tokyo-gjwut0.png"
+    },
+    {
+      "id": "FLcjZBg8GMTfpDkTRfDpAuvobw4.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/FLcjZBg8GMTfpDkTRfDpAuvobw4.jpg",
+      "originalFilename": "Rage_angle_1.jpg",
+      "width": 6000,
+      "height": 4000,
+      "usedIn": [
+        "cms:Works/rage"
+      ],
+      "localPath": "public/assets/images/rage-angle-1-flcjzb.jpg"
+    },
+    {
+      "id": "DPrVcBvibgmJPY6DrHpR12Wmgmk.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/DPrVcBvibgmJPY6DrHpR12Wmgmk.jpg",
+      "originalFilename": "IMG_1500_jpg.jpg",
+      "width": 3961,
+      "height": 5281,
+      "usedIn": [
+        "cms:Works/old-town"
+      ],
+      "localPath": "public/assets/images/img-1500-jpg-dprvcb.jpg"
+    },
+    {
+      "id": "8BDhUE6KRm4yc4usSCegE2UNAJM.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/8BDhUE6KRm4yc4usSCegE2UNAJM.jpg",
+      "originalFilename": "obs 5.jpg",
+      "width": 2048,
+      "height": 1365,
+      "usedIn": [
+        "cms:Works/town-hall"
+      ],
+      "localPath": "public/assets/images/obs-5-8bdhue.jpg"
+    },
+    {
+      "id": "2xLjM3eD2A1W3JrY9Sq6F7GyrS0.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/2xLjM3eD2A1W3JrY9Sq6F7GyrS0.jpg",
+      "originalFilename": "SHORTLISTED.jpg",
+      "width": 2708,
+      "height": 3831,
+      "usedIn": [
+        "cms:Works/eagle"
+      ],
+      "localPath": "public/assets/images/shortlisted-2xljm3.jpg"
+    },
+    {
+      "id": "mHPq0avzDSegZ9jnRN5v0xoBxjw.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/mHPq0avzDSegZ9jnRN5v0xoBxjw.jpg",
+      "originalFilename": "Paradox_angle_1.jpg",
+      "width": 6000,
+      "height": 4000,
+      "usedIn": [
+        "cms:Works/paradox"
+      ],
+      "localPath": "public/assets/images/paradox-angle-1-mhpq0a.jpg"
+    },
+    {
+      "id": "alEL4lVWe7B9eSspzOAlduWac.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/alEL4lVWe7B9eSspzOAlduWac.jpg",
+      "originalFilename": "obs 6.jpg",
+      "width": 2048,
+      "height": 1365,
+      "usedIn": [
+        "cms:Works/ikiwae"
+      ],
+      "localPath": "public/assets/images/obs-6-alel4l.jpg"
+    },
+    {
+      "id": "OuPNf48OgjzK3ia3t8AKfxaco.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/OuPNf48OgjzK3ia3t8AKfxaco.jpg",
+      "originalFilename": "Contrast_angle_1.jpg",
+      "width": 5905,
+      "height": 5905,
+      "usedIn": [
+        "cms:Works/contrast"
+      ],
+      "localPath": "public/assets/images/contrast-angle-1-oupnf4.jpg"
+    },
+    {
+      "id": "qFs0uJLITXxYmjPQd9VR3HCxJA.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/qFs0uJLITXxYmjPQd9VR3HCxJA.jpg",
+      "originalFilename": "obs 10.jpg",
+      "width": 2048,
+      "height": 1365,
+      "usedIn": [
+        "cms:Works/ayana"
+      ],
+      "localPath": "public/assets/images/obs-10-qfs0uj.jpg"
+    },
+    {
+      "id": "66KqTMOMVCEQiUZF1WkqGBA3hXg.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/66KqTMOMVCEQiUZF1WkqGBA3hXg.jpg",
+      "originalFilename": "princess.jpg",
+      "width": 6000,
+      "height": 4000,
+      "usedIn": [
+        "cms:Works/princess"
+      ],
+      "localPath": "public/assets/images/princess-66kqtm.jpg"
+    },
+    {
+      "id": "iaWH7A7HGBGnx9Gez2yAoK2RnPg.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/iaWH7A7HGBGnx9Gez2yAoK2RnPg.jpg",
+      "originalFilename": "queen.jpg",
+      "width": 6000,
+      "height": 4000,
+      "usedIn": [
+        "cms:Works/queen"
+      ],
+      "localPath": "public/assets/images/queen-iawh7a.jpg"
+    },
+    {
+      "id": "j5XqQhSQycocDRSdbw6qx56FHME.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/j5XqQhSQycocDRSdbw6qx56FHME.jpg",
+      "originalFilename": "Our_green_future.jpg",
+      "width": 4961,
+      "height": 5965,
+      "usedIn": [
+        "cms:Works/our-future"
+      ],
+      "localPath": "public/assets/images/our-green-future-j5xqqh.jpg"
+    },
+    {
+      "id": "AOIdWUUqHfRSd5QckoLKsiVKUVM.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/AOIdWUUqHfRSd5QckoLKsiVKUVM.png",
+      "originalFilename": "2023 angpao copy.png",
+      "width": 4961,
+      "height": 3508,
+      "usedIn": [
+        "cms:Works/rabbit"
+      ],
+      "localPath": "public/assets/images/2023-angpao-copy-aoidwu.png"
+    },
+    {
+      "id": "XDhLUQVRAd3y10V6TBMgjitXEXs.png",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/XDhLUQVRAd3y10V6TBMgjitXEXs.png",
+      "originalFilename": "Screen Shot 2022-01-16 at 18.08.47.png",
+      "width": 670,
+      "height": 1082,
+      "usedIn": [
+        "cms:Works/card"
+      ],
+      "localPath": "public/assets/images/screen-shot-2022-01-16-at-18-08-47-xdhluq.png"
+    },
+    {
+      "id": "9nekRWmOWnlQAbXe1FrfXYM0nOE.jpg",
+      "type": "image",
+      "url": "https://framerusercontent.com/images/9nekRWmOWnlQAbXe1FrfXYM0nOE.jpg",
+      "originalFilename": "Serene Frangipani Flower against Sky Blue.jpg",
+      "width": null,
+      "height": null,
+      "usedIn": [
+        "cms:Works (field default)"
+      ],
+      "localPath": "public/assets/images/serene-frangipani-flower-against-sky-blue-9nekrw.jpg"
+    }
+  ],
+  "iconSvgs": {
+    "note": "Custom vector icon set exported separately to assets/icons/*.svg (Framer VectorSet 'Icon Set' tn7AHMErv)."
+  },
+  "externalEmbeds": [
+    {
+      "type": "video",
+      "url": "https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4",
+      "note": "Referenced by URL in a component/page (see docs/pages)"
+    },
+    {
+      "type": "spline",
+      "url": "https://my.spline.design/liptint-g29HJdjyQcEgkuUrcHWXsEVA/"
+    },
+    {
+      "type": "spline",
+      "url": "https://my.spline.design/smiski-XyWgWTWr3TEhrdoeX1Z9g0YS/"
+    },
+    {
+      "type": "spotify",
+      "url": "https://open.spotify.com/track/7qpOH2pEyWcRu4i8S9FQ0n?si=893e1bebb471460f"
+    },
+    {
+      "type": "youtube",
+      "url": "https://youtu.be/KXqNGATGGtA"
+    },
+    {
+      "type": "figma-prototype",
+      "url": "https://www.figma.com/proto/MrDRjycWGPnlcy5fFBUECb/Visual-Research-Project-3?node-id=62-710&viewport=787%2C-74%2C0.32&t=puXQxx9A5swRC7Sv-1&scaling=scale-down&content-scaling=fixed&page-id=62%3A638"
+    },
+    {
+      "type": "live-prototype",
+      "url": "https://pinch-hermanto.vercel.app/"
+    }
+  ],
+  "fonts": {
+    "source": "Google Fonts (no custom uploaded fonts)",
+    "families": [
+      "Poppins:400,500",
+      "Bricolage Grotesque:400",
+      "Instrument Serif:400italic"
+    ],
+    "possiblyUnused": [
+      "Inter",
+      "Inter Tight",
+      "Manrope",
+      "Public Sans",
+      "Roboto"
+    ]
+  }
+}

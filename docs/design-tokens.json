@@ -1,0 +1,166 @@
+{
+  "$meta": {
+    "source": "Framer project 'Celine Hermanto Porfolio' (hFfeYC1iNxNvjoeAzKYq), read-only audit 2026-12-08",
+    "notes": [
+      "Framer font sizes are in rem with a 16px root; px equivalents are given for convenience.",
+      "Text-style breakpoints in Framer: 'default' applies >=1200px, 'medium' 810-1199px, 'small' <810px.",
+      "Only one color token (Grid BG) defines a dark-mode value; the site is otherwise light-only.",
+      "Token IDs are Framer internal IDs (var(--token-<id>)); keep them only for cross-referencing the docs/pages/*.md files."
+    ]
+  },
+  "breakpoints": {
+    "monitor": { "min": 1440, "frameWidth": 1440, "mediaQuery": "(min-width: 1440px)", "note": "Only on Home, /about, /sandbox, /lyft, /lyft_s. Other pages use Desktop for >=1200." },
+    "desktop": { "min": 1200, "max": 1439.98, "frameWidth": 1200, "mediaQuery": "(min-width: 1200px) and (max-width: 1439.98px)", "primary": true },
+    "tablet": { "min": 810, "max": 1199.98, "frameWidth": 810, "mediaQuery": "(min-width: 810px) and (max-width: 1199.98px)" },
+    "phone": { "max": 809.98, "frameWidth": 390, "mediaQuery": "(max-width: 809.98px)" }
+  },
+  "colors": {
+    "light-blue":     { "name": "Light blue",     "hex": "#F7FCFF", "rgb": "rgb(247, 252, 255)", "framerId": "ee4c9159-5bac-4de7-9002-97b0b4c3baff", "usage": "Page background; text on dark cards; link hover", "note": "Some text-style fallbacks reference rgb(242, 248, 252) (#F2F8FC) — an older value of this token." },
+    "black":          { "name": "Black",          "hex": "#12121A", "rgb": "rgb(18, 18, 26)",    "framerId": "8a25dccc-96ed-4d76-ba07-6c76f233fe72", "usage": "Headings, primary text" },
+    "grey":           { "name": "Grey",           "hex": "#8D99B3", "rgb": "rgb(141, 153, 179)", "framerId": "7e609850-25fd-4780-8fa0-13b45f7f090c", "usage": "Secondary text, card descriptions" },
+    "dark-blue":      { "name": "Dark blue",      "hex": "#1C6BA0", "rgb": "rgb(28, 107, 160)",  "framerId": "77d0602b-f0a0-4a78-ab16-b5ad92060716", "usage": "Accent, tag pills, Link 2, highlighted words" },
+    "blue-gray":      { "name": "Blue-gray",      "hex": "#E1ECF4", "rgb": "rgb(225, 236, 244)", "framerId": "e0d52615-3ba5-4fe4-811b-751d90929c96", "usage": "Pill/button backgrounds, Body Small text on dark, default link color, hover bg" },
+    "dark-grey":      { "name": "Dark grey",      "hex": "#848B9A", "rgb": "rgb(132, 139, 154)", "framerId": "e129a284-7d96-4c5b-834d-5650fb52b459", "usage": "Labels (e.g. 'CURRENTLY', 'PREVIOUSLY'), icons" },
+    "dark-blue-gray": { "name": "Dark blue-gray", "hex": "#22262F", "rgb": "rgb(34, 38, 47)",    "framerId": "0ec2aa21-5fee-4c1f-8647-7fb4b6684145", "usage": "Dark project cards, menu item default color" },
+    "grid-bg":        { "name": "Grid BG",        "hex": "#DEE2E3", "rgb": "rgb(222, 226, 227)", "dark": { "hex": "#1B1D1F", "rgb": "rgb(27, 29, 31)" }, "framerId": "39c177b2-fc73-44f7-83a4-bb218b2713a6", "usage": "Grid/background surfaces" },
+    "darker-grey":    { "name": "darker grey",    "hex": "#6C758C", "rgb": "rgb(108, 117, 140)", "framerId": "e257d27e-e6b1-4795-a363-239097bdae4b", "usage": "Body text default color, menu item hover/active" }
+  },
+  "rawColorsUsedOutsideTokens": {
+    "text-neutral-800": "rgb(38, 38, 38) /* #262626 — Heading 5 & Heading 6 default color */",
+    "hero-gradient": "linear-gradient(161deg, rgba(225, 237, 245, 0.5) 19%, rgb(245, 252, 255) 46.97%, rgba(247, 252, 255, 1) 64%)",
+    "panel-gradient": "linear-gradient(180deg, #F7FCFF 0%, rgba(225, 237, 245, 0.5) 100%)",
+    "note": "See docs/pages/*.md for page-specific rgba values and gradients."
+  },
+  "fonts": {
+    "families": {
+      "poppins": { "family": "Poppins", "source": "Google Fonts", "weightsUsed": [400, 500], "role": "Body, UI, Heading 4/6" },
+      "bricolage-grotesque": { "family": "Bricolage Grotesque", "source": "Google Fonts", "weightsUsed": [400], "role": "Display headings (Heading 2, Heading 5)" },
+      "instrument-serif": { "family": "Instrument Serif", "source": "Google Fonts", "styles": ["italic"], "weightsUsed": [400], "role": "Accent italic (Heading 5b)" },
+      "inter": { "family": "Inter", "source": "Google Fonts", "role": "Listed in project fonts; possibly used by external/code components only" },
+      "inter-tight": { "family": "Inter Tight", "source": "Google Fonts", "role": "Listed in project fonts (verify usage)" },
+      "manrope": { "family": "Manrope", "source": "Google Fonts", "role": "Listed in project fonts (verify usage)" },
+      "public-sans": { "family": "Public Sans", "source": "Google Fonts", "role": "Listed in project fonts (verify usage)" },
+      "roboto": { "family": "Roboto", "source": "Google Fonts", "role": "Listed in project fonts (verify usage)" }
+    },
+    "customFonts": []
+  },
+  "textStyles": {
+    "heading-2": {
+      "framerId": "EV7hUd4FC", "tag": "h2", "fontFamily": "Bricolage Grotesque", "fontWeight": 400, "fontStyle": "normal",
+      "color": "black", "letterSpacing": "-0.06em", "lineHeight": "normal (Framer default ~1.2em; not set)", "paragraphSpacing": "40px",
+      "fontSize": { "desktop": "3.5rem (56px)", "tablet": "2.8rem (44.8px)", "phone": "2.24rem (35.84px)" }
+    },
+    "heading-4": {
+      "framerId": "uSPVTv02k", "tag": "h4", "fontFamily": "Poppins", "fontWeight": 400, "fontStyle": "normal",
+      "color": "black", "letterSpacing": "0", "lineHeight": "1.2em", "paragraphSpacing": "40px",
+      "fontSize": { "desktop": "1.6rem (25.6px)", "tablet": "1.28rem (20.48px)", "phone": "1.02rem (16.32px)" }
+    },
+    "heading-5": {
+      "framerId": "ZAEH3U6Ad", "tag": "h5", "fontFamily": "Bricolage Grotesque", "fontWeight": 400, "fontStyle": "normal",
+      "color": "rgb(38, 38, 38)", "letterSpacing": "-0.04em", "lineHeight": "1.3em", "paragraphSpacing": "40px",
+      "fontSize": { "desktop": "1.2rem (19.2px)", "tablet": "0.96rem (15.36px)", "phone": "0.77rem (12.32px)" }
+    },
+    "heading-5b": {
+      "framerId": "qgwz7K52_", "tag": "h5", "fontFamily": "Instrument Serif", "fontWeight": 400, "fontStyle": "italic",
+      "color": "light-blue", "letterSpacing": "0", "lineHeight": "1.5em", "paragraphSpacing": "40px",
+      "fontSize": { "desktop": "1.4rem (22.4px)", "tablet": "1.4rem (22.4px)", "phone": "1.4rem (22.4px)" }
+    },
+    "heading-6": {
+      "framerId": "sz4zFFoD2", "tag": "h6", "fontFamily": "Poppins", "fontWeight": 400, "fontStyle": "normal",
+      "color": "rgb(38, 38, 38)", "letterSpacing": "0", "lineHeight": "1.4em", "paragraphSpacing": "40px",
+      "fontSize": { "desktop": "1.4rem (22.4px)", "tablet": "1.12rem (17.92px)", "phone": "0.9rem (14.4px)" }
+    },
+    "heading-6b": {
+      "framerId": "vhb6vhF07", "tag": "h6", "fontFamily": "Poppins", "fontWeight": 500, "fontStyle": "normal",
+      "color": "light-blue", "letterSpacing": "-0.01em", "lineHeight": "1.3em", "paragraphSpacing": "40px",
+      "fontSize": { "desktop": "1.4rem (22.4px)", "tablet": "1.12rem (17.92px)", "phone": "0.9rem (14.4px)" }
+    },
+    "body": {
+      "framerId": "UeGLRL8T6", "tag": "p", "fontFamily": "Poppins", "fontWeight": 400, "fontStyle": "normal",
+      "color": "darker-grey", "letterSpacing": "0em", "lineHeight": "1.4em", "paragraphSpacing": "20px",
+      "fontSize": { "desktop": "1rem (16px)", "tablet": "0.8rem (12.8px)", "phone": "0.64rem (10.24px)" }
+    },
+    "body-bold": {
+      "framerId": "q3MUVqneC", "tag": "p", "fontFamily": "Poppins", "fontWeight": 500, "fontStyle": "normal",
+      "color": "black", "letterSpacing": "0em", "lineHeight": "1.4em", "paragraphSpacing": "5px",
+      "openTypeFeatures": { "blwf": "on", "cv03": "on", "cv04": "on", "cv09": "on", "cv11": "on" },
+      "fontSize": { "desktop": "1rem (16px)", "tablet": "0.8rem (12.8px)", "phone": "0.8rem (12.8px)" }
+    },
+    "body-small": {
+      "framerId": "nr0xhFj_B", "tag": "p", "fontFamily": "Poppins", "fontWeight": 400, "fontStyle": "normal",
+      "color": "blue-gray", "letterSpacing": "0", "lineHeight": "1.4em", "paragraphSpacing": "5px",
+      "fontSize": { "desktop": "0.8rem (12.8px)", "tablet": "0.72rem (11.52px)", "phone": "0.58rem (9.28px)" }
+    },
+    "inlineOverridesSeen": {
+      "name-label": "Poppins 400 1.2rem lh 1.4em, darker-grey (Home hero 'Celine Hermanto')",
+      "hero-hi": "Bricolage Grotesque 400 2.2rem lh 0.9em ls -0.06em, center (hidden panel on Home)",
+      "note": "Many text layers override font/size/color inline instead of using a preset; see docs/pages/*.md."
+    }
+  },
+  "linkStyles": {
+    "default-link": { "framerId": "sYLX8smPQ", "color": "blue-gray", "hoverColor": "light-blue" },
+    "link-2": { "framerId": "XNylX75vM", "color": "dark-blue", "hoverColor": null }
+  },
+  "spacing": {
+    "scalePx": [5, 8, 10, 15, 20, 30, 40, 60, 80, 100],
+    "commonUsage": {
+      "pageVerticalPadding": "20px top/bottom on breakpoint root",
+      "sectionHorizontalPadding": { "desktop": "60px", "phone": "20px" },
+      "heroInnerPadding": "60px 80px 100px 80px",
+      "cardPadding": "20px 20px 30px 20px",
+      "pillPadding": "5px 15px (tags) / 5px 10px (social buttons pill)",
+      "stackGaps": ["0px", "5px", "8px", "10px", "20px"],
+      "spacerBlock": "100px tall spacer before footer"
+    }
+  },
+  "radii": {
+    "card": "20px",
+    "image": "16px",
+    "pill": "20px",
+    "pill-round": "30px",
+    "note": "20px is the dominant radius for sections, cards, hero panel."
+  },
+  "shadows": {
+    "card-soft-large":   "0px 0.597px 1.075px -0.1875px rgba(180, 197, 209, 0.18), 0px 1.811px 3.26px -0.375px rgba(180, 197, 209, 0.23), 0px 4.787px 8.617px -0.5625px rgba(180, 197, 209, 0.37), 0px 15px 27px -0.75px rgba(180, 197, 209, 0.85)",
+    "card-soft":         "0px 0.542px 1.843px -0.917px rgba(180, 197, 209, 0.33), 0px 2.06px 7.003px -1.833px rgba(180, 197, 209, 0.32), 0px 9px 30.6px -2.75px rgba(180, 197, 209, 0.27)",
+    "indigo-tight":      "0px 0.542px 0.325px -1.083px rgba(33, 43, 128, 0.16), 0px 2.06px 1.236px -2.167px rgba(33, 43, 128, 0.15), 0px 9px 5.4px -3.25px rgba(33, 43, 128, 0.09)",
+    "ice-glow":          "0px 0.602px 0.602px -1.083px rgba(196, 233, 255, 0.33), 0px 2.289px 2.289px -2.167px rgba(196, 233, 255, 0.31), 0px 10px 10px -3.25px rgba(196, 233, 255, 0.19)",
+    "white-glow":        "0px 0.602px 0.602px -1.25px rgba(255, 255, 255, 0.72), 0px 2.289px 2.289px -2.5px rgba(255, 255, 255, 0.64), 0px 10px 10px -3.75px rgba(255, 255, 255, 0.25)",
+    "blue-subtle":       "0px 0.602px 0.602px -1.25px rgba(83, 123, 184, 0.22), 0px 2.289px 2.289px -2.5px rgba(83, 123, 184, 0.19), 0px 10px 10px -3.75px rgba(83, 123, 184, 0.08)",
+    "black-subtle":      "0px 0.602px 0.602px -0.667px rgba(0, 0, 0, 0.1), 0px 2.289px 2.289px -1.333px rgba(0, 0, 0, 0.11), 0px 10px 10px -2px rgba(0, 0, 0, 0.15)",
+    "tag-pill-inset":    "inset -0.241px 0.602px 0.649px -1.25px rgba(126, 137, 194, 0.58), inset -0.915px 2.289px 2.465px -2.5px rgba(126, 137, 194, 0.51), inset -4px 10px 10.77px -3.75px rgba(126, 137, 194, 0.2)",
+    "neumorphic":        "1px 1px 2px 0px rgba(141, 153, 179, 0.4), -2px -2px 3px 0px rgba(255, 255, 255, 0.53)"
+  },
+  "motion": {
+    "pageTransition": { "appliesTo": "all pages", "enter": { "opacity": 0 }, "type": "tween", "duration": "0.2s", "ease": "cubic-bezier(0.27, 0, 0.51, 1)" },
+    "breakpointLayoutTransition": { "type": "spring", "stiffness": 500, "damping": 60, "mass": 1 },
+    "appearOnMount": { "from": { "opacity": 0, "y": 10 }, "type": "spring", "duration": "1s", "bounce": 0.2, "exitSameAsEnter": true },
+    "appearInView":  { "from": { "opacity": 0, "y": 10 }, "trigger": "in view, threshold 0.5, once", "type": "spring", "duration": "1s", "bounce": 0.4 },
+    "hoverTiltRight": { "scale": 1.1, "rotate": "8deg",  "type": "tween", "duration": "0.3s", "ease": "cubic-bezier(0.44, 0, 0.56, 1)" },
+    "hoverTiltLeft":  { "scale": 1.1, "rotate": "-8deg", "type": "tween", "duration": "0.3s", "ease": "cubic-bezier(0.44, 0, 0.56, 1)" },
+    "hoverGrow":      { "scale": 1.05, "type": "spring", "duration": "0.4s", "bounce": 0.2 },
+    "hoverBgBlueGray": { "backgroundColor": "blue-gray", "type": "spring", "duration": "0.4s", "bounce": 0.2 },
+    "hoverReset":     { "scale": 1, "type": "tween", "duration": "0.2s", "ease": "cubic-bezier(0.4, 0, 0.6, 1)" },
+    "scrollHintBounce": { "loop": true, "y": "0→5px", "type": "tween", "duration": "1s", "ease": "cubic-bezier(0.5, 0, 0.88, 0.77)", "pauseOffscreen": true },
+    "componentTransitions": {
+      "spring-default": { "type": "spring", "duration": "0.4s", "bounce": 0.2 },
+      "spring-no-bounce": { "type": "spring", "duration": "0.4s", "bounce": 0 },
+      "spring-stiff-600": { "type": "spring", "stiffness": 600, "damping": 40, "mass": 1 },
+      "spring-stiff-400": { "type": "spring", "stiffness": 400, "damping": 40, "mass": 1 },
+      "tween-0.4": { "type": "tween", "duration": "0.4s", "ease": "cubic-bezier(0.44, 0, 0.56, 1)" },
+      "tween-0.4-strong": { "type": "tween", "duration": "0.4s", "ease": "cubic-bezier(0.63, 0, 0.38, 1)" },
+      "tween-0.8": { "type": "tween", "duration": "0.8s", "ease": "cubic-bezier(0.44, 0, 0.56, 1)" },
+      "instant": { "type": false }
+    },
+    "scrollSpy": "Nav and case-study side-nav components switch variants while a target section is in view (Framer scrollVariantEffect, replay=true). Case-study TOC items: variant 'ieApPYYxk' = active, 'B4nY7ibs9' = passed/inactive. See docs/components-and-layout.md.",
+    "customCursors": {
+      "site-default": "Component 'arrow' (gL1kAKQMS) variant i_CYhJ0i7, not following pointer smoothing (follow:false) — set on every page breakpoint",
+      "project-card": "Component 'case study' (zP_I50P5q) variant vuxNFOdcg / i_CYhJ0i7 — shown when hovering project cards"
+    },
+    "reducedMotion": "Site setting reducedMotion=true (Framer respects prefers-reduced-motion)."
+  },
+  "iconSets": {
+    "custom": { "framerId": "tn7AHMErv", "exportedTo": "assets/icons/*.svg", "icons": ["talk","heart","mouse","logo","white logo","linkedin logo","mail","resume","instagram","arrow","back button","back button_black","next arrow","next arrow_blue","hamburger","cross","avatar","avatar_cozy","knowledge","use case","pink circle","grey arrow","small arrow","logo (2)","avatar_thin"] },
+    "external": ["Basicons (Arrow Chevron Down etc.)", "Phosphor", "Lucide", "Iconic", "Hero", "Flowbite", "Meteor", "Mage", "Sargam"]
+  }
+}

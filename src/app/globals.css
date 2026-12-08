@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens — source of truth: docs/design-tokens.json (Framer audit).
+ * Breakpoints are mobile-first: base = Phone (<810), tablet: 810–1199, desktop: 1200–1439, monitor: ≥1440.
+ */
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-tablet: 810px;
+  --breakpoint-desktop: 1200px;
+  --breakpoint-monitor: 1440px;
+
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+  --color-light-blue: #f7fcff;
+  --color-black: #12121a;
+  --color-grey: #8d99b3;
+  --color-dark-blue: #1c6ba0;
+  --color-blue-gray: #e1ecf4;
+  --color-dark-grey: #848b9a;
+  --color-dark-blue-gray: #22262f;
+  --color-grid-bg: #dee2e3;
+  --color-darker-grey: #6c758c;
+  --color-neutral-800: #262626;
+  --color-card-tint: rgb(225 237 245 / 0.5);
+
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), ui-serif, Georgia, serif;
+
+  --radius-image: 16px;
+  --radius-card: 20px;
+  --radius-pill: 30px;
+
+  --shadow-card-soft-large: 0px 0.597px 1.075px -0.1875px rgba(180, 197, 209, 0.18), 0px 1.811px 3.26px -0.375px rgba(180, 197, 209, 0.23), 0px 4.787px 8.617px -0.5625px rgba(180, 197, 209, 0.37), 0px 15px 27px -0.75px rgba(180, 197, 209, 0.85);
+  --shadow-card-soft: 0px 0.542px 1.843px -0.917px rgba(180, 197, 209, 0.33), 0px 2.06px 7.003px -1.833px rgba(180, 197, 209, 0.32), 0px 9px 30.6px -2.75px rgba(180, 197, 209, 0.27);
+  --shadow-indigo-tight: 0px 0.542px 0.325px -1.083px rgba(33, 43, 128, 0.16), 0px 2.06px 1.236px -2.167px rgba(33, 43, 128, 0.15), 0px 9px 5.4px -3.25px rgba(33, 43, 128, 0.09);
+  --shadow-ice-glow: 0px 0.602px 0.602px -1.083px rgba(196, 233, 255, 0.33), 0px 2.289px 2.289px -2.167px rgba(196, 233, 255, 0.31), 0px 10px 10px -3.25px rgba(196, 233, 255, 0.19);
+  --shadow-white-glow: 0px 0.602px 0.602px -1.25px rgba(255, 255, 255, 0.72), 0px 2.289px 2.289px -2.5px rgba(255, 255, 255, 0.64), 0px 10px 10px -3.75px rgba(255, 255, 255, 0.25);
+  --shadow-blue-subtle: 0px 0.602px 0.602px -1.25px rgba(83, 123, 184, 0.22), 0px 2.289px 2.289px -2.5px rgba(83, 123, 184, 0.19), 0px 10px 10px -3.75px rgba(83, 123, 184, 0.08);
+  --shadow-black-subtle: 0px 0.602px 0.602px -0.667px rgba(0, 0, 0, 0.1), 0px 2.289px 2.289px -1.333px rgba(0, 0, 0, 0.11), 0px 10px 10px -2px rgba(0, 0, 0, 0.15);
+  --shadow-tag-inset: inset -0.241px 0.602px 0.649px -1.25px rgba(126, 137, 194, 0.58), inset -0.915px 2.289px 2.465px -2.5px rgba(126, 137, 194, 0.51), inset -4px 10px 10.77px -3.75px rgba(126, 137, 194, 0.2);
+  --shadow-neumorphic: 1px 1px 2px 0px rgba(141, 153, 179, 0.4), -2px -2px 3px 0px rgba(255, 255, 255, 0.53);
+
+  --ease-framer: cubic-bezier(0.44, 0, 0.56, 1);
+  --ease-framer-strong: cubic-bezier(0.63, 0, 0.38, 1);
+}
+
+/* ---------- Text styles (Framer presets, 16px root) ---------- */
+@layer components {
+  .text-h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.06em;
+    color: var(--color-black);
+    font-size: 2.24rem;
+    line-height: 1.2;
+  }
+  .text-h4 {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    line-height: 1.2em;
+    color: var(--color-black);
+    font-size: 1.02rem;
+  }
+  .text-h5 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.04em;
+    line-height: 1.3em;
+    color: var(--color-neutral-800);
+    font-size: 0.77rem;
+  }
+  .text-h5b {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.5em;
+    color: var(--color-light-blue);
+    font-size: 1.4rem;
+  }
+  .text-h6 {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    line-height: 1.4em;
+    color: var(--color-neutral-800);
+    font-size: 0.9rem;
+  }
+  .text-h6b {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.3em;
+    color: var(--color-light-blue);
+    font-size: 0.9rem;
+  }
+  .text-body {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    line-height: 1.4em;
+    color: var(--color-darker-grey);
+    font-size: 0.64rem;
+  }
+  .text-body-bold {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    line-height: 1.4em;
+    color: var(--color-black);
+    font-size: 0.8rem;
+    font-feature-settings: "blwf", "cv03", "cv04", "cv09", "cv11";
+  }
+  .text-body-small {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    line-height: 1.4em;
+    color: var(--color-blue-gray);
+    font-size: 0.58rem;
+  }
+
+  @media (width >= 810px) {
+    .text-h2 { font-size: 2.8rem; }
+    .text-h4 { font-size: 1.28rem; }
+    .text-h5 { font-size: 0.96rem; }
+    .text-h6, .text-h6b { font-size: 1.12rem; }
+    .text-body, .text-body-bold { font-size: 0.8rem; }
+    .text-body-small { font-size: 0.72rem; }
+  }
+  @media (width >= 1200px) {
+    .text-h2 { font-size: 3.5rem; }
+    .text-h4 { font-size: 1.6rem; }
+    .text-h5 { font-size: 1.2rem; }
+    .text-h6, .text-h6b { font-size: 1.4rem; }
+    .text-body, .text-body-bold { font-size: 1rem; }
+    .text-body-small { font-size: 0.8rem; }
+  }
+
+  /* Default link style (Framer sYLX8smPQ): Blue-gray → Light blue on hover */
+  .link-default { color: var(--color-blue-gray); transition: color 0.2s var(--ease-framer); }
+  .link-default:hover { color: var(--color-light-blue); }
+  /* Link 2 (XNylX75vM) */
+  .link-2 { color: var(--color-dark-blue); }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-light-blue);
+  color: var(--color-black);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom cursor: hide the native one only for fine pointers when JS cursor is mounted */
+html[data-custom-cursor] body,
+html[data-custom-cursor] a,
+html[data-custom-cursor] button {
+  cursor: none;
+}
+html[data-custom-cursor] input,
+html[data-custom-cursor] textarea {
+  cursor: text;
+}
+
+/* Img blocks with a phone-specific height (Framer: e.g. 36vh on Phone) */
+@media (width < 810px) {
+  [data-phone-height] { height: var(--ph) !important; }
+  [data-phone-height] img { height: 100% !important; object-fit: cover; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
