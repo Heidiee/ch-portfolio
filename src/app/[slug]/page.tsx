@@ -11,7 +11,7 @@ import { caseStudyContent } from "@/content/case-study-content";
 export const instant = false;
 
 export function generateStaticParams() {
-  return caseStudies.filter((c) => !c.draft).map((c) => ({ slug: c.slug }));
+  return caseStudies.map((c) => ({ slug: c.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/[slug]">): Promise<Metadata> {

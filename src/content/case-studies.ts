@@ -15,7 +15,6 @@ export type CaseStudy = {
   versions?: { label: string; href: string }[];
   /** Page doc with the full section-by-section spec */
   doc: string;
-  draft?: boolean;
 };
 
 const lyftVersions = [
@@ -101,9 +100,8 @@ export const caseStudies: CaseStudy[] = [
     versions: lyftVersions,
     doc: "docs/pages/lyft_s.md",
   },
-  // Drafts in Framer (not published): /foid, /prism. Add them here when ready, with draft: true.
 ];
 
 export function getCaseStudy(slug: string) {
-  return caseStudies.find((c) => c.slug === slug && !c.draft);
+  return caseStudies.find((c) => c.slug === slug);
 }

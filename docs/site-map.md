@@ -15,12 +15,9 @@ Per-page section breakdowns are in [`docs/pages/`](pages/). Layout and component
 | 6 | `/pinch` | Pro3 | Published | Case study: Pinch | Desktop ≥1200 · Tablet · Phone | [pinch.md](pages/pinch.md) |
 | 7 | `/lyft` | Pro8 | Published | Case study: Lyft data transparency, full version | Monitor · Desktop · Tablet · Phone | [lyft.md](pages/lyft.md) |
 | 8 | `/lyft_s` | Pro9 | Published | Case study: Lyft, summary version | Monitor · Desktop · Tablet · Phone | [lyft_s.md](pages/lyft_s.md) |
-| 9 | `/foid` | Pro3 | **Draft** (not published) | Case study: FOID design system and website | Desktop ≥1200 · Tablet · Phone | [foid.md](pages/foid.md) |
-| 10 | `/prism` | Prism | **Draft** | Case-study template copy. The nav "Pinch" item points here. | Desktop ≥1200 · Tablet · Phone | [prism.md](pages/prism.md) |
-| 11 | `/old-home` | Page | **Draft** | Previous homepage | Desktop ≥1200 · Tablet · Phone | [old-home.md](pages/old-home.md) |
 
 - **404 page:** none is defined (`ErrorListNode` is empty), so Framer serves its default 404. Add one when you rebuild.
-- **CMS detail pages:** none. The `Works` collection has no route (see `content/cms/`).
+- **CMS:** the Framer `Works` artworks collection was only used by the draft `/old-home` and is not part of the rebuild.
 - **Layout templates:** none. The nav and footer are component instances placed on each page by hand.
 - **Design page:** "Design" is an empty canvas and is not a route.
 - **Redirects:** none were found.
@@ -110,7 +107,7 @@ No page overrides metadata, so **every page inherits the site defaults below**. 
 | Language | single locale; no `hreflang` |
 | Reduced motion | enabled (respects `prefers-reduced-motion`) |
 | Custom code (head/body) | none |
-| Search indexing | Draft pages (`/foid`, `/prism`, `/old-home`) are not published. Exclude them from the sitemap and set them to `noindex` if you build them. |
+| Search indexing | Framer's draft pages (`/foid`, `/prism`, `/old-home`) are not part of the rebuild. |
 
 ## Issues to fix during the rebuild
 
