@@ -1,5 +1,4 @@
-import { readFileSync } from "node:fs";
-import path from "node:path";
+import { AVATAR_SRC } from "./avatar-cozy-svg";
 
 /**
  * Home hero artwork (keyframes in globals.css → "Cozy loop"):
@@ -10,9 +9,7 @@ import path from "node:path";
  * Inline SVG so CSS can animate the strokes. Reduced motion → the finished, static artwork.
  */
 
-// Avatar source: Figma 1145:3323 ("Avatar (cup moved to the end)"), viewBox 267×241, stroke 3.06.
-// The bun and stream paths are tagged data-bun / data-stream in the file.
-const AVATAR_SRC = readFileSync(path.join(process.cwd(), "public/icons/avatar-cozy.svg"), "utf8");
+// Avatar source (Figma 1145:3323) lives in ./avatar-cozy-svg; bun/stream paths are tagged data-bun / data-stream.
 // Spout x = 157.624 / 267 = 0.5903 of the width (page.tsx uses it to line the pour line up)
 const STREAM = 'data-stream d="M157.624 229.514L157.624 240.608"';
 
@@ -26,7 +23,7 @@ const base = AVATAR_SRC
   .replace("<path data-bun ", '<path class="cozy-bun" pathLength="1" ');
 
 if (!base.includes("cozy-bun") || !base.includes(STREAM)) {
-  throw new Error("avatar-cozy.svg changed: update the bun/stream selectors in CozyHero.tsx");
+  throw new Error("avatar-cozy-svg.ts changed: update the bun/stream selectors in CozyHero.tsx");
 }
 
 // Phone: short dashed stream that pours into the name-row cup

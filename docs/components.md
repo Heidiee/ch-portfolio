@@ -349,7 +349,7 @@ All 25 exported via `api.tree.toSVG` to `assets/icons/` (byte-for-byte as return
 | hamburger | hamburger.svg | 2-line burger — `button` phone variant |
 | cross | cross.svg | `button` phone_exit |
 | avatar | avatar.svg | illustrated avatar (gradient) |
-| avatar_cozy | avatar-cozy.svg | illustrated avatar (2 uses) |
+| avatar_cozy | src/components/home/avatar-cozy-svg.ts | illustrated avatar (2 uses) |
 | knowledge | knowledge.svg | Blue-gray circle + Dark blue doodle |
 | use case | use-case.svg | circle + heart doodle |
 | pink circle | pink-circle.svg | circle + loop doodle |
