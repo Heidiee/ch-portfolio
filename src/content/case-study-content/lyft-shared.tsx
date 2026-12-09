@@ -210,7 +210,7 @@ export function LyftSolutionPictures() {
       body: (
         <>
           Clear colloquial language to clarify options for sharing data with third party companies, additionally
-          utilizing <strong>mutually exclusive options</strong> to ensure users can’t chose both outcomes.
+          utilizing <strong>mutually exclusive options</strong> to ensure users can’t choose both outcomes.
         </>
       ),
     },

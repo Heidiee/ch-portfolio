@@ -174,7 +174,7 @@ const VALUES = [
   {
     icon: "/icons/pink-circle.svg",
     title: "Feedback as growth opportunities",
-    body: "I love asking for feedback and what other's think about my designs! What matters most is that users understand how to get from point A to B without having to ask.",
+    body: "I love asking for feedback and what others think about my designs! What matters most is that users understand how to get from point A to B without having to ask.",
   },
 ];
 

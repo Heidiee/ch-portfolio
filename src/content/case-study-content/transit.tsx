@@ -128,7 +128,7 @@ export default function TransitContent() {
 
       <TextBlock heading="Planning developmental requirements for final ProtoPie prototype">
         <P>
-          The solution being proposed consist of a simplified version of the current Transit app design that enlarges
+          The solution being proposed consists of a simplified version of the current Transit app design that enlarges
           text, removes buttons within banners, and utilizes clearer instructions to reduce user cognitive load. General
           design was done in Figma utilizing frames, auto layout, and spacing which is later imported into ProtoPie.
         </P>
@@ -148,7 +148,7 @@ export default function TransitContent() {
       <TabGallery
         tabs={[
           { label: "Mid-fidelity", src: "VymoYpEzqhY9tcFwVSzvIcG5nQ.png" },
-          { label: "High-fideliity", src: "uDJ0C81Q0R8Erxkjxg5dDNEZ8.png" },
+          { label: "High-fidelity", src: "uDJ0C81Q0R8Erxkjxg5dDNEZ8.png" },
         ]}
       />
 
@@ -165,8 +165,8 @@ export default function TransitContent() {
       </MediaCard>
       <TextBlock heading="A simplified user interface to eliminate unnecessary cognitive load for older users">
         <P>
-          Banners were redesigned to eliminate necessary buttons. Initial user testing uncovered users didn’t understand
-          their purpose and they often didn’t chose to tap on that specific section.
+          Banners were redesigned to eliminate unnecessary buttons. Initial user testing uncovered users didn’t understand
+          their purpose and they often didn’t choose to tap on that specific section.
         </P>
       </TextBlock>
 
@@ -206,10 +206,10 @@ export default function TransitContent() {
         </P>
       </TextBlock>
 
-      <CaseStudySection id="outcome" label="OUTCOME" heading="76% faster decision making times, 60% less mistakes">
+      <CaseStudySection id="outcome" label="OUTCOME" heading="76% faster decision making times, 60% fewer mistakes">
         <P>
           Post usability testing and interviews with participants revealed they could identify a route faster, answer
-          post test questions more accurately, and made less user error compared to the original interface when an
+          post test questions more accurately, and made fewer user errors compared to the original interface when an
           increased cognitive load is simulated. This highlights the benefits of accessible design suited for different
           situations users encounter on a daily basis.
         </P>

@@ -120,9 +120,9 @@ export default function PinchContent() {
   return (
     <>
       <Lead>
-        As customers, we value speed because its convenient. But with speed comes certain challenges, accidental presses,
+        As customers, we value speed because it’s convenient. But with speed comes certain challenges, accidental presses,
         and impulse purchases. Pinch encourages users to take their time, think through their choices, and make
-        thoughtful decisions. By inputing their wish-list items and locking them for a period of time, users are
+        thoughtful decisions. By inputting their wish-list items and locking them for a period of time, users are
         encouraged to reflect on their choice and reduce unnecessary spending.
       </Lead>
 
@@ -144,20 +144,20 @@ export default function PinchContent() {
         className="!px-0"
       >
         <P>
-          Investigating users shopping habits and online e-commerce sites revealed manipulative tactics that encourage
+          Investigating users’ shopping habits and online e-commerce sites revealed manipulative tactics that encourage
           users to stay in a feedback loop of endless scrolling.
         </P>
       </Section>
 
       <div className="flex w-full flex-col items-stretch justify-center gap-2.5 self-center tablet:w-[75%] desktop:w-[85%] desktop:flex-row">
         <VideoBox src="L6zz9JR2kd6cVyW2afgNIIj3GE.mp4" numeral="1.">
-          Satisfying feedback encourage Impulse purchases, becoming an emotional outlet
+          Satisfying feedback encourages impulse purchases, becoming an emotional outlet
         </VideoBox>
         <VideoBox src="Rpv8vHIgfn0TrAzC6w2i37NkXYg.mp4" numeral="2." accentNumeral pb={false}>
           Platforms manipulate emotional triggers &amp; create artificial needs
         </VideoBox>
         <VideoBox src="0Ld5DhCEuPyHzZrCZgMF0PL0s.mp4" numeral="3." accentNumeral>
-          Pushy prompts pressures users to take action without much thought
+          Pushy prompts pressure users to take action without much thought
         </VideoBox>
       </div>
 
@@ -240,7 +240,7 @@ export default function PinchContent() {
           {/* Body Small preset color is Blue-gray (illegible on the light card) — using Dark grey */}
           <p className="text-body-small !text-dark-grey">— Anonymous 19 year old user</p>
           <P>
-            Most user sentiment reveal cost and clutter are the main reasons they worry about spending unneccessarily.
+            Most user sentiment reveal cost and clutter are the main reasons they worry about spending unnecessarily.
             They feel it could be allocated more productively such as housing, tuition, and meals.
           </P>
         </div>

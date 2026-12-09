@@ -92,10 +92,10 @@ export default function TransitSummaryContent() {
         <Img src="5tHxTqFDMA9QRAaGgMqwls1Nwy0.png" phoneHeight="36vh" />
       </MediaCard>
 
-      <CaseStudySection id="outcome" label="OUTCOME" heading="76% faster decision making times, 60% less mistakes">
+      <CaseStudySection id="outcome" label="OUTCOME" heading="76% faster decision making times, 60% fewer mistakes">
         <P>
           Post usability testing and interviews with participants revealed they could identify a route faster, answer
-          post test questions more accurately, and made less user error compared to the original interface when an
+          post test questions more accurately, and made fewer user errors compared to the original interface when an
           increased cognitive load is simulated. This highlights the benefits of accessible design suited for different
           situations users encounter on a daily basis.
         </P>

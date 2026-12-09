@@ -30,7 +30,7 @@ export default function LyftContent() {
 
       <LyftOriginalScreenflow />
 
-      <TextBlock heading="Informal interviews to understanding user privacy concerns">
+      <TextBlock heading="Informal interviews to understand user privacy concerns">
         <P>Initial interviews helped understand what information users seek from Lyft about their data and protection.</P>
       </TextBlock>
 

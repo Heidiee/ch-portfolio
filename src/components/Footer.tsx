@@ -40,7 +40,7 @@ export function Footer({ mode = "light" }: { mode?: "light" | "dark" }) {
           Let&apos;s make this a smooth interaction…
         </h4>
         <p className={`text-body ${dark ? "!text-blue-gray" : "!text-dark-grey"}`}>
-          I&apos;m always open to conversations! whether it’s about design, random ideas, or something in
+          I&apos;m always open to conversations! Whether it’s about design, random ideas, or something in
           between.
         </p>
       </div>
