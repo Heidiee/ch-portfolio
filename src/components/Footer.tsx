@@ -36,7 +36,7 @@ export function Footer({ mode = "light" }: { mode?: "light" | "dark" }) {
           height={31}
           className="h-[31px] w-auto self-start"
         />
-        <h4 className="font-display text-[2.24rem] leading-[0.8em] tracking-[-0.01em] text-dark-blue tablet:text-[2.8rem] desktop:text-[3.5rem]">
+        <h4 className="font-display text-[1.64rem] desktop:text-[2.4rem] leading-[0.8em] tracking-[-0.01em] text-dark-blue">
           Let&apos;s make this a smooth interaction…
         </h4>
         <p className={`text-body ${dark ? "!text-blue-gray" : "!text-dark-grey"}`}>

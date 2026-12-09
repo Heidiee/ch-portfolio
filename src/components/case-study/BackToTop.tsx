@@ -5,16 +5,22 @@ import { useEffect, useState } from "react";
 /**
  * Back-to-top button, bottom-right of case-study pages. Stays fixed in the corner and only
  * shows once the top nav (`[data-cs-nav]`) has scrolled out of view; on phone, where that nav
- * is hidden, it shows after the first 100px of scrolling. Design: Figma 1169:3618.
+ * is hidden, it shows after the first 100px of scrolling. When the footer scrolls in, it rests on top
+ * of it (same gap as from the screen edge) instead of covering it. Design: Figma 1169:3618.
  */
 export function BackToTop() {
   const [show, setShow] = useState(false);
+  const [bottom, setBottom] = useState<number | null>(null);
 
   useEffect(() => {
     const update = () => {
       // Previously visited pages stay mounted (hidden), so use the nav that is actually showing
       const nav = [...document.querySelectorAll<HTMLElement>("[data-cs-nav]")].find((el) => el.checkVisibility());
       setShow(nav ? nav.getBoundingClientRect().bottom <= 0 : window.scrollY > 100);
+      const gap = window.innerWidth >= 810 ? 30 : 20;
+      const footer = [...document.querySelectorAll<HTMLElement>("footer")].find((el) => el.checkVisibility());
+      const overlap = footer ? window.innerHeight - footer.getBoundingClientRect().top : 0;
+      setBottom(Math.max(gap, overlap + gap));
     };
     update();
     window.addEventListener("scroll", update, { passive: true });
@@ -38,6 +44,7 @@ export function BackToTop() {
       title="Back to top"
       tabIndex={show ? 0 : -1}
       aria-hidden={!show}
+      style={bottom === null ? undefined : { bottom }}
       className={`fixed bottom-5 right-5 z-40 block rounded-full outline-none transition-[opacity,transform] duration-300 ease-framer hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-dark-blue/70 focus-visible:ring-offset-1 active:scale-[0.97] motion-reduce:transition-none tablet:bottom-[30px] tablet:right-[30px] ${
         show ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
       }`}
