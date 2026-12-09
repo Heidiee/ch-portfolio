@@ -86,15 +86,16 @@ function SolutionBox({ src, label, heading, children, pb = true }: {
  */
 function Stat({ label, value, children }: { label: string; value: string; children: ReactNode }) {
   return (
-    <>
+    <div className="flex w-full flex-col gap-2.5">
       <h4 className="text-h5 !text-[rgb(201,228,246)]">{label}</h4>
-      <div className="flex w-full flex-col items-start gap-5 desktop:flex-row desktop:items-center">
-        <span className="shrink-0 whitespace-nowrap font-display text-[5rem] font-normal leading-[1.2em] tracking-[-0.01em] text-blue-gray desktop:w-[13.5rem] desktop:leading-none">
+      <div className="flex w-full flex-col items-start gap-2.5 desktop:flex-row desktop:items-center desktop:gap-10">
+        {/* Number column wide enough for the longest value ("40.9%") at this size, so nothing overlaps */}
+        <span className="shrink-0 whitespace-nowrap font-display text-[3.5rem] font-normal leading-[1.1em] tracking-[-0.01em] text-blue-gray desktop:w-[13rem] desktop:text-[4rem] desktop:leading-none">
           {value}
         </span>
-        <p className="text-h6 w-full !text-blue-gray">{children}</p>
+        <p className="text-h6 min-w-0 flex-1 !text-blue-gray">{children}</p>
       </div>
-    </>
+    </div>
   );
 }
 
@@ -214,7 +215,7 @@ export default function PinchContent() {
       </Reveal>
 
       {/* Dark stats card (2b-11) */}
-      <Reveal className="flex w-full flex-col items-start gap-5 rounded-card bg-dark-blue-gray py-10 pl-5 pr-10">
+      <Reveal className="flex w-full flex-col items-start gap-10 rounded-card bg-dark-blue-gray py-10 pl-5 pr-10">
         <Stat label="Tracking purchases" value="43.5%">
           The majority 43.5% of users only use their bank or credit card statement to track their purchases.
         </Stat>
