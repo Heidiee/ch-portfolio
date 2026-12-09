@@ -22,14 +22,15 @@ const TOC = [
 
 /* ------------------------------------------------------------ building blocks ---- */
 
-/** Shared sandbox tile (§3.2): Light blue, radius 10, ice-glow shadow, fixed Framer height. */
+/** Shared sandbox tile (§3.2): Light blue, radius 10, ice-glow shadow. Image tiles hug their image
+ *  (no height); embeds (Spline, YouTube) keep a fixed Framer height. */
 function Tile({
   height,
   padded = true,
   caption,
   children,
 }: {
-  height: number;
+  height?: number;
   padded?: boolean;
   caption?: ReactNode;
   children: ReactNode;
@@ -47,23 +48,18 @@ function Tile({
   );
 }
 
-/** Image inside a tile (radius 6). Fills remaining tile height unless `height` is given. */
-function TileImage({ src, alt = "", height, objectPosition }: { src: string; alt?: string; height?: number; objectPosition?: string }) {
+/** Image inside a tile (radius 6), shown whole at its natural aspect ratio. */
+function TileImage({ src, alt = "" }: { src: string; alt?: string }) {
   const a = asset(src);
   return (
-    <div
-      className={`relative w-full overflow-hidden rounded-[6px] ${height === undefined ? "min-h-0 flex-1" : "shrink-0"}`}
-      style={{ height }}
-    >
-      <Image
-        src={a.src}
-        alt={alt}
-        fill
-        sizes="(width >= 810px) 400px, 100vw"
-        className="object-cover"
-        style={{ objectPosition }}
-      />
-    </div>
+    <Image
+      src={a.src}
+      alt={alt}
+      width={a.width ?? 1200}
+      height={a.height ?? 1200}
+      sizes="(width >= 810px) 400px, 100vw"
+      className="block h-auto w-full shrink-0 rounded-[6px]"
+    />
   );
 }
 
@@ -117,18 +113,15 @@ export default function SandboxPage() {
         </VideoCard>
         <Row>
           <Col>
-            <Tile height={425} padded={false} caption="Grocery list mobile app landing page">
+            <Tile padded={false} caption="Grocery list mobile app landing page">
               <TileImage
                 src="z79E9DDZEsRu4QF3VK4m7bhBM.png"
                 alt="Grocery list mobile app landing page"
-                height={400}
-                objectPosition="51.8% 39.4%"
               />
             </Tile>
           </Col>
           <Col>
             <Tile
-              height={621.5}
               caption={
                 <>
                   <a href="https://hackville.io/" target="_blank" rel="noreferrer" className="link-2 font-bold hover:underline">
@@ -175,34 +168,33 @@ export default function SandboxPage() {
       <section id="graphic" className="w-full scroll-mt-5">
         <Row gap="gap-2.5">
           <Col gap="gap-2.5">
-            <Tile height={397} caption="Hackville 2026 Totebag Design">
+            <Tile caption="Hackville 2026 Totebag Design">
               <TileImage src="mHGNVYUUhkSSAWoOK9L6sISKOB8.png" alt="Hackville 2026 totebag design, white background" />
             </Tile>
-            <Tile height={300}>
+            <Tile>
               <TileImage src="y8rKXliJEWWT2fbPGqQbyHvZg0.png" alt="Pitch like a pro poster" />
             </Tile>
             <Tile
-              height={545}
               padded={false}
               caption="Redesign book cover of The Fault in Our Stars by NYT bestselling author, Hank Green"
             >
-              <TileImage src="ijIetJZLJoQlARr9QHMVZPYZLX8.png" alt="Redesigned book cover" height={500} />
+              <TileImage src="ijIetJZLJoQlARr9QHMVZPYZLX8.png" alt="Redesigned book cover" />
             </Tile>
-            <Tile height={300}>
+            <Tile>
               <TileImage src="CB1238CrQVj1IhDy4p60zuARCQ.png" alt="Welcome back social Instagram post" />
             </Tile>
           </Col>
           <Col gap="gap-2.5">
-            <Tile height={423}>
+            <Tile>
               <TileImage src="FIPjjzXkENiGPE8aJlNMxeZ73Y.png" alt="LinkedIn Instagram post" />
             </Tile>
-            <Tile height={452} caption="Hackville 2026 sample of Judging package">
+            <Tile caption="Hackville 2026 sample of Judging package">
               <TileImage src="sQCGT5YKYawoerGVTM1oY4cks.png" alt="Hackville 2026 judging schedule" />
             </Tile>
-            <Tile height={300}>
+            <Tile>
               <TileImage src="gohEaoeHs4FcBykR7uhqvWAS9Q.png" alt="Camp poster" />
             </Tile>
-            <Tile height={397} caption="Hackville 2026 Totebag Design">
+            <Tile caption="Hackville 2026 Totebag Design">
               <TileImage src="dcFK4BVFg5VvJKvTvClVVkOmP0.png" alt="Hackville 2026 totebag design, dark background" />
             </Tile>
           </Col>
