@@ -1,11 +1,10 @@
 // Shared Lyft blocks used by both /lyft (lyft.tsx) and /lyft_s (lyft_s.tsx).
 // Copy is verbatim from docs/pages/lyft.md / lyft_s.md (including source typos).
-import Image from "next/image";
-import Link from "next/link";
+import { ProjectCard } from "@/components/ProjectCard";
+import { homeProjects } from "@/content/home-projects";
 import type { ReactNode } from "react";
 import { Img, Lead, MediaCard, MetaTable, P, Video } from "@/components/case-study/blocks";
 import { Reveal } from "@/components/motion/Reveal";
-import { asset } from "@/lib/assets";
 
 const PROTOTYPE_URL =
   "https://www.figma.com/proto/MrDRjycWGPnlcy5fFBUECb/Visual-Research-Project-3?node-id=62-710&viewport=787%2C-74%2C0.32&t=puXQxx9A5swRC7Sv-1&scaling=scale-down&content-scaling=fixed&page-id=62%3A638";
@@ -250,32 +249,15 @@ export function LyftSolutionPictures() {
 /** OUTCOME section heading (shared label/heading). */
 export const OUTCOME_HEADING = "68% Users feel positively using the new \"Data & Privacy\" page";
 
-/** 4.2.28 "Next" project card → /transit. */
+/** "Next" project card → /transit, in the same style as the home page cards (text comes from
+ *  src/content/home-projects.ts, so it stays in sync with the home page). */
 export function LyftNextCard() {
-  const img = asset("CoiDoYOfKokfB9mjbWcTR6m7Sx0.png");
+  const transit = homeProjects.find((p) => p.href === "/transit");
+  if (!transit) return null;
   return (
-    <Reveal className="w-full">
-      <Link
-        href="/transit"
-        className="flex w-full flex-col items-start justify-center gap-5 rounded-card bg-dark-blue-gray px-5 pb-[30px] pt-5"
-      >
-        <p className="text-body !text-grey">Next</p>
-        <div className="relative h-[320px] w-full overflow-hidden rounded-[16px]">
-          <Image src={img.src} alt="" fill sizes="(width >= 1200px) 800px, 100vw" className="object-cover" />
-        </div>
-        <div className="flex flex-col items-start gap-2.5">
-          <span className="flex items-center justify-center rounded-[20px] bg-dark-blue px-[15px] py-[5px]">
-            <span className="text-h5 !text-blue-gray">Product design</span>
-          </span>
-          <div className="flex flex-col justify-center px-2.5">
-            <h3 className="text-h6b !text-light-blue">Rethinking Transit Accessibility for Older Adults</h3>
-            <p className="text-body !text-grey">
-              Redesigning the Transit app with accessibility features to reduce user cognitive load while maintaining
-              usability for older adults and everyone in between.
-            </p>
-          </div>
-        </div>
-      </Link>
+    <Reveal className="flex w-full flex-col gap-2.5">
+      <p className="text-body px-[5px] !text-dark-grey">Next</p>
+      <ProjectCard {...transit} />
     </Reveal>
   );
 }

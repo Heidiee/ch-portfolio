@@ -249,7 +249,7 @@ export function RuleColumns({ columns }: { columns: { title: string; lines: Reac
 
 /**
  * Large numeral for ordered items ("1.", "2.", …), matching the Pinch case study's numbered
- * cards: Heading 2 style (Bricolage Grotesque 400, black, ls -0.06em; 2.24/2.8/3.5rem), set
+ * cards: Heading 2 style (Slabo 13px 400, black; 2.24/2.8/3.5rem), set
  * above the item's text. Pass `label` when the number stands in for visible text
  * (e.g. "Question 1") so screen readers announce it.
  */
@@ -269,7 +269,7 @@ export function Numeral({ n, label }: { n: number; label?: string }) {
 /**
  * Research plan: a framing insight plus the questions and methods that follow from it.
  * Desktop (≥1200): insight card full width, then questions | methods side by side (3fr / 2fr).
- * Tablet & phone: the three cards stack. Questions use large Bricolage numerals ("1."), methods a bulleted list.
+ * Tablet & phone: the three cards stack. Questions use large Slabo numerals ("1."), methods a bulleted list.
  * Card style: light Blue-gray tint, 0.5px Grid BG border, radius 20; plain h5 headers.
  */
 export function ResearchPlan({

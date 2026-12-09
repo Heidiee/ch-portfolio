@@ -26,7 +26,7 @@
   --color-card-tint: rgb(225 237 245 / 0.5);
 
   --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-slabo), ui-serif, Georgia, serif;
   --font-serif: var(--font-instrument), ui-serif, Georgia, serif;
 
   --radius-image: 16px;
@@ -52,7 +52,7 @@
   .text-h2 {
     font-family: var(--font-display);
     font-weight: 400;
-    letter-spacing: -0.06em;
+    letter-spacing: 0;
     color: var(--color-black);
     font-size: 2.24rem;
     line-height: 1.2;
@@ -67,7 +67,7 @@
   .text-h5 {
     font-family: var(--font-display);
     font-weight: 400;
-    letter-spacing: -0.04em;
+    letter-spacing: 0;
     line-height: 1.3em;
     color: var(--color-neutral-800);
     font-size: 0.77rem;
@@ -189,29 +189,25 @@ html[data-intro="playing"] { overflow: hidden; }
   html { scroll-behavior: auto; }
 }
 
-/* Cozy loop (src/components/home/CozyHero.tsx): one shared 6s cycle so the pour, the cup and the
-   hair-bun stay in sync. 0–50% pour + fill · 50–80% hold full · 80–100% drain / un-draw. */
+/* Cozy loop (src/components/home/CozyHero.tsx): the hair-bun draws on / off on a 6s cycle and the
+   pour stream from the jug flows continuously into the scroll rail (src/components/home/PourRail.tsx). */
 .cozy-bun {
   stroke-dasharray: 1;
   animation: cozy-bun 6s var(--ease-framer, ease-in-out) infinite;
 }
 .cozy-stream {
-  stroke-dasharray: 1.5 0.55;
-  animation: cozy-stream-flow 0.5s linear infinite, cozy-stream-on 6s ease-in-out infinite;
+  stroke-dasharray: 5.56 2.04;
+  animation: cozy-stream-flow 1.2s linear infinite;
+}
+/* Phone hero keeps the original loop: the stream pours while the name-row cup fills, then drains.
+   0–50% pour + fill · 50–80% hold full · 80–100% drain */
+[data-cozy-phone] .cozy-stream {
+  animation: cozy-stream-flow 1.2s linear infinite, cozy-stream-on 6s ease-in-out infinite;
 }
 .cozy-coffee {
   transform-box: fill-box;
   transform-origin: 50% 60%;
   animation: cozy-coffee 6s cubic-bezier(0.45, 0, 0.3, 1) infinite;
-}
-@keyframes cozy-bun {
-  0% { stroke-dashoffset: 1; }
-  28%, 82% { stroke-dashoffset: 0; }
-  100% { stroke-dashoffset: -1; }
-}
-@keyframes cozy-stream-flow {
-  from { stroke-dashoffset: 2.05; }
-  to { stroke-dashoffset: 0; }
 }
 @keyframes cozy-stream-on {
   0%, 52%, 100% { opacity: 0; }
@@ -223,9 +219,40 @@ html[data-intro="playing"] { overflow: hidden; }
   50%, 84% { opacity: 1; transform: scale(1); }
   100% { opacity: 0; transform: scale(0.15); }
 }
+@keyframes cozy-bun {
+  0% { stroke-dashoffset: 1; }
+  28%, 82% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -1; }
+}
+/* Tablet/desktop pour (Figma 1145:3325): longer dashes, same flow speed */
+.cozy-stream.cozy-stream-long {
+  stroke-dasharray: 16 4;
+  animation: cozy-stream-flow-long 3.2s linear infinite;
+}
+@keyframes cozy-stream-flow-long {
+  from { stroke-dashoffset: 20; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes cozy-stream-flow {
+  from { stroke-dashoffset: 7.6; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Pour rail: the cup fills once the scroll thumb reaches it */
+.pour-coffee {
+  transform-box: fill-box;
+  transform-origin: 50% 60%;
+  opacity: 0;
+  transform: scale(0.15);
+  transition: opacity 0.3s ease, transform 0.6s cubic-bezier(0.45, 0, 0.3, 1);
+}
+.pour-cup[data-full] .pour-coffee { opacity: 1; transform: scale(1); }
+[data-pour-drag], [data-pour-drag] * { cursor: grabbing !important; user-select: none; }
+
 @media (prefers-reduced-motion: reduce) {
-  .cozy-bun, .cozy-stream, .cozy-coffee { animation: none; }
-  .cozy-stream { stroke-dasharray: none; }
+  .cozy-bun, .cozy-stream, .cozy-stream.cozy-stream-long, [data-cozy-phone] .cozy-stream, .cozy-coffee { animation: none; }
+  .cozy-stream, .cozy-stream.cozy-stream-long { stroke-dasharray: none; }
+  .pour-coffee { transition: none; }
 }
 
 /* Docked nav (src/components/Nav.tsx) carries its own copy of the page's [data-dock-hide] bar */

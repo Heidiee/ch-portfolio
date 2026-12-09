@@ -8,12 +8,13 @@ import { finishIntro } from "@/lib/intro";
  * Initial loading animation (Figma: Portfolio-website, frames 1079:1100 → 1080:1111).
  *
  *  0.00s  Blue-gray screen; the line illustration (avatar + "h") fades up — no stream yet
- *  1.40s  "Animated stroke": the stream draws down from the jug's spout
- *  2.15s  The stream releases a drop that falls…
- *  2.65s  …and lands as the puddle (Figma Ellipse 34, #22262F), which swells in ONE continuous
- *         motion until it floods the screen
- *  4.85s  Brief hold on the dark screen
- *  5.10s  The dark layer fades out (0.9s), revealing the site; content entrance animations start
+ *  1.00s  "Animated stroke": the stream draws down from the jug's spout
+ *  1.60s  The stream releases a drop that falls…
+ *  1.95s  …and, just before it lands, melts into the puddle (Figma Ellipse 34, #22262F), which
+ *         swells in ONE continuous motion until it floods the screen
+ *  3.95s  Brief hold on the dark screen
+ *  4.10s  The dark layer fades out (0.8s), revealing the site; content entrance animations start
+ * Phases hand over with cross-fades (drop → puddle) instead of hard cuts, so the motion never stops.
  *
  * Everything is vector:
  *  - The stream and drop are drawn in the icon's own SVG coordinates (viewBox 0 0 72 74), layered
@@ -45,7 +46,18 @@ const PUDDLE_START = 0.2; // scale of the puddle as the drop lands
 const EASE_OUT: [number, number, number, number] = [0.22, 1, 0.36, 1];
 const EASE_IN_OUT: [number, number, number, number] = [0.65, 0, 0.35, 1];
 const EASE_FALL: [number, number, number, number] = [0.5, 0, 0.9, 0.5];
-const EASE_FLOOD: [number, number, number, number] = [0.45, 0, 0.3, 1];
+const EASE_FLOOD: [number, number, number, number] = [0.4, 0, 0.25, 1];
+const EASE_REVEAL: [number, number, number, number] = [0.33, 0, 0.2, 1];
+
+// Timing (s)
+const T_ILLO = 0.75;
+const T_PAUSE = 0.25;
+const T_STREAM = 0.6;
+const T_DROP = 0.42;
+const DROP_HANDOFF = 0.82; // fraction of the fall after which the puddle takes over
+const T_FLOOD = 2.0;
+const T_HOLD = 0.15;
+const T_REVEAL = 0.8;
 
 export function IntroOverlay() {
   const rootRef = useRef<HTMLDivElement>(null);
@@ -117,38 +129,40 @@ export function IntroOverlay() {
       darkOpacity.set(1);
       root.style.display = "flex"; // keep visible while <html data-intro> flips to "done"
       finishIntro(); // content entrance animations start now, beneath the fading layer
-      await animate(rootOpacity, 0, { duration: 0.9, ease: [0.4, 0, 0.2, 1] });
+      await animate(rootOpacity, 0, { duration: T_REVEAL, ease: EASE_REVEAL });
       root.style.display = "none";
     };
 
     const timeline = async () => {
       // 1. Illustration fades up (no stream yet)
-      track(animate(illoY, 0, { duration: 0.9, ease: EASE_OUT }));
-      await track(animate(illoOpacity, 1, { duration: 0.9, ease: EASE_OUT }));
+      track(animate(illoY, 0, { duration: T_ILLO, ease: EASE_OUT }));
+      await track(animate(illoOpacity, 1, { duration: T_ILLO, ease: EASE_OUT }));
       if (cancelled) return;
-      await wait(0.5);
+      await wait(T_PAUSE);
       if (cancelled) return;
 
       // 2. Animated stroke: the stream draws down from the spout
-      await track(animate(streamBottom, STREAM_BOTTOM, { duration: 0.75, ease: EASE_IN_OUT }));
+      await track(animate(streamBottom, STREAM_BOTTOM, { duration: T_STREAM, ease: EASE_IN_OUT }));
       if (cancelled) return;
 
       // 3. The stream releases a drop: its top retracts down to the tip as the drop falls
       dropY.set(STREAM_BOTTOM);
       dropOpacity.set(1);
-      track(animate(streamTop, STREAM_BOTTOM, { duration: 0.4, ease: EASE_IN_OUT }));
-      await track(animate(dropY, DROP_FALL_TO, { duration: 0.5, ease: EASE_FALL }));
+      track(animate(streamTop, STREAM_BOTTOM, { duration: T_DROP * 0.85, ease: EASE_IN_OUT }));
+      track(animate(dropY, DROP_FALL_TO, { duration: T_DROP, ease: EASE_FALL }));
+      await wait(T_DROP * DROP_HANDOFF);
       if (cancelled) return;
 
-      // 4. It lands as the puddle and swells continuously until it floods the screen
-      dropOpacity.set(0);
+      // 4. Just before landing, the drop melts into the puddle, which swells continuously until it
+      //    floods the screen (cross-fade, so there's no visible cut between drop and puddle)
       placePuddle();
-      puddleOpacity.set(1);
-      await track(animate(flood, 1, { duration: 2.2, ease: EASE_FLOOD }));
+      track(animate(dropOpacity, 0, { duration: 0.12, ease: "easeOut" }));
+      track(animate(puddleOpacity, 1, { duration: 0.12, ease: "easeOut" }));
+      await track(animate(flood, 1, { duration: T_FLOOD, ease: EASE_FLOOD }));
       if (cancelled) return;
 
       // 5. Hold on dark, then reveal
-      await wait(0.25);
+      await wait(T_HOLD);
       await reveal();
     };
 

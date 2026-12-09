@@ -1,6 +1,6 @@
-import { Bricolage_Grotesque, Instrument_Serif, Poppins } from "next/font/google";
+import { Instrument_Serif, Poppins, Slabo_13px } from "next/font/google";
 
-// Fonts used by the Framer text styles (see docs/design-tokens.json → fonts).
+// Site fonts: Poppins (body/UI), Slabo 13px (display headings), Instrument Serif (accents).
 export const poppins = Poppins({
   subsets: ["latin"],
   weight: ["300", "400", "500"],
@@ -8,9 +8,11 @@ export const poppins = Poppins({
   display: "swap",
 });
 
-export const bricolage = Bricolage_Grotesque({
+// Display face (replaces Bricolage Grotesque). Slabo 13px ships a single 400 weight.
+export const slabo = Slabo_13px({
   subsets: ["latin"],
-  variable: "--font-bricolage",
+  weight: "400",
+  variable: "--font-slabo",
   display: "swap",
 });
 
@@ -22,4 +24,4 @@ export const instrumentSerif = Instrument_Serif({
   display: "swap",
 });
 
-export const fontVariables = `${poppins.variable} ${bricolage.variable} ${instrumentSerif.variable}`;
+export const fontVariables = `${poppins.variable} ${slabo.variable} ${instrumentSerif.variable}`;

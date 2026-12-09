@@ -89,7 +89,7 @@ function Stat({ label, value, children }: { label: string; value: string; childr
     <>
       <h4 className="text-h5 !text-[rgb(201,228,246)]">{label}</h4>
       <div className="flex w-full flex-col items-start gap-5 desktop:flex-row desktop:items-center">
-        <span className="shrink-0 whitespace-nowrap font-display text-[5rem] font-normal leading-[1.2em] tracking-[-0.06em] text-blue-gray desktop:w-[13.5rem] desktop:leading-none">
+        <span className="shrink-0 whitespace-nowrap font-display text-[5rem] font-normal leading-[1.2em] tracking-[-0.01em] text-blue-gray desktop:w-[13.5rem] desktop:leading-none">
           {value}
         </span>
         <p className="text-h6 w-full !text-blue-gray">{children}</p>

@@ -2,47 +2,48 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 
 /**
- * Home hero artwork, animated on one shared 6s loop (keyframes in globals.css → "Cozy loop"):
- *  - Hair-bun loop (Figma 756:101) draws itself on, holds, then un-draws
- *  - The pour stream from the jug's spout (Figma 758:121) flows while the cup fills
- *  - The cup in the name row fills with coffee, holds full, then empties
- * Both SVGs are inline so CSS can animate their strokes; all animations share one duration and
- * start together, so they stay in sync. Reduced motion → the finished, static artwork.
+ * Home hero artwork (keyframes in globals.css → "Cozy loop"):
+ *  - Hair-bun loop (Figma 756:101) draws itself on, holds, then un-draws (6s loop)
+ *  - The pour stream from the jug's spout (Figma 758:121) flows continuously; PourRail continues
+ *    it down the page to the cup above the footer (tablet/desktop).
+ *  - Phone keeps the original hero: CozyCup sits in the name row and fills on the same 6s loop.
+ * Inline SVG so CSS can animate the strokes. Reduced motion → the finished, static artwork.
  */
 
-// Avatar source: viewBox 72×74, stroke 0.92 (the "main vector" stroke weight)
+// Avatar source: Figma 1145:3323 ("Avatar (cup moved to the end)"), viewBox 267×241, stroke 3.06.
+// The bun and stream paths are tagged data-bun / data-stream in the file.
 const AVATAR_SRC = readFileSync(path.join(process.cwd(), "public/icons/avatar-cozy.svg"), "utf8");
-const BUN_MARK = 'transform="translate(38.875 1)';
-const STREAM_PATH =
-  '<path d="M 38.929 70.65 L 38.929 73.991" fill="transparent" stroke-width="0.92" stroke="rgb(0,0,0)" stroke-miterlimit="10" stroke-dasharray=""></path>';
+// Spout x = 157.624 / 267 = 0.5903 of the width (page.tsx uses it to line the pour line up)
+const STREAM = 'data-stream d="M157.624 229.514L157.624 240.608"';
 
-const avatarSvg = AVATAR_SRC
+const base = AVATAR_SRC
   // root: scale with the container, labelled for screen readers
   .replace(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="72" height="74"',
+    '<svg xmlns="http://www.w3.org/2000/svg" width="267" height="241"',
     '<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrated avatar of Celine" class="block h-auto w-full overflow-visible"',
   )
   // bun loop: normalised length so the draw-on animation is length independent
-  .replace(BUN_MARK, `class="cozy-bun" pathLength="1" ${BUN_MARK}`)
-  // pour stream: dashed so it can flow downward
-  .replace(
-    STREAM_PATH,
-    '<path class="cozy-stream" d="M 38.929 70.65 L 38.929 75.68" stroke-width="0.92" stroke="rgb(0,0,0)"></path>',
-  );
+  .replace("<path data-bun ", '<path class="cozy-bun" pathLength="1" ');
 
-if (!avatarSvg.includes("cozy-bun") || !avatarSvg.includes("cozy-stream")) {
+if (!base.includes("cozy-bun") || !base.includes(STREAM)) {
   throw new Error("avatar-cozy.svg changed: update the bun/stream selectors in CozyHero.tsx");
 }
 
-export function CozyAvatar() {
-  return <div className="w-full" dangerouslySetInnerHTML={{ __html: avatarSvg }} />;
+// Phone: short dashed stream that pours into the name-row cup
+const avatarSvg = base.replace(STREAM, 'class="cozy-stream" d="M157.624 229.514L157.624 248.2"');
+// Tablet/desktop (Figma 1145:3325): longer pour with 16/4 dashes before PourRail's line takes over
+const avatarSvgLongPour = base.replace(STREAM, 'class="cozy-stream cozy-stream-long" d="M157.624 229.514L157.624 260.926"');
+
+export function CozyAvatar({ longPour = false }: { longPour?: boolean }) {
+  return <div className="w-full" dangerouslySetInnerHTML={{ __html: longPour ? avatarSvgLongPour : avatarSvg }} />;
 }
 
 /**
- * The cup (Figma avatar_cozy → Vectors 72–77), drawn at 90% of the avatar's scale. The stroke is
- * 8 / 0.9 so its on-screen width still equals the avatar's 0.92-unit stroke.
+ * The cup (Figma avatar_cozy → Vectors 72–77), shown at 0.256× the avatar's width (phone hero).
+ * Its stroke is set so the on-screen width equals the avatar's 3.06-unit stroke (viewBox 267):
+ *   3.06061 × 149 / (267 × 0.256) ≈ 6.67
  */
-const CUP_STROKE = 8 / 0.9;
+const CUP_STROKE = (3.06061 * 149) / (267 * 0.256);
 
 export function CozyCup({ className = "" }: { className?: string }) {
   const s = { stroke: "black", strokeWidth: CUP_STROKE } as const;
