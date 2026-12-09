@@ -27,7 +27,7 @@ export function CaseStudyLayout({ study, children }: { study: CaseStudy; childre
       <Reveal trigger="mount" delay={0.1} className="flex w-full flex-col items-center gap-10 pt-[100px]">
         <div className="flex w-full justify-center px-5 tablet:px-[60px]">
           <div id="case-study-title" className="flex w-full flex-col items-start gap-5 desktop:w-[80%]">
-            <h1 className="text-h2 w-full">{study.title}</h1>
+            <h1 className="text-h2 w-full !tracking-[-0.01em]">{study.title}</h1>
             {study.versions ? <VersionToggle versions={study.versions} /> : null}
           </div>
         </div>
@@ -42,7 +42,7 @@ export function CaseStudyLayout({ study, children }: { study: CaseStudy; childre
           {/* `main` (id="project"): no fill, no shadow, padding 60/40/30/40 (tablet 25/40/30/40, phone 60/30/30/30) */}
           <article
             id="project"
-            className="flex min-w-0 flex-col items-start gap-[60px] rounded-card px-[30px] pb-[30px] pt-[60px] tablet:px-10 tablet:pt-[25px] desktop:pt-[60px]"
+            className="flex min-w-0 flex-col items-start gap-[60px] rounded-card px-[30px] pb-[30px] pt-[60px] tablet:px-10 tablet:pt-[25px] tablet:in-data-[nav=closed]:pl-[60px] desktop:pt-[60px]"
           >
             {children}
           </article>

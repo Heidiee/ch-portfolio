@@ -54,6 +54,8 @@ export function CaseStudyBody({ toc, children }: { toc: TocItem[]; children: Rea
 
   return (
     <div
+      // data-nav: with the side nav closed, the content card gets 20px extra left padding (CaseStudyLayout)
+      data-nav={navOpen ? "open" : "closed"}
       className={`grid w-full grid-cols-1 transition-[grid-template-columns] duration-500 ease-framer motion-reduce:transition-none desktop:w-[80%] ${cols}`}
     >
       <aside className="sticky top-[5px] hidden h-[99vh] flex-col gap-5 pr-5 pt-5 tablet:flex">
