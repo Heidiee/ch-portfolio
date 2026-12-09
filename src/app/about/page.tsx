@@ -34,7 +34,7 @@ function Hero() {
             return (
               <HoverScale
                 key={p.id}
-                className={`overflow-hidden shadow-white-glow ${p.radius}`}
+                className={`overflow-hidden ${p.radius}`}
                 style={{ width: p.width }}
               >
                 <Image
@@ -57,7 +57,7 @@ function Hero() {
 
       {/* §2.1.c header text */}
       <div id="about" className="flex w-full scroll-mt-5 flex-col items-start overflow-clip">
-        <h2 className="text-h2">Meet Celine, </h2>
+        <h2 className="text-h2 mb-2.5">Meet Celine, </h2>
         <h6 className="text-h6">Toronto based designer and illustrator</h6>
         <div className="h-5 w-full" />
         <p className="text-body w-full text-left desktop:w-[60%]">
@@ -220,7 +220,7 @@ function InterestSection() {
         {INTEREST_PHOTOS.map((id) => {
           const a = asset(id);
           return (
-            <Reveal key={id} className="w-full overflow-hidden rounded-[10px] shadow-blue-subtle tablet:rounded-card">
+            <Reveal key={id} className="w-full overflow-hidden rounded-[10px] tablet:rounded-card">
               <Image
                 src={a.src}
                 alt=""
@@ -250,7 +250,7 @@ export default function AboutPage() {
         { label: "Tech stack", id: "tools" },
         { label: "Interest", id: "interest" },
       ]}
-      contentClassName="gap-20 px-[30px] pb-[30px] pt-0 shadow-indigo-tight tablet:pt-20"
+      contentClassName="gap-20 px-[30px] pb-[30px] pt-0 tablet:pt-20"
     >
       <ExperienceSection />
       <ValuesSection />

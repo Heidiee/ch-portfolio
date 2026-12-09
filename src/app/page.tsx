@@ -40,7 +40,7 @@ export default function Home() {
           <Reveal trigger="mount" delay={0.1} className="flex w-full flex-col items-center gap-5 py-5 tablet:hidden">
             <div
               data-cozy-phone
-              className="flex w-full flex-col items-center gap-[5px] overflow-hidden px-10 py-7"
+              className="flex w-full flex-col items-center gap-[5px] overflow-hidden px-2.5 py-7"
             >
               <div className="flex w-full items-end justify-start">
                 <div className="w-[55%]">
@@ -92,7 +92,7 @@ export default function Home() {
               trigger="mount"
               delay={0.2}
               data-nav-dock
-              className="flex w-full flex-col items-start gap-2.5 py-5 pb-[39px] pl-5 tablet:col-start-2 tablet:row-start-1 tablet:gap-10 tablet:p-0 desktop:sticky desktop:top-11 desktop:col-start-1 desktop:self-start"
+              className="flex w-full flex-col items-start gap-2.5 px-2.5 py-5 pb-[39px] tablet:col-start-2 tablet:row-start-1 tablet:gap-10 tablet:p-0 desktop:sticky desktop:top-11 desktop:col-start-1 desktop:self-start"
             >
               {/* While the nav is docked it shows its own copy of this bar right under itself (dockExtra) */}
               <div data-dock-hide>
