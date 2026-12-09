@@ -7,6 +7,7 @@ import type { CaseStudy } from "@/content/case-studies";
 import { CaseStudyBody } from "./CaseStudyBody";
 import { ScrollScaleHero } from "./ScrollScaleHero";
 import { VersionToggle } from "./VersionToggle";
+import { BackToTop } from "./BackToTop";
 
 /**
  * Shared case-study template (docs/components-and-layout.md §A.3):
@@ -19,7 +20,7 @@ export function CaseStudyLayout({ study, children }: { study: CaseStudy; childre
     <div className="flex min-h-dvh flex-col items-center overflow-x-clip pt-5">
       {/* Scrolls away with the page (not sticky on case studies); same column as the title */}
       <Reveal trigger="mount" className="z-30 hidden w-full justify-center px-5 tablet:flex tablet:px-[60px]">
-        <div className="w-full desktop:w-[80%]">
+        <div data-cs-nav className="w-full desktop:w-[80%]">
           <Nav current="Works" />
         </div>
       </Reveal>
@@ -52,6 +53,7 @@ export function CaseStudyLayout({ study, children }: { study: CaseStudy; childre
       {/* Full-width footer attached to the bottom of the page */}
       <div aria-hidden className="h-[60px] w-full shrink-0" />
       <Footer mode="light" />
+      <BackToTop />
     </div>
   );
 }
