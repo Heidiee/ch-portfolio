@@ -1,5 +1,5 @@
-// Case-study registry. Structure (titles, hero, TOC) comes from docs/pages/<slug>.md.
-// Section bodies are still TODO — port them from each page doc (copy is verbatim there).
+// Case-study registry: title, hero, table of contents and Full/Summary versions per page.
+// Page bodies live in src/content/case-study-content/<slug>.tsx.
 
 export type TocItem = { label: string; id: string };
 

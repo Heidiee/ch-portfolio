@@ -2,7 +2,7 @@
   "$meta": {
     "source": "Framer project read-only audit 2026-12-08",
     "urlRules": "Verified 2026-12-08: images/SVGs at https://framerusercontent.com/images/<id> (200), videos at https://framerusercontent.com/assets/<id> (200; /images/<id>.mp4 redirects). Append ?scale-down-to=2048 for resized image variants.",
-    "count": 166
+    "count": 102
   },
   "assets": [
     {
@@ -64,20 +64,6 @@
         "/"
       ],
       "localPath": "public/assets/images/pinch-front-l2pepl.jpg"
-    },
-    {
-      "id": "iEAved97DJ15KuDrEuYctZJIwFc.png",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/iEAved97DJ15KuDrEuYctZJIwFc.png",
-      "originalFilename": "pro_2.png",
-      "width": 4430,
-      "height": 2316,
-      "usedIn": [
-        "/",
-        "/transit",
-        "/transit_s"
-      ],
-      "localPath": "public/assets/images/pro-2-ieaved.png"
     },
     {
       "id": "Wq5ofg70v6is75DL8cIiumPIZDU.jpg",
@@ -359,18 +345,6 @@
         "/pinch"
       ],
       "localPath": "public/assets/images/pinch-header-s1mefl.png"
-    },
-    {
-      "id": "1aeOmZZYxv8WLWcEZuNvpec1IyU.mp4",
-      "type": "video",
-      "url": "https://framerusercontent.com/assets/1aeOmZZYxv8WLWcEZuNvpec1IyU.mp4",
-      "originalFilename": "Explore_demo.mp4",
-      "width": 1440,
-      "height": 1024,
-      "usedIn": [
-        "/pinch"
-      ],
-      "localPath": "public/assets/videos/explore-demo-1aeomz.mp4"
     },
     {
       "id": "L6zz9JR2kd6cVyW2afgNIIj3GE.mp4",
@@ -849,19 +823,6 @@
       "localPath": "public/assets/images/test-3-2wfkje.png"
     },
     {
-      "id": "CoiDoYOfKokfB9mjbWcTR6m7Sx0.png",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/CoiDoYOfKokfB9mjbWcTR6m7Sx0.png",
-      "originalFilename": "Project front page.png",
-      "width": 8000,
-      "height": 6000,
-      "usedIn": [
-        "/lyft",
-        "/lyft_s"
-      ],
-      "localPath": "public/assets/images/project-front-page-coidoy.png"
-    },
-    {
       "id": "qmZTaFLEvMGPdPpEnRq5feXlTE.png",
       "type": "image",
       "url": "https://framerusercontent.com/images/qmZTaFLEvMGPdPpEnRq5feXlTE.png",
@@ -1084,78 +1045,6 @@
       "localPath": "public/assets/images/celineheidiehermanto-newtalent-asnowyafternoon-llpjoz.png"
     },
     {
-      "id": "peuWgchDn1isXJF3SS3JQTBC4uA.png",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/peuWgchDn1isXJF3SS3JQTBC4uA.png",
-      "originalFilename": "PS.png",
-      "width": 500,
-      "height": 488,
-      "usedIn": [
-        "/about"
-      ],
-      "localPath": "public/assets/images/ps-peuwgc.png"
-    },
-    {
-      "id": "IbuIQmhG3mpjWGloWPjuiU3vzhs.png",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/IbuIQmhG3mpjWGloWPjuiU3vzhs.png",
-      "originalFilename": "AI.png",
-      "width": 250,
-      "height": 250,
-      "usedIn": [
-        "/about"
-      ],
-      "localPath": "public/assets/images/ai-ibuiqm.png"
-    },
-    {
-      "id": "p6OgL9F6m7o1TkZNeDaZSdG7LQ.png",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/p6OgL9F6m7o1TkZNeDaZSdG7LQ.png",
-      "originalFilename": "AE.png",
-      "width": 250,
-      "height": 244,
-      "usedIn": [
-        "/about"
-      ],
-      "localPath": "public/assets/images/ae-p6ogl9.png"
-    },
-    {
-      "id": "28MqpJbyHqFCKT2Qy0ebG9247E.png",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/28MqpJbyHqFCKT2Qy0ebG9247E.png",
-      "originalFilename": "FIGMA.png",
-      "width": 1920,
-      "height": 1054,
-      "usedIn": [
-        "/about"
-      ],
-      "localPath": "public/assets/images/figma-28mqpj.png"
-    },
-    {
-      "id": "NGYXB556pG8ZKylElqdRm2oPMg0.png",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/NGYXB556pG8ZKylElqdRm2oPMg0.png",
-      "originalFilename": "cinema4d.png",
-      "width": 1600,
-      "height": 1000,
-      "usedIn": [
-        "/about"
-      ],
-      "localPath": "public/assets/images/cinema4d-ngyxb5.png"
-    },
-    {
-      "id": "Vp7IYY4ufsTijp8Jsg19dhRgx8.webp",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/Vp7IYY4ufsTijp8Jsg19dhRgx8.webp",
-      "originalFilename": "spline.webp",
-      "width": 128,
-      "height": 128,
-      "usedIn": [
-        "/about"
-      ],
-      "localPath": "public/assets/images/spline-vp7iyy.webp"
-    },
-    {
       "id": "x65meV8fqSTLn8r5mYf6JQrWPHM.mp4",
       "type": "video",
       "url": "https://framerusercontent.com/assets/x65meV8fqSTLn8r5mYf6JQrWPHM.mp4",
@@ -1310,92 +1199,6 @@
         "/sandbox"
       ],
       "localPath": "public/assets/videos/google-doodle-nb6q3w.mp4"
-    },
-    {
-      "id": "l4eOm5ZoJNb9O0mtswY3Z5DbfA.png",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/l4eOm5ZoJNb9O0mtswY3Z5DbfA.png",
-      "originalFilename": "Celine_cropped.png",
-      "width": 1946,
-      "height": 2103,
-      "usedIn": [
-        "component:Profile"
-      ],
-      "localPath": "public/assets/images/celine-cropped-l4eom5.png"
-    },
-    {
-      "id": "qwD9Yf7AE8WxEEOdTB6k08S7Uc.jpg",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/qwD9Yf7AE8WxEEOdTB6k08S7Uc.jpg",
-      "originalFilename": "Abstract Artistic Portrait.jpg",
-      "width": null,
-      "height": null,
-      "usedIn": [
-        "component:Overlay / About",
-        "component:Overlay / Work"
-      ],
-      "localPath": "public/assets/images/abstract-artistic-portrait-qwd9yf.jpg"
-    },
-    {
-      "id": "sGnvbNnwGGuspgQW1c0ZCVrKkg.jpg",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/sGnvbNnwGGuspgQW1c0ZCVrKkg.jpg",
-      "originalFilename": "Conformity in Pastel_ A Study of Uniformity and Identity.jpg",
-      "width": null,
-      "height": null,
-      "usedIn": [
-        "component:Thumbnail",
-        "component:Thumbnail 2"
-      ],
-      "localPath": "public/assets/images/conformity-in-pastel-a-study-of-uniformity-and-identity-sgnvbn.jpg"
-    },
-    {
-      "id": "pGiXYozQ3mE4cilNOItfe2L2fUA.svg",
-      "type": "svg",
-      "url": "https://framerusercontent.com/images/pGiXYozQ3mE4cilNOItfe2L2fUA.svg",
-      "originalFilename": "Spinner Mask.svg",
-      "width": null,
-      "height": null,
-      "usedIn": [
-        "component:Load More"
-      ],
-      "localPath": "public/assets/images/spinner-mask-pgixyo.svg"
-    },
-    {
-      "id": "Ht1jV1C2ujZVBcZxyEOZZKqCR4I.png",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/Ht1jV1C2ujZVBcZxyEOZZKqCR4I.png",
-      "originalFilename": "lyft front page.png",
-      "width": 4728,
-      "height": 3424,
-      "usedIn": [
-        "component:card"
-      ],
-      "localPath": "public/assets/images/lyft-front-page-ht1jv1.png"
-    },
-    {
-      "id": "jI3uttpktzp4m268Du1vGYb4.mp4",
-      "type": "video",
-      "url": "https://framerusercontent.com/assets/jI3uttpktzp4m268Du1vGYb4.mp4",
-      "originalFilename": "transit demo.mp4",
-      "width": 1440,
-      "height": 1024,
-      "usedIn": [
-        "component:card"
-      ],
-      "localPath": "public/assets/videos/transit-demo-ji3utt.mp4"
-    },
-    {
-      "id": "NagQXXtZMdy3apOLu6EqIXu4GYk.jpg",
-      "type": "image",
-      "url": "https://framerusercontent.com/images/NagQXXtZMdy3apOLu6EqIXu4GYk.jpg",
-      "originalFilename": "Lyft header.jpg",
-      "width": 1302,
-      "height": 976,
-      "usedIn": [
-        "component:card_2"
-      ],
-      "localPath": "public/assets/images/lyft-header-nagqxx.jpg"
     },
     {
       "id": "XW6ou7yhLSOYHUZ0djzZRZbQ9II.png",

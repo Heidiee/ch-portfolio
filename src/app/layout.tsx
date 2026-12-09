@@ -8,8 +8,14 @@ import "./globals.css";
 
 // SEO defaults from Framer site settings (docs/site-map.md → SEO and metadata).
 export const metadata: Metadata = {
-  // TODO: set to the production domain once known.
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+  // Absolute base for share-image URLs: NEXT_PUBLIC_SITE_URL if set (e.g. a custom domain), else the
+  // Vercel production domain, else localhost in development.
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ??
+      (process.env.VERCEL_PROJECT_PRODUCTION_URL
+        ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+        : "http://localhost:3000"),
+  ),
   title: { default: site.title, template: `%s · ${site.title}` },
   description: site.description,
   openGraph: {

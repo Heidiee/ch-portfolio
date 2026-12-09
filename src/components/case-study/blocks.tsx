@@ -51,18 +51,6 @@ export function P({ children, tone = "default", className = "" }: { children: Re
   return <p className={`text-body ${color} ${className}`}>{children}</p>;
 }
 
-/** Bulleted list in Body style. */
-export function List({ items, ordered = false }: { items: ReactNode[]; ordered?: boolean }) {
-  const Tag = ordered ? "ol" : "ul";
-  return (
-    <Tag className={`text-body flex flex-col gap-1 pl-5 ${ordered ? "list-decimal" : "list-disc"}`}>
-      {items.map((it, i) => (
-        <li key={i}>{it}</li>
-      ))}
-    </Tag>
-  );
-}
-
 /** Indented quote / testimonial (Body, left Dark blue rule). */
 export function Quote({ children, cite }: { children: ReactNode; cite?: ReactNode }) {
   return (
@@ -407,27 +395,6 @@ export function CalloutPair({ items }: { items: { label: string; text: ReactNode
         </Reveal>
       ))}
     </div>
-  );
-}
-
-/** Dark stat panel (Dark blue-gray, radius 20). Numbers in Heading 2 Light blue. */
-export function StatPanel({ groups }: { groups: { label: string; stats: { value: string; text: ReactNode }[] }[] }) {
-  return (
-    <Reveal className="flex w-full flex-col items-start gap-5 rounded-card bg-dark-blue-gray py-10 pl-5 pr-10">
-      {groups.map((g) => (
-        <div key={g.label} className="flex w-full flex-col gap-2.5">
-          <h4 className="text-h5 !text-[rgb(201,228,246)]">{g.label}</h4>
-          <div className="flex flex-col gap-5 tablet:flex-row tablet:items-center">
-            {g.stats.map((s) => (
-              <div key={s.value} className="flex items-center gap-2.5">
-                <span className="text-h2 !text-light-blue">{s.value}</span>
-                <span className="text-body !text-blue-gray">{s.text}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      ))}
-    </Reveal>
   );
 }
 
