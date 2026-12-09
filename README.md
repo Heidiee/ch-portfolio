@@ -13,9 +13,15 @@ npm run assets   # re-downloads any Framer images/videos in docs/assets.json mis
 
 ## Deploying
 
-The site is fully static. On Vercel it works with no settings. Share images use the Vercel production
-domain automatically; to use a custom domain instead, set `NEXT_PUBLIC_SITE_URL` (e.g.
-`https://celinehermanto.com`).
+Hosted on Cloudflare Workers through the OpenNext adapter (`wrangler.jsonc`, `open-next.config.ts`).
+Every page is prerendered at build time. Cloudflare builds and deploys each push to `main` with:
+
+- Build command: `npx opennextjs-cloudflare build`
+- Deploy command: `npx opennextjs-cloudflare deploy`
+
+Locally, `npm run preview` builds and serves the Cloudflare version; `npm run deploy` deploys from
+your machine. Share images use `https://www.celinehermanto.com`; set `NEXT_PUBLIC_SITE_URL` to override.
+Cloudflare caps each static file at 25 MB, so keep videos under that.
 
 ## Where things are
 

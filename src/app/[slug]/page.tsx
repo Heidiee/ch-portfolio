@@ -6,9 +6,8 @@ import { caseStudyContent } from "@/content/case-study-content";
 
 // Case studies live at the site root (/transit, /transit_s, /pinch, /lyft, /lyft_s) to keep Framer URLs.
 
-// Every case study is fully prerendered and the whole page depends on `slug`, so a single
-// shared App Shell isn't useful here — opt out of the instant-navigation shell check.
-export const instant = false;
+// Every case study is prerendered at build time; any other path is a 404.
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return caseStudies.map((c) => ({ slug: c.slug }));
