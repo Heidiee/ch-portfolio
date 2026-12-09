@@ -27,6 +27,8 @@ const INK = "#22262F";
 const CUP_W = 66;
 const CUP_CX = 31;
 const CUP_RIM_Y = 13;
+/** The cup sinks this far into the footer (Figma: cup bottom 7.5px below the footer's top edge) */
+const CUP_SINK = 7.5;
 
 export function PourRail() {
   const svgRef = useRef<SVGSVGElement>(null);
@@ -61,7 +63,7 @@ export function PourRail() {
       // Figma 1145:3366 starts under the stream's last dash (≈20% of the stream above its end)
       const sy = s.bottom - s.height * 0.2 - r.top;
       const rx = g.left + g.width / 2 - r.left;
-      const ey = r.height - (CUP_W - CUP_RIM_Y); // into the cup's opening
+      const ey = r.height + CUP_SINK - (CUP_W - CUP_RIM_Y); // into the cup's opening
 
       let d = `M ${sx} ${sy}`;
       if (Math.abs(rx - sx) > 0.5) {
@@ -147,7 +149,7 @@ export function PourRail() {
         {/* Invisible wide hit area so the thin line is easy to grab */}
         <path ref={hitRef} stroke="transparent" strokeWidth={24} pointerEvents="stroke" className="cursor-grab touch-none" />
       </svg>
-      <div ref={cupRef} aria-hidden className="pour-cup pointer-events-none absolute bottom-0 z-[2] hidden tablet:block" style={{ width: CUP_W }}>
+      <div ref={cupRef} aria-hidden className="pour-cup pointer-events-none absolute z-[2] hidden tablet:block" style={{ width: CUP_W, bottom: -CUP_SINK }}>
         <EndCup />
       </div>
     </>

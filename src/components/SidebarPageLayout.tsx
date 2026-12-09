@@ -48,7 +48,7 @@ export function SidebarPageLayout({
           trigger="mount"
           delay={0.2}
           data-nav-dock
-          className="sticky top-2.5 z-[2] hidden h-[98vh] w-[23%] shrink-0 monitor:w-[20%] flex-col items-start justify-between gap-5 pb-[39px] pt-20 tablet:flex"
+          className="sticky top-2.5 z-[2] hidden h-[98vh] w-[23%] shrink-0 monitor:w-[20%] flex-col items-start justify-between gap-5 pb-[39px] pt-[54px] tablet:flex"
         >
           <div className="flex w-full flex-col justify-center gap-2.5">
             <BackButton href="/" />

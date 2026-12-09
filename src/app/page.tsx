@@ -73,7 +73,7 @@ export default function Home() {
               <CozyAvatar longPour />
             </div>
             <div className="mt-[90px] flex flex-col gap-1.5 desktop:mb-[7px] desktop:ml-[30px] desktop:mt-0 desktop:max-w-[540px]">
-              <p className="text-[1.25rem] leading-[1.5] text-darker-grey desktop:text-[1.5rem]">Celine Hermanto</p>
+              <p className="text-[1.25rem] leading-[1.5] text-darker-grey">Celine Hermanto</p>
               <h1 className="font-display text-[2.25rem] font-normal leading-[1.12] text-black desktop:text-[2.5rem]">
                 Bringing an artist&apos;s eye into tech &amp; stripping away the digital clutter
               </h1>
@@ -100,11 +100,11 @@ export default function Home() {
               </div>
 
               <div className="flex w-full flex-col items-start gap-2 pr-[15px] pt-[30px] tablet:p-0">
-                <p className="text-body !text-dark-grey tablet:text-body-small tablet:tracking-[0.06em]">CURRENTLY</p>
+                <p className="text-body !font-display !text-dark-grey tablet:text-body-small">Currently</p>
                 <Experience company="Adobe" position="Student Ambassador" />
                 <Experience logo="e6CSEQXMbe5rbbB2fHVeE1ethMc.jpeg" company="Sheridan College" position="Tutor & Academic Integrity" />
                 <Experience logo="SOLp7kZOdnYss5ZD0tdwhPUQ.png" company="Hackville" position="President" />
-                <p className="text-body mt-2 !text-dark-grey tablet:mt-6 tablet:text-body-small tablet:tracking-[0.06em]">PREVIOUSLY</p>
+                <p className="text-body mt-2 !font-display !text-dark-grey tablet:mt-6 tablet:text-body-small">Previously</p>
                 <Experience logo="IxDZRVJZXtV4Y8FS4IKbk4xpg.svg" company="FOID" position="Web design" past />
                 <Experience logo="h6J0rFK6RpbCecHn2EjpcY24.png" company="Founded in Canada" position="Product Design" past />
               </div>

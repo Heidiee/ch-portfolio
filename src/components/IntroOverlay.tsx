@@ -5,9 +5,9 @@ import { useEffect, useRef } from "react";
 import { finishIntro } from "@/lib/intro";
 
 /**
- * Initial loading animation (Figma: Portfolio-website, frames 1079:1100 → 1080:1111).
+ * Initial loading animation (Figma: Portfolio-website, frames 1079:1100 → 1080:1111; icon 1159:3585).
  *
- *  0.00s  Blue-gray screen; the line illustration (avatar + "h") fades up — no stream yet
+ *  0.00s  Blue-gray screen; the illustration (avatar + "h") fades up — no stream yet
  *  1.00s  "Animated stroke": the stream draws down from the jug's spout
  *  1.60s  The stream releases a drop that falls…
  *  1.95s  …and, just before it lands, melts into the puddle (Figma Ellipse 34, #22262F), which
@@ -18,7 +18,7 @@ import { finishIntro } from "@/lib/intro";
  *
  * Everything is vector:
  *  - The stream and drop are drawn in the icon's own SVG coordinates (viewBox 0 0 72 74), layered
- *    exactly over it, so the stroke has the icon's 0.92-unit width and flat caps at any size.
+ *    exactly over it, so the stroke has the icon's 3.06-unit width and flat caps at any size.
  *  - The puddle is an SVG <ellipse> in a full-screen SVG whose radii are animated, so it stays
  *    crisp at every size (no CSS scale(100×) of a rasterized element).
  *
@@ -27,26 +27,29 @@ import { finishIntro } from "@/lib/intro";
  * for reduced motion. Click or Escape skips to the reveal. Decorative → aria-hidden.
  */
 
-// Icon geometry (public/icons/avatar-cozy-line.svg, viewBox 72×74, stroke width 0.92).
-// The original stream stub ran x=38.929, y=70.65 → 73.99; it's removed from the loader icon and drawn here.
-const VB_W = 72;
-const VB_H = 74;
-const STROKE_W = 0.92;
-const STREAM_X = 38.929;
-const STREAM_TOP = 70.65; // spout
-const STREAM_BOTTOM = 76.4; // full length of the drawn stream
+// Icon geometry (public/icons/avatar-loader.svg = Figma 1159:3585: avatar + "h", viewBox 267×245,
+// stroke width 3.06). The stream stub (x=157.624 from y=229.514) is left out of the file and drawn here.
+const VB_W = 267;
+const VB_H = 245;
+const STROKE_W = 3.06;
+const STREAM_X = 157.624;
+const STREAM_TOP = 229.514; // spout
+const STREAM_BOTTOM = 250.8; // full length of the drawn stream
 const DROP_R = STROKE_W * 0.75;
-const DROP_FALL_TO = 80.6; // where the drop lands (puddle centre, icon units)
+const DROP_FALL_TO = 266.4; // where the drop lands (puddle centre, icon units)
 
 // Puddle: Figma Ellipse 34 proportions (30.96 × 16.32), sized to the illustration (icon units)
-const PUDDLE_RX = 4.9;
+const PUDDLE_RX = 18.2;
 const PUDDLE_RY = PUDDLE_RX * (16.324 / 30.959);
 const PUDDLE_START = 0.2; // scale of the puddle as the drop lands
 
 const EASE_OUT: [number, number, number, number] = [0.22, 1, 0.36, 1];
 const EASE_IN_OUT: [number, number, number, number] = [0.65, 0, 0.35, 1];
 const EASE_FALL: [number, number, number, number] = [0.5, 0, 0.9, 0.5];
-const EASE_FLOOD: [number, number, number, number] = [0.4, 0, 0.25, 1];
+// Ease in-out with a little anticipation and overshoot (cubic-bezier(0.68, -0.55, 0.27, 1.55)).
+// Safe with the exponential growth below: p < 0 just shrinks the puddle a touch, p > 1 overshoots
+// past full coverage and settles back (still covering the screen).
+const EASE_FLOOD: [number, number, number, number] = [0.68, -0.55, 0.27, 1.55];
 const EASE_REVEAL: [number, number, number, number] = [0.33, 0, 0.2, 1];
 
 // Timing (s)
@@ -207,22 +210,14 @@ export function IntroOverlay() {
       style={{ opacity: rootOpacity }}
       className="fixed inset-0 z-[200] items-center justify-center overflow-hidden bg-blue-gray"
     >
-      {/* Line illustration (no face/background fills, no stream stub) + "h"; scales with the viewport */}
+      {/* Illustration (Figma 1159:3585, avatar + "h", no stream stub); scales with the viewport */}
       <motion.div
         ref={illoRef}
         style={{ opacity: illoOpacity, y: illoY }}
         className="relative w-[clamp(150px,34vw,228px)]"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/icons/avatar-cozy-line.svg" alt="" width={VB_W} height={VB_H} className="block h-auto w-full" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/icons/logo.svg"
-          alt=""
-          width={47}
-          height={72}
-          className="absolute bottom-[3%] left-[99%] h-[13%] w-auto"
-        />
+        <img src="/icons/avatar-loader.svg" alt="" width={VB_W} height={VB_H} className="block h-auto w-full" />
 
         {/* Stream + drop, drawn in the icon's own coordinates so widths match the artwork */}
         <svg
