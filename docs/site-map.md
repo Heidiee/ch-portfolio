@@ -97,7 +97,7 @@ No page overrides metadata, so **every page inherits the site defaults below**. 
 |-------|-------|
 | Title | `Celine Hermanto's Portfolio` |
 | Description | `Hi! I’m a designer based in Toronto, Ontario. Explore my work and the things I create just for fun!` |
-| Open Graph / social image | https://framerusercontent.com/images/XW6ou7yhLSOYHUZ0djzZRZbQ9II.png (2400×1260, "social preview.png") |
+| Open Graph / social image | `public/assets/images/social-preview-1182.png` (2400×1260, exported from Figma node 1182:728 "social preview"; replaced the Framer image XW6ou7yhLSOYHUZ0djzZRZbQ9II.png) |
 | og:title / og:description | Same as title and description (Framer default behaviour) |
 | Twitter card | `summary_large_image` (Framer default when a social image is set) |
 | Favicon (light) | https://framerusercontent.com/images/nFqjJq15zYcnYoDOsi4FqLZReIY.png (96×96) |

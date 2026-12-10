@@ -15,7 +15,8 @@ export const metadata: Metadata = {
   openGraph: {
     title: site.title,
     description: site.description,
-    images: [{ url: asset("XW6ou7yhLSOYHUZ0djzZRZbQ9II.png").src, width: 2400, height: 1260 }],
+    // Share image: Figma 1182:728 ("social preview"), exported at 2x.
+    images: [{ url: "/assets/images/social-preview-1182.png", width: 2400, height: 1260 }],
     type: "website",
   },
   twitter: { card: "summary_large_image", title: site.title, description: site.description },
