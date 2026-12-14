@@ -188,9 +188,9 @@ export function LyftFinalScreenflow() {
   );
 }
 
-type SolutionBox = { src: string; title: string; body: ReactNode; fitOnTablet?: boolean };
+type SolutionBox = { src: string; title: string; body: ReactNode };
 
-/** 4.2.11 solution pictures: 2 rows of 2 Light-blue boxes (image 200px, H5, Body). Rows stack below desktop. */
+/** 4.2.11 solution pictures: 2 rows of 2 Light-blue boxes (full image at its own aspect ratio, H5, Body). Rows stack below desktop. */
 export function LyftSolutionPictures() {
   const boxes: SolutionBox[] = [
     {
@@ -202,7 +202,6 @@ export function LyftSolutionPictures() {
       src: "q0VTfxNKv7TY9YVtjgtwKAmZ9g.png",
       title: "Button styled tabbed interface",
       body: "To maintain ease of navigation but creating a distinct difference between the subpages and the main 2 categories above.",
-      fitOnTablet: true,
     },
     {
       src: "NZAcOnWFgulXWU6i4LBkEc1w56o.png",
@@ -227,14 +226,7 @@ export function LyftSolutionPictures() {
         <div key={ri} className="flex w-full flex-col items-start justify-center gap-2.5 desktop:flex-row">
           {row.map((b) => (
             <Reveal key={b.src} className="flex w-full flex-1 flex-col items-start rounded-card bg-light-blue p-2.5">
-              {b.fitOnTablet ? (
-                <>
-                  <Img src={b.src} radius={15} className="desktop:hidden" />
-                  <Img src={b.src} height={200} radius={15} className="hidden desktop:block" />
-                </>
-              ) : (
-                <Img src={b.src} height={200} radius={15} />
-              )}
+              <Img src={b.src} radius={15} />
               <div className="h-2.5 shrink-0" />
               <h4 className="text-h5">{b.title}</h4>
               <P>{b.body}</P>
