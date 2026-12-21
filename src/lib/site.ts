@@ -8,11 +8,10 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/celineheidie",
   devpost:
     "https://devpost.com/celinedian35?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav",
-  // ⚠️ Framer links two different resume files (sidebar vs footer). Confirm which is current.
   resumeSidebar:
-    "https://drive.google.com/file/d/1lekyWWtnZK3DHHFAdaSaPnre5gyqX09i/view?usp=sharing",
+    "https://drive.google.com/file/d/1baHwovo-9nA24o2WjsMnqk_T5iMLVWIm/view?usp=sharing",
   resumeFooter:
-    "https://drive.google.com/file/d/1nIDzuQMinnpeBk5FPaoXx8p_sTzZtGlN/view?usp=sharing",
+    "https://drive.google.com/file/d/1baHwovo-9nA24o2WjsMnqk_T5iMLVWIm/view?usp=sharing",
 } as const;
 
 // Primary nav items live in src/components/Nav.tsx (with their icons).
